@@ -55,6 +55,69 @@ hard_strategy.visible_identity = _visible_identity
 
 
 # ---------------------------------------------------------------------------
+# 制衡（孙权）：引擎 handler 只弃手牌，装备区的牌会被跳过。
+# 覆盖全局技能注册表的 zhiheng 处理，使其可弃置手牌 + 装备区的任意牌。
+# ---------------------------------------------------------------------------
+def _demo_zhiheng(player, engine, cards=None, **kwargs):
+    cards = list(cards or [])
+    if not cards:
+        return False
+    discard_count = len(cards)
+    equip_cards = player.equipment.get_all_cards()
+    hand_cards = [c for c in cards if c not in equip_cards]
+    equip_sel = [c for c in cards if c in equip_cards]
+    for card in equip_sel:
+        engine.equipment_sys.remove(player, card)
+    removed = player.remove_cards(hand_cards)
+    engine.deck.discard(list(removed) + equip_sel)
+    new_cards = engine.deck.draw(discard_count)
+    player.draw_cards(new_cards)
+    engine.log_event(
+        "skill",
+        _t("skill_msg.zhiheng", name=player.name, discard=discard_count, draw=len(new_cards)),
+    )
+    return True
+
+
+def _patch_zhiheng():
+    from game.skills.registry import _SKILL_REGISTRY
+    _SKILL_REGISTRY["zhiheng"] = _demo_zhiheng
+
+
+_patch_zhiheng()
+
+
+class DemoSkillSystem(SkillSystem):
+    """制衡可弃装备区的牌：引擎 can_use_skill / get_usable_skills 只看手牌数。"""
+
+    def _zhiheng_available(self, player):
+        skill = player.get_skill(SkillId.ZHIHENG)
+        if not skill:
+            return False
+        if skill.limit_per_turn > 0 and player.skill_used.get(SkillId.ZHIHENG, 0) >= skill.limit_per_turn:
+            return False
+        return bool(player.hand or player.equipment.get_all_cards())
+
+    def can_use_skill(self, skill_id, player):
+        if skill_id == SkillId.ZHIHENG:
+            return self._zhiheng_available(player)
+        return super().can_use_skill(skill_id, player)
+
+    def get_usable_skills(self, player):
+        usable = super().get_usable_skills(player)
+        if (
+            SkillId.ZHIHENG not in usable
+            and player.has_skill(SkillId.ZHIHENG)
+            and player.is_alive
+            and self.engine.phase.value == "play"
+            and self.engine.current_player is player
+            and self._zhiheng_available(player)
+        ):
+            usable.append(SkillId.ZHIHENG)
+        return usable
+
+
+# ---------------------------------------------------------------------------
 # 界关羽本地技能组：武圣 + 整军（yijue）。i18n 表已由 set_locale 预加载，
 # 覆盖单个 key 不会破坏其余翻译键。
 # ---------------------------------------------------------------------------
@@ -235,6 +298,45 @@ class DemoCombatSystem(CombatSystem):
             return False, []
         return True, cards[:effective_count]
 
+    # ---------- 闪请求（八卦阵改为手动决定） ----------
+    def request_shan(self, player, count=1) -> int:
+        """逐字照抄引擎 CombatSystem.request_shan，仅把八卦阵判定改为人类手动决定。"""
+        from game.constants import SkillId as _SID
+        ctx = self.ctx
+        shan_played = 0
+        card = None
+        for _ in range(count):
+            # 八卦阵：AI 沿用引擎自动判定；人类先询问是否发动
+            if player.equipment.armor and player.equipment.armor.name == CardName.BAGUA:
+                ask = getattr(ctx.request_handler, "ask_bagua", None)
+                use_bagua = ask(player) if ask else True
+                if use_bagua and self._trigger_bagua(player):
+                    shan_played += 1
+                    continue
+            # 龙胆: 杀当闪
+            if player.has_skill(_SID.LONGDAN):
+                sha_cards = player.get_cards_by_name(CardName.SHA)
+                if sha_cards:
+                    if player.is_ai:
+                        card = sha_cards[0]
+                    else:
+                        card = ctx.request_handler.request_skill_card(
+                            player, "longdan_as_shan", sha_cards
+                        )
+                    if card and ctx.respond_with_card(player, card, "shan", _SID.LONGDAN):
+                        ctx.log_event(
+                            "skill",
+                            _t("combat.longdan_as_shan", name=player.name, card=card.display_name),
+                        )
+                        shan_played += 1
+                        continue
+            card = ctx.request_handler.request_shan(player)
+            if card and ctx.respond_with_card(player, card, "shan"):
+                shan_played += 1
+            else:
+                break
+        return shan_played
+
     # ---------- 杀 ----------
     def use_sha(self, player, card, targets) -> bool:
         return self._resolve_sha(player, card, targets, via_zhangba=False)
@@ -291,7 +393,11 @@ class DemoCombatSystem(CombatSystem):
         # 以下严格照抄引擎 combat.py:60-150（朱雀/仁王/藤甲/酒/无双/青龙/古锭），
         # 仅插入武器钩子；所有原日志语义保持不变以保证 state_hash 稳定。
         # ===========================================================
-        player.remove_card(primary)
+        # 武圣可用红色装备牌当杀：若 primary 在装备区，先卸装再消耗
+        if primary in player.equipment.get_all_cards():
+            ctx.equipment_sys.remove(player, primary)
+        else:
+            player.remove_card(primary)
         if extra_cards:
             player.remove_cards(extra_cards)
 
@@ -362,8 +468,10 @@ class DemoCombatSystem(CombatSystem):
                 if player.equipment.weapon and player.equipment.weapon.name == CardName.QINGLONG:
                     self._trigger_qinglong(player, target)
                 # 贯石斧：被闪后弃自己两张牌强制命中
+                # 注意：贯石斧自身正装备着，不能把自己弃掉（否则武器效果凭空消失）
                 if weapon_id == "guanshi":
-                    options = player.get_all_cards()
+                    gf_weapon = player.equipment.weapon
+                    options = [c for c in player.get_all_cards() if c is not gf_weapon]
                     use, discard = self._ask_weapon(
                         player, "guanshi", "discard",
                         "是否发动【贯石斧】：弃置两张牌，令此杀仍然生效",
@@ -558,6 +666,20 @@ class DemoEngine(GameEngine):
                     p.break_chain()
                     self.deal_damage(source, p, damage, damage_type, _chain_propagating=True)
 
+    def respond_with_card(self, player, card, response_kind, skill_id=None):
+        """濒死求桃时，允许自己用酒自救（酒只能救自己，不能救别人）。
+
+        引擎 RespondAction 只认桃名；这里在酒+濒死+tao 响应时改走 card_resolver.use_jiu。
+        """
+        if (
+            response_kind == "tao"
+            and card is not None
+            and card.name == CardName.JIU
+            and getattr(player, "is_dying", False)
+        ):
+            return self.card_resolver.use_jiu(player, card)
+        return super().respond_with_card(player, card, response_kind, skill_id)
+
     def _handle_death(self, player, source=None):
         player.die()
         all_cards = player.get_all_cards()
@@ -643,7 +765,7 @@ def init_demo_engine(seed=123, hero_id="zhangliao", enemy_id="lvbu", difficulty=
         p.hp = p.max_hp
 
     engine.start_game()
-    engine.set_skill_system(SkillSystem(engine))
+    engine.set_skill_system(DemoSkillSystem(engine))
 
     # 武器效果以子类覆盖 engine.combat，不修改引擎仓库本体
     engine.combat = DemoCombatSystem(engine)

@@ -13,7 +13,11 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
-from .paths import BASE as BASE_DIR  # 打包态 _MEIPASS / 开发态 sgs_demo
+try:
+    from .paths import BASE as BASE_DIR  # 包内导入（PyInstaller / import backend.app）
+except ImportError:  # 直接 python backend/app.py
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from backend.paths import BASE as BASE_DIR
 sys.path.insert(0, str(BASE_DIR))
 
 from backend.game_session import GameSession
@@ -133,8 +137,10 @@ class Handler(BaseHTTPRequestHandler):
                 seed = body.get("seed")
                 seed = int(seed) if seed not in (None, "") else None
                 s = GameSession(hid, eid, seed=seed)
-                # HTTP 模式给 AI 回合加轻量节奏，让前端能逐步看到对手动作（测试脚本直连不设此项）
-                s.pace_ai = float(os.environ.get("PACE_AI", "0.15"))
+                # HTTP 模式：AI 分步结算，每条关键动作 sleep 2~5 秒随机，让对手决策逐步呈现。
+                # 测试脚本直连 GameSession 不设此项（默认 0），不受影响。
+                s.pace_ai_min = float(os.environ.get("PACE_AI_MIN", "2.0"))
+                s.pace_ai_max = float(os.environ.get("PACE_AI_MAX", "5.0"))
                 with _LOCK:
                     if len(SESSIONS) >= MAX_SESSIONS:
                         for k in list(SESSIONS)[:8]:

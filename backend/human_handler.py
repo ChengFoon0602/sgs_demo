@@ -101,10 +101,18 @@ class BlockingRequestHandler(DefaultRequestHandler):
         if not self._is_human(savior):
             return super().request_tao(savior, dying)
         cards = savior.get_cards_by_name(CardName.TAO)
+        self_save = savior is dying
+        if self_save:
+            # 濒死自救：有酒也可当【桃】用（酒只能救自己，不能救别人）
+            jiu = savior.get_cards_by_name(CardName.JIU)
+            cards = cards + jiu
+            prompt = "你濒死（HP {}），是否使用【桃】或【酒】自救".format(dying.hp)
+        else:
+            prompt = "{} 濒死（HP {}），是否使用【桃】".format(dying.name, dying.hp)
         ans, cmap = self._ask(
             {
                 "type": "respond", "kind": "tao",
-                "prompt": "{} 濒死（HP {}），是否使用【桃】".format(dying.name, dying.hp),
+                "prompt": prompt,
                 "dying_seat": dying.seat, "dying_hp": dying.hp,
             },
             cards,
@@ -306,6 +314,20 @@ class BlockingRequestHandler(DefaultRequestHandler):
             count = min(count, len(options))
         return self._ask_weapon_action(player, weapon, prompt, options, count, target,
                                        "weapon_discard", owner=owner)
+
+    def ask_bagua(self, player):
+        """八卦阵：AI 自动判定；人类弹「是否发动」确认窗。"""
+        if not self._is_human(player):
+            return True
+        ans = self.session.ask({
+            "type": "confirm_bagua",
+            "weapon": "bagua",
+            "prompt": "是否发动【八卦阵】判定？（红色判定牌视为打出【闪】）",
+            "can_pass": True,
+        })
+        if not ans or ans.get("cancel"):
+            return False
+        return self._confirm_value(ans, False)
 
     def weapon_pick(self, player, weapon, prompt, options, count, target=None):
         return self._ask_weapon_action(player, weapon, prompt, options, count, target,

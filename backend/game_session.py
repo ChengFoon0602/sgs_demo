@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import random
 import threading
 import time
 import traceback
@@ -98,9 +99,11 @@ class GameSession:
         # 可观察性：自上次人类 pending 以来 AI 座位的关键动作，供快照/前端展示。
         # 不进入 state_hash（snapshot/state_hash 各自读取，见下）。
         self.ai_actions = []
-        # AI 回合节奏（秒）。0=关闭（默认值，test_session 不受影响）。
-        # HTTP 服务可在开局后设 session.pace_ai = 0.15 让 AI 出牌可见。
-        self.pace_ai = 0.0
+        # AI 分步结算节奏：每条关键动作 sleep 的秒数区间 [pace_min, pace_max]。
+        # 0=关闭（默认值，test_session 不受影响）；HTTP 服务开局设为 (2.0, 5.0)。
+        self.pace_ai = 0.0            # 兼容旧接口：>0 时作为固定秒数（优先于区间）
+        self.pace_ai_min = 0.0
+        self.pace_ai_max = 0.0
         self._ai_pace_count = 0
         self._ai_pace_seat = None
 
@@ -169,15 +172,21 @@ class GameSession:
                 "seat": actor_seat,
             })
 
-        # AI 回合节奏：仅 pace_ai > 0 时启用；_record_log 不持锁，这里只加轻量 sleep。
-        # current_player 变化时清零每回合计数，每回合最多 sleep 10 次。
-        if self.pace_ai > 0 and actor_seat is not None and actor_seat != self.human_seat:
+        # AI 分步结算：每条关键动作后 sleep 随机秒数，让前端逐步呈现对手决策。
+        # pace_ai>0 是旧固定秒数接口（兼容）；pace_ai_min/max>0 时用均匀随机区间。
+        # current_player 变化时清零每回合计数。
+        pacing_on = self.pace_ai > 0 or self.pace_ai_max > 0
+        if pacing_on and actor_seat is not None and actor_seat != self.human_seat:
             if self._ai_pace_seat != cur_seat:
                 self._ai_pace_seat = cur_seat
                 self._ai_pace_count = 0
             if self._ai_pace_count < _AI_PACE_MAX_PER_TURN:
                 self._ai_pace_count += 1
-                time.sleep(self.pace_ai)
+                if self.pace_ai_max > 0:
+                    delay = random.uniform(self.pace_ai_min, self.pace_ai_max)
+                else:
+                    delay = self.pace_ai
+                time.sleep(delay)
 
     def ask(self, payload):
         """worker 线程调用：挂起等待 submit，返回答案 dict。"""
@@ -257,6 +266,13 @@ class GameSession:
             atype = ans.get("type")
             if atype == "play_card":
                 card = next((c for c in player.hand if c.id == ans.get("card_id")), None)
+                if card is None:
+                    # 武圣：红色装备牌也可当杀（牌在装备区，不在手牌里）
+                    card = next(
+                        (c for c in player.equipment.get_all_cards()
+                         if c.id == ans.get("card_id")),
+                        None,
+                    )
                 if card is not None:
                     targets = self._players_from_seats(ans.get("target_ids") or [])
                     if ans.get("via") == "wusheng" and card.is_red:
@@ -281,12 +297,18 @@ class GameSession:
                         ok = self.engine.play_hand_card(player, card, targets)
             elif atype == "use_skill":
                 sid = ans.get("skill_id") or ""
-                cards = [
-                    c for c in player.hand
-                    if c.id in set(ans.get("card_ids") or [])
-                ]
+                wanted = set(ans.get("card_ids") or [])
+                cards = [c for c in player.hand if c.id in wanted]
+                if sid == "zhiheng":
+                    # 制衡：可弃装备区的牌（引擎 UseSkillAction 只从手牌取牌，这里走技能系统）
+                    cards += [c for c in player.equipment.get_all_cards() if c.id in wanted]
                 targets = self._players_from_seats(ans.get("target_ids") or [])
-                ok = self.engine.use_active_skill(sid, player, targets=targets, cards=cards)
+                if sid == "zhiheng":
+                    ok = self.engine.skill_system.use_skill(
+                        sid, player, targets=targets or None, cards=cards or None
+                    )
+                else:
+                    ok = self.engine.use_active_skill(sid, player, targets=targets, cards=cards)
             if ok:
                 fails = 0
             else:
@@ -366,12 +388,33 @@ class GameSession:
         weapon = player.equipment.weapon
         weapon_id = WEAPON_ID_BY_CARD.get(str(weapon.name)) if weapon else None
 
+        def _wusheng_info():
+            """武圣：任意红色牌当杀。返回统一的 via_wusheng 附加信息。"""
+            sets_ws = [
+                [p.seat] for p in others
+                if e.is_in_attack_range(player, p)
+                and not (p.has_skill(SkillId.KONGCHENG) and p.hand_count == 0)
+            ] if sha_ok else []
+            return {
+                "usable": sha_ok,
+                "target_sets": [s[:] for s in sets_ws],
+                "reason": "" if sha_ok else (
+                    "本回合已使用过杀" if not player.can_use_sha() else "无合法目标（距离不足或空城）"
+                ),
+            }
+
+        has_wusheng = player.has_skill(SkillId.WUSHENG)
+
         for card in player.hand:
             name = card.name
             subtype = card.subtype
-            # 闪 / 无懈不能主动用
+            # 闪 / 无懈不能主动用（但红色闪/无懈仍可被【武圣】当杀）
             if subtype == CardSubtype.DODGE or name == CardName.SHAN or subtype == CardSubtype.COUNTER:
                 add(card, False, "被动牌，不能主动使用")
+                if has_wusheng and card.is_red:
+                    vw = _wusheng_info()
+                    vw["candidates"] = sorted({s for grp in vw["target_sets"] for s in grp})
+                    cards[card.id]["via_wusheng"] = vw
                 continue
             # 杀（含火杀 / 雷杀）
             if _is_sha(card):
@@ -383,13 +426,7 @@ class GameSession:
                 reason = "" if sha_ok else (
                     "本回合已使用过杀" if not player.can_use_sha() else "无合法目标（距离不足或空城）"
                 )
-                wusheng = None
-                if player.has_skill(SkillId.WUSHENG) and card.is_red:
-                    wusheng = {
-                        "usable": sha_ok,
-                        "target_sets": [s[:] for s in sets],
-                        "reason": reason,
-                    }
+                wusheng = _wusheng_info() if (has_wusheng and card.is_red) else None
                 # 方天画戟：最后一张手牌时可额外选至多两个目标
                 if weapon_id == "fangtian" and player.hand_count == 1 and sha_ok:
                     multi_sets = [s[:] for s in sets]
@@ -449,7 +486,10 @@ class GameSession:
                         sets.append([s1, s2])
                 add(card, True, "", "multi", sets, 0, 2)
             elif name == CardName.HUOGONG:
+                # 火攻可对自己使用：自己除火攻本身外还有手牌即可（引擎 use_huogong 允许 self）
                 sets = [[p.seat] for p in others if p.hand_count > 0]
+                if player.hand_count > 1:
+                    sets = sets + [[player.seat]]
                 add(card, bool(sets), "" if sets else "目标无手牌", "single", sets, 1, 1)
             elif name == CardName.JIEDAO:
                 sets = []
@@ -466,6 +506,25 @@ class GameSession:
                 add(card, True, "", "none", [[]])
             else:
                 add(card, False, "暂不支持")
+
+            # 武圣：非杀的红牌（桃/锦囊/酒等）也能当杀；via_wusheng 作为附加路径，
+            # 不覆盖牌本身的原用途。杀分支已在上面挂过，这里只补非杀红牌。
+            if has_wusheng and card.is_red and not _is_sha(card) and card.id in cards:
+                cards[card.id]["via_wusheng"] = _wusheng_info()
+                vw = cards[card.id]["via_wusheng"]
+                vw["candidates"] = sorted({s for grp in vw["target_sets"] for s in grp})
+
+        # 武圣：红色装备牌不在手牌循环里，单独加入 legal（仅武圣当杀一条路径）
+        if has_wusheng:
+            for ecard in player.equipment.get_all_cards():
+                if not ecard.is_red or ecard.id in cards:
+                    continue
+                add(ecard, False, "装备牌仅可通过【武圣】当杀使用", "none", [])
+                # 装备牌不参与丈八（丈八需两张手牌）
+                cards[ecard.id].pop("via_zhangba", None)
+                vw = _wusheng_info()
+                vw["candidates"] = sorted({s for grp in vw["target_sets"] for s in grp})
+                cards[ecard.id]["via_wusheng"] = vw
 
         # 主动技能
         skills = []

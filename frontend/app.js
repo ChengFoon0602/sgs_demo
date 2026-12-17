@@ -318,8 +318,9 @@
     for (let i = 0; i < max; i++) html += '<span class="hp-orb' + (i < hp ? '' : ' empty') + '"></span>';
     return html || '<span class="hp-orb empty"></span>';
   }
-  function equipHtml(eq) {
+  function equipHtml(eq, opts) {
     const slots = [['weapon', '武器'], ['armor', '防具'], ['horse_minus', '-马'], ['horse_plus', '+马']];
+    const clickable = opts && opts.clickable;
     return slots.map(([k, label]) => {
       const v = eq && eq[k];
       let name = '';
@@ -332,7 +333,9 @@
         else if (k === 'horse_plus') badge = '距离+1';
       }
       const badgeHtml = badge ? '<span class="equip-badge">' + esc(badge) + '</span>' : '';
-      return '<div class="equip-slot' + (name ? ' filled' : '') + '">' +
+      const cid = v && typeof v === 'object' && v.id ? v.id : '';
+      const cls = 'equip-slot' + (name ? ' filled' : '') + (clickable && cid ? ' selectable' : '');
+      return '<div class="' + cls + '"' + (cid ? ' data-equip-id="' + esc(cid) + '"' : '') + '>' +
         label + '：' + esc(name || '—') + badgeHtml + '</div>';
     }).join('');
   }
@@ -365,7 +368,10 @@
     if (me) {
       $('meName').textContent = (me.hero_name || me.name || '你') + ' · 你';
       $('meHp').innerHTML = hpOrbs(me);
-      $('meEquip').innerHTML = equipHtml(me.equip || me.equipment);
+      $('meEquip').innerHTML = equipHtml(me.equip || me.equipment, { clickable: true });
+      $('meEquip').querySelectorAll('.equip-slot[data-equip-id]').forEach((el) => {
+        el.addEventListener('click', (ev) => { ev.stopPropagation(); onHandCardClick(el.dataset.equipId); });
+      });
       $('meJudge').innerHTML = judgeHtml(me.judge_area);
       $('meAvatar').textContent = (me.hero_name || '我').replace(/^界/, '').slice(0, 1);
       renderHand(s, me);
@@ -530,7 +536,7 @@
   function availablePaths(s, cardId) {
     const li = legalForCard(s, cardId);
     const out = [];
-    if (li.usable === true || li.target_mode) out.push('normal');
+    if (li.usable === true) out.push('normal');
     if (li.via_wusheng && li.via_wusheng.usable === true) out.push('wusheng');
     if (li.via_zhangba && li.via_zhangba.usable === true) out.push('zhangba');
     return out;
@@ -580,7 +586,8 @@
     }
     if (type === 'play') {
       const me = (s.players || []).find((p) => p.is_human) || {};
-      const card = (me.hand || []).find((c) => c.id === cardId);
+      const card = (me.hand || []).find((c) => c.id === cardId) ||
+        Object.values(me.equip || me.equipment || {}).find((c) => c && c.id === cardId);
       const paths = availablePaths(s, cardId);
 
       if (sel.skillId) {
@@ -670,7 +677,8 @@
         hint.innerHTML = txt + ' · <b>点牌/点目标，再确认</b>';
       } else if (sel.cardId) {
         const me = (s.players || []).find((x) => x.is_human) || {};
-        const card = (me.hand || []).find((c) => c.id === sel.cardId) || {};
+        const card = (me.hand || []).find((c) => c.id === sel.cardId) ||
+          Object.values(me.equip || me.equipment || {}).find((c) => c && c.id === sel.cardId) || {};
         const info = pathInfo(s, sel.cardId, sel.path) || {};
         let t = '已选【' + esc(card.name || card.card_name || '') + '】';
         if (sel.path === 'zhangba') {
@@ -734,7 +742,7 @@
 
   /* ---------------- 响应 / 确认窗口 ---------------- */
   const CHOICE_TYPES = ['respond', 'skill_card', 'choose_card', 'show_card', 'huogong_discard'];
-  const CONFIRM_TYPES = ['suit', 'guanxing', 'zhuque', 'tuxi', 'confirm'];
+  const CONFIRM_TYPES = ['suit', 'guanxing', 'zhuque', 'tuxi', 'confirm', 'confirm_bagua'];
   const WEAPON_TYPES = ['weapon_discard', 'weapon_pick'];
 
   function renderResponseBar(s) {
@@ -806,7 +814,7 @@
           '<div class="card-name">' + esc(c.name || '') + '</div><div class="card-type">' + esc(cardType(c)) + '</div></div>';
       });
       html += '</div><div class="response-buttons"><button class="btn btn-respond" data-act="guanxing-confirm">确定顺序</button></div>';
-    } else if (p.type === 'zhuque' || p.type === 'tuxi' || p.type === 'confirm') {
+    } else if (p.type === 'zhuque' || p.type === 'tuxi' || p.type === 'confirm' || p.type === 'confirm_bagua') {
       html += '<div class="response-buttons">' +
         '<button class="btn btn-respond" data-bool="true">是 / 发动</button>' +
         '<button class="btn btn-respond btn-pass" data-bool="false">否 / 不发动</button></div>';
