@@ -1,0 +1,166 @@
+{
+  "1v1": {
+    "blank": {
+      "winrate": 0.5304,
+      "se": 0.0049,
+      "wins": 5516,
+      "losses": 4884,
+      "games": 10400,
+      "avg_rounds": 11.27,
+      "stats_per_game": {}
+    },
+    "biaoguan": {
+      "winrate": 0.6856,
+      "se": 0.0046,
+      "wins": 7130,
+      "losses": 3270,
+      "games": 10400,
+      "avg_rounds": 7.08,
+      "stats_per_game": {
+        "sha_uses": 2.161,
+        "wusheng_active_converts": 2.161,
+        "diamond_sha_uses": 1.276
+      }
+    },
+    "zhengjun": {
+      "winrate": 0.6329,
+      "se": 0.0047,
+      "wins": 6582,
+      "losses": 3818,
+      "games": 10400,
+      "avg_rounds": 10.78,
+      "stats_per_game": {
+        "zhengjun_uses": 3.066,
+        "zhengjun_draws": 3.066
+      }
+    },
+    "jieguanyu": {
+      "winrate": 0.7895,
+      "se": 0.004,
+      "wins": 8211,
+      "losses": 2189,
+      "games": 10400,
+      "avg_rounds": 6.22,
+      "stats_per_game": {
+        "zhengjun_uses": 2.52,
+        "zhengjun_draws": 2.52,
+        "sha_uses": 2.397,
+        "wusheng_active_converts": 2.193,
+        "diamond_sha_uses": 1.325
+      }
+    },
+    "jieguanyu_plus": {
+      "winrate": 0.7844,
+      "se": 0.004,
+      "wins": 8158,
+      "losses": 2242,
+      "games": 10400,
+      "avg_rounds": 5.92,
+      "stats_per_game": {
+        "zhengjun_uses": 2.448,
+        "zhengjun_draws": 2.448,
+        "sha_uses": 2.506,
+        "wusheng_active_converts": 2.238,
+        "diamond_sha_uses": 1.474,
+        "diamond_range_bypass": 0.227
+      }
+    }
+  },
+  "2v2": {
+    "blank": {
+      "winrate": 0.5079,
+      "se": 0.0056,
+      "wins": 4063,
+      "losses": 3937,
+      "games": 8000,
+      "avg_rounds": 8.41,
+      "stats_per_game": {}
+    },
+    "biaoguan": {
+      "winrate": 0.6245,
+      "se": 0.0054,
+      "wins": 4996,
+      "losses": 3004,
+      "games": 8000,
+      "avg_rounds": 6.95,
+      "stats_per_game": {
+        "sha_uses": 2.278,
+        "wusheng_active_converts": 2.277,
+        "diamond_sha_uses": 1.362
+      }
+    },
+    "zhengjun": {
+      "winrate": 0.5839,
+      "se": 0.0055,
+      "wins": 4671,
+      "losses": 3329,
+      "games": 8000,
+      "avg_rounds": 8.25,
+      "stats_per_game": {
+        "zhengjun_uses": 2.992,
+        "zhengjun_draws": 2.992
+      }
+    },
+    "jieguanyu": {
+      "winrate": 0.736,
+      "se": 0.0049,
+      "wins": 5888,
+      "losses": 2112,
+      "games": 8000,
+      "avg_rounds": 6.26,
+      "stats_per_game": {
+        "zhengjun_uses": 3.103,
+        "zhengjun_draws": 3.103,
+        "sha_uses": 2.84,
+        "wusheng_active_converts": 2.564,
+        "diamond_sha_uses": 1.567
+      }
+    },
+    "jieguanyu_plus": {
+      "winrate": 0.7209,
+      "se": 0.005,
+      "wins": 5767,
+      "losses": 2233,
+      "games": 8000,
+      "avg_rounds": 6.22,
+      "stats_per_game": {
+        "zhengjun_uses": 3.022,
+        "zhengjun_draws": 3.022,
+        "sha_uses": 2.915,
+        "wusheng_active_converts": 2.612,
+        "diamond_sha_uses": 1.678,
+        "diamond_range_bypass": 0.203
+      }
+    }
+  },
+  "decomp_1v1": {
+    "blank": 0.5304,
+    "wusheng": 0.1552,
+    "zhengjun": 0.1025,
+    "interaction": 0.0014,
+    "total_jie": 0.2591,
+    "diamond_block": -0.0051
+  },
+  "decomp_2v2": {
+    "blank": 0.5079,
+    "wusheng": 0.1166,
+    "zhengjun": 0.076,
+    "interaction": 0.0355,
+    "total_jie": 0.2281,
+    "diamond_block": -0.0151
+  },
+  "ref_check": {
+    "zhangliao": {
+      "winrate": 0.708,
+      "se": 0.0045
+    },
+    "lvbu": {
+      "winrate": 0.6624,
+      "se": 0.0046
+    },
+    "caocao": {
+      "winrate": 0.5367,
+      "se": 0.0049
+    }
+  }
+}

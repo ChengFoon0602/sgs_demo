@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>三国杀 1v1 数值实验室 · 学习性模拟 Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ===== 顶栏 ===== -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">杀</div>
+      <div class="brand-text">
+        <h1>三国杀 <span class="brand-accent">1v1</span> 数值实验室</h1>
+        <p>本地开源规则引擎驱动 · 可玩对局 × 数值复盘</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" id="tabBattle" data-tab="battle" role="tab" aria-selected="true">对战模式</button>
+      <button class="tab" id="tabStats" data-tab="stats" role="tab" aria-selected="false">数值面板</button>
+    </nav>
+    <div class="topbar-meta">
+      <span class="status-dot" id="statusDot"></span>
+      <span id="globalStatus">就绪</span>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- ============ 对战模式 ============ -->
+    <section id="viewBattle" class="view active" role="tabpanel">
+
+      <!-- ---- 选将页 ---- -->
+      <div id="setupScreen" class="setup-screen">
+        <div class="setup-heading">
+          <h2>选择对阵武将</h2>
+          <p>数据来自既有统计 JSON · 1v1 历史胜率与体力仅作对照参考</p>
+        </div>
+
+        <div class="setup-arena">
+          <!-- 玩家 -->
+          <div class="hero-select-card player-side">
+            <div class="side-tag">玩家 · 你</div>
+            <div class="hero-portrait" id="playerPortrait">
+              <div class="portrait-glyph">?</div>
+            </div>
+            <div class="hero-select-body">
+              <label for="playerHero">武将</label>
+              <select id="playerHero" class="hero-select"></select>
+              <div class="hero-meta">
+                <div class="meta-item"><span class="meta-label">1v1 胜率</span><span class="meta-value" id="playerWr">—</span></div>
+                <div class="meta-item"><span class="meta-label">体力</span><span class="meta-value hp-value" id="playerHp">—</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="versus-badge">
+            <span class="vs-line"></span>
+            <span class="vs-text">VS</span>
+            <span class="vs-line"></span>
+            <span class="vs-sub">对称 1v1 · normal AI</span>
+          </div>
+
+          <!-- AI -->
+          <div class="hero-select-card enemy-side">
+            <div class="side-tag">对手 · AI</div>
+            <div class="hero-portrait enemy-portrait" id="enemyPortrait">
+              <div class="portrait-glyph">?</div>
+            </div>
+            <div class="hero-select-body">
+              <label for="enemyHero">武将</label>
+              <select id="enemyHero" class="hero-select"></select>
+              <div class="hero-meta">
+                <div class="meta-item"><span class="meta-label">1v1 胜率</span><span class="meta-value" id="enemyWr">—</span></div>
+                <div class="meta-item"><span class="meta-label">体力</span><span class="meta-value hp-value" id="enemyHp">—</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="setup-controls">
+          <div class="seed-box">
+            <label for="seedInput">随机种子 <span class="hint-inline">（留空随机 · 同种子可复现牌堆）</span></label>
+            <input type="text" id="seedInput" class="seed-input" inputmode="numeric" placeholder="留空随机" autocomplete="off">
+          </div>
+          <div class="difficulty-box">
+            <label>AI 难度</label>
+            <span class="difficulty-static">normal（与统计口径一致）</span>
+          </div>
+          <button id="startBtn" class="btn btn-primary btn-start">开始对局 <span class="arrow">▶</span></button>
+        </div>
+        <p class="setup-footnote">先手由种子决定并在牌桌标注 · 参考先手胜率 57.5%（<span class="src">sgs_matrix_normal200.json</span>）</p>
+      </div>
+
+      <!-- ---- 牌桌 ---- -->
+      <div id="tableScreen" class="table-screen hidden">
+        <div class="table-topbar">
+          <div class="tt-item"><span class="tt-label">轮次</span><span class="tt-value" id="hudRound">1</span></div>
+          <div class="tt-item"><span class="tt-label">阶段</span><span class="tt-value phase-value" id="hudPhase">准备</span></div>
+          <div class="tt-item"><span class="tt-label">牌堆</span><span class="tt-value" id="hudDeck">0</span></div>
+          <div class="tt-item"><span class="tt-label">弃牌</span><span class="tt-value" id="hudDiscard">0</span></div>
+          <div class="tt-item tt-seed"><span class="tt-label">种子</span><span class="tt-value" id="hudSeed">—</span></div>
+          <div class="tt-item tt-first"><span class="tt-label">先手</span><span class="tt-value" id="hudFirst">—</span></div>
+          <button id="backToSetupBtn" class="btn btn-ghost btn-tiny">退出本局</button>
+        </div>
+
+        <!-- 对手区 -->
+        <div class="zone opponent-zone" id="opponentZone">
+          <div class="zone-hero">
+            <div class="zone-avatar enemy-avatar" id="oppAvatar">?</div>
+            <div class="zone-hero-info">
+              <div class="zone-name" id="oppName">对手</div>
+              <div class="hp-row" id="oppHp"></div>
+            </div>
+          </div>
+          <div class="zone-equip" id="oppEquip"></div>
+          <div class="judge-zone" id="oppJudge"></div>
+          <div class="zone-hand" id="opponentHand"></div>
+          <div class="target-badge hidden" id="oppTargetBadge">目标</div>
+        </div>
+
+        <!-- 中央区 -->
+        <div class="table-center">
+          <div class="turn-banner hidden" id="turnBanner"></div>
+          <div class="center-main">
+            <div class="play-log" id="playLog">
+              <div class="play-log-empty">对局开始，等待行动…</div>
+            </div>
+          </div>
+          <div class="response-bar hidden" id="responseBar"></div>
+        </div>
+
+        <!-- 玩家区 -->
+        <div class="zone player-zone" id="playerZone">
+          <div class="zone-hero">
+            <div class="zone-avatar player-avatar" id="meAvatar">我</div>
+            <div class="zone-hero-info">
+              <div class="zone-name" id="meName">你</div>
+              <div class="hp-row" id="meHp"></div>
+            </div>
+          </div>
+          <div class="zone-equip" id="meEquip"></div>
+          <div class="judge-zone" id="meJudge"></div>
+          <div class="skill-row" id="skillRow"></div>
+          <div class="zone-hand" id="playerHand"></div>
+          <div class="target-badge hidden" id="meTargetBadge">目标</div>
+        </div>
+
+        <!-- 操作条 -->
+        <div class="action-bar" id="actionBar">
+          <div class="selection-hint" id="selectionHint">等待行动…</div>
+          <div class="action-buttons" id="actionButtons"></div>
+        </div>
+
+        <!-- 可折叠战报 -->
+        <div class="battle-log-panel" id="battleLogPanel">
+          <button class="log-toggle" id="logToggle">战报 <span class="chevron">▾</span></button>
+          <div class="battle-log" id="battleLog"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 数值面板 ============ -->
+    <section id="viewStats" class="view hidden" role="tabpanel">
+      <div class="stats-heading">
+        <h2>数值面板</h2>
+        <p>全部数字读取既有统计 JSON，不重算、不编造 · 单位：胜率 %</p>
+      </div>
+
+      <div class="stats-grid">
+
+        <!-- 卡片1：1v1 排名 -->
+        <div class="stat-card" id="cardRank1v1">
+          <div class="card-head">
+            <h3>① 1v1 胜率排名 <span class="card-count">27 将</span></h3>
+            <span class="src-tag">sgs_matrix_normal200.json</span>
+          </div>
+          <div class="rank-hero-numbers">
+            <div class="big-num-block four-hp"><span class="big-num" id="hp4v3">67.7%</span><span class="big-label">4 血</span></div>
+            <span class="vs-mark">VS</span>
+            <div class="big-num-block three-hp"><span class="big-num" id="hp3v4">32.3%</span><span class="big-label">3 血</span></div>
+            <div class="first-note">先手胜率 <b id="firstWr">57.5%</b></div>
+          </div>
+          <div class="legend"><span class="legend-item"><i class="swatch swatch-4"></i>4 血</span><span class="legend-item"><i class="swatch swatch-3"></i>3 血</span><span class="legend-tip">点击武将 → 设为对手</span></div>
+          <div class="rank-bars" id="rankBars1v1"><div class="loading-line">加载中…</div></div>
+        </div>
+
+        <!-- 卡片2：1v1 vs 2v2 -->
+        <div class="stat-card" id="cardCompare">
+          <div class="card-head">
+            <h3>② 1v1 vs 2v2 对比</h3>
+            <span class="src-tag">sgs_2v2_random.json · sgs_2v2_stats.json</span>
+          </div>
+          <div class="compare-controls">
+            <div class="compare-select-wrap">
+              <label>武将 A</label>
+              <select id="cmpA" class="cmp-select"></select>
+            </div>
+            <div class="compare-select-wrap">
+              <label>武将 B</label>
+              <select id="cmpB" class="cmp-select"></select>
+            </div>
+          </div>
+          <div class="cmp-result" id="cmpResult"><div class="loading-line">加载中…</div></div>
+          <div class="spearman-strip">
+            <span class="spearman-label">1v1 / 2v2 排名相关性</span>
+            <span class="spearman-value">Spearman ρ = <b id="spearmanVal">0.853</b></span>
+          </div>
+          <p class="card-footnote">新武将陈到 <b id="chendaoWr">54.9%</b>（#8/28，<span class="src">sgs_analysis_stats.json</span>）· 单挑强 ≠ 双排强</p>
+        </div>
+
+        <!-- 卡片3：界关羽消融 -->
+        <div class="stat-card" id="cardGuanyu">
+          <div class="card-head">
+            <h3>③ 界关羽技能消融</h3>
+            <span class="src-tag">guanyu_1v1.json · deck_stats.json</span>
+          </div>
+          <div class="guanyu-body">
+            <div class="guanyu-chart">
+              <div class="variant-bars" id="variantBars"><div class="loading-line">加载中…</div></div>
+              <div class="decomp-line" id="decompLine">武圣 +15.5 · 整军 +10.3 · 双技能 +25.9（百分点）</div>
+            </div>
+            <div class="deck-info">
+              <div class="deck-title">牌堆构成 <span class="deck-total" id="deckTotal">126 张</span></div>
+              <div class="deck-bar" id="deckBar"></div>
+              <div class="deck-legend" id="deckLegend"></div>
+              <div class="hand-prob">
+                <div class="hand-prob-label">起手 4 张有【杀】</div>
+                <div class="hand-prob-val"><span id="handSha">72.1%</span><span class="arrow-green">→</span><b id="handWu">98.5%</b></div>
+                <div class="hand-prob-sub">武圣可将红牌当杀（可当杀 34 → 81 张）</div>
+              </div>
+            </div>
+          </div>
+          <p class="card-footnote warn-note">注：此处界关羽为<b>本地技能组（武圣 + 整军）</b>，非官方义绝技能。</p>
+        </div>
+
+        <!-- 卡片4：2v2 -->
+        <div class="stat-card" id="card2v2">
+          <div class="card-head">
+            <h3>④ 2v2 排名与体力边际</h3>
+            <span class="src-tag">sgs_2v2_random.json · sgs_2v2_stats.json</span>
+          </div>
+          <div class="two-col">
+            <div class="col">
+              <div class="sub-title">胜率前 8 名</div>
+              <div class="rank-list-2v2" id="rank2v2"><div class="loading-line">加载中…</div></div>
+            </div>
+            <div class="col">
+              <div class="sub-title">体力边际（相对 4+4）</div>
+              <div class="margin-bars" id="marginBars"></div>
+              <div class="synergy-box">
+                <div class="synergy-name" id="synergyName">诸葛亮 + 界张辽</div>
+                <div class="synergy-numbers"><b id="synergyDelta">+9.3pp</b><span class="synergy-z" id="synergyZ">z = +5.8</span></div>
+                <div class="synergy-sub">协同组合 · 显著优于期望</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="disclaimer">
+    本地开源规则引擎驱动的学习性模拟 Demo，非官方客户端，非官方 1v1 赛制，非真人胜率。
+  </footer>
+</div>
+
+<!-- ===== 全局错误条 ===== -->
+<div id="errorBanner" class="error-banner hidden">
+  <span class="err-icon">!</span>
+  <span id="errorText">出错了</span>
+  <button id="errorRetry" class="btn btn-ghost btn-tiny">重试</button>
+  <button id="errorClose" class="err-close" aria-label="关闭">×</button>
+</div>
+
+<!-- ===== 轻提示 ===== -->
+<div id="toast" class="toast hidden"></div>
+
+<!-- ===== 结束遮罩 ===== -->
+<div id="resultOverlay" class="overlay hidden">
+  <div class="result-card">
+    <div class="result-crown" id="resultCrown">✦</div>
+    <h2 id="resultTitle">对局结束</h2>
+    <div class="result-subtitle" id="resultSubtitle"></div>
+    <div class="result-stats" id="resultStats"></div>
+    <div class="result-buttons">
+      <button id="replayBtn" class="btn btn-primary">再来一局（同种子）</button>
+      <button id="backBtn" class="btn btn-ghost">返回选将</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 出牌飞行层 ===== -->
+<div id="fxLayer" class="fx-layer"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "elapsed_s": 12.2,
+  "games_per_matchup": 100,
+  "rows": [
+    {
+      "variant": "longdan_only_hp3",
+      "wins": 1082,
+      "losses": 1501,
+      "timeouts": 117,
+      "winrate": 0.4189
+    },
+    {
+      "variant": "wushuang_only_hp3",
+      "wins": 1321,
+      "losses": 1271,
+      "timeouts": 108,
+      "winrate": 0.5096
+    },
+    {
+      "variant": "both_hp3",
+      "wins": 1420,
+      "losses": 1166,
+      "timeouts": 114,
+      "winrate": 0.5491
+    },
+    {
+      "variant": "both_hp4",
+      "wins": 1908,
+      "losses": 725,
+      "timeouts": 67,
+      "winrate": 0.7246
+    },
+    {
+      "variant": "both_hp2",
+      "wins": 837,
+      "losses": 1789,
+      "timeouts": 74,
+      "winrate": 0.3187
+    }
+  ]
+}

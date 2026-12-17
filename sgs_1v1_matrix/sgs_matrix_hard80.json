@@ -1,0 +1,3881 @@
+{
+  "meta": {
+    "games_per_pair": 80,
+    "pairs": 351,
+    "total_games": 28080,
+    "elapsed_s": 36.7,
+    "workers": 12,
+    "difficulty": "normal",
+    "max_rounds": 150,
+    "symmetric": "equal HP, start alternates within each seed"
+  },
+  "ranking": [
+    {
+      "id": "zhangliao",
+      "name": "界张辽",
+      "wins": 1451,
+      "losses": 558,
+      "games": 2009,
+      "winrate": 0.7222,
+      "se": 0.01,
+      "bt_strength": 2.345
+    },
+    {
+      "id": "lvbu",
+      "name": "吕布",
+      "wins": 1379,
+      "losses": 637,
+      "games": 2016,
+      "winrate": 0.684,
+      "se": 0.0104,
+      "bt_strength": 1.962
+    },
+    {
+      "id": "guanyu",
+      "name": "界关羽",
+      "wins": 1341,
+      "losses": 673,
+      "games": 2014,
+      "winrate": 0.6658,
+      "se": 0.0105,
+      "bt_strength": 1.805
+    },
+    {
+      "id": "zhaoyun",
+      "name": "界赵云",
+      "wins": 1229,
+      "losses": 779,
+      "games": 2008,
+      "winrate": 0.6121,
+      "se": 0.0109,
+      "bt_strength": 1.43
+    },
+    {
+      "id": "zhouyu",
+      "name": "周瑜",
+      "wins": 1162,
+      "losses": 835,
+      "games": 1997,
+      "winrate": 0.5819,
+      "se": 0.011,
+      "bt_strength": 1.261
+    },
+    {
+      "id": "zhangfei",
+      "name": "张飞",
+      "wins": 1111,
+      "losses": 890,
+      "games": 2001,
+      "winrate": 0.5552,
+      "se": 0.0111,
+      "bt_strength": 1.131
+    },
+    {
+      "id": "sunquan",
+      "name": "孙权",
+      "wins": 1099,
+      "losses": 891,
+      "games": 1990,
+      "winrate": 0.5523,
+      "se": 0.0111,
+      "bt_strength": 1.119
+    },
+    {
+      "id": "huanggai",
+      "name": "黄盖",
+      "wins": 1086,
+      "losses": 916,
+      "games": 2002,
+      "winrate": 0.5425,
+      "se": 0.0111,
+      "bt_strength": 1.076
+    },
+    {
+      "id": "machao",
+      "name": "马超",
+      "wins": 1069,
+      "losses": 924,
+      "games": 1993,
+      "winrate": 0.5364,
+      "se": 0.0112,
+      "bt_strength": 1.051
+    },
+    {
+      "id": "caoren",
+      "name": "曹仁",
+      "wins": 1077,
+      "losses": 936,
+      "games": 2013,
+      "winrate": 0.535,
+      "se": 0.0111,
+      "bt_strength": 1.043
+    },
+    {
+      "id": "xiahouyuan",
+      "name": "夏侯渊",
+      "wins": 1066,
+      "losses": 935,
+      "games": 2001,
+      "winrate": 0.5327,
+      "se": 0.0112,
+      "bt_strength": 1.033
+    },
+    {
+      "id": "liubei",
+      "name": "刘备",
+      "wins": 1051,
+      "losses": 944,
+      "games": 1995,
+      "winrate": 0.5268,
+      "se": 0.0112,
+      "bt_strength": 1.006
+    },
+    {
+      "id": "caocao",
+      "name": "曹操",
+      "wins": 1045,
+      "losses": 943,
+      "games": 1988,
+      "winrate": 0.5257,
+      "se": 0.0112,
+      "bt_strength": 1.001
+    },
+    {
+      "id": "huangzhong",
+      "name": "黄忠",
+      "wins": 1048,
+      "losses": 947,
+      "games": 1995,
+      "winrate": 0.5253,
+      "se": 0.0112,
+      "bt_strength": 1.0
+    },
+    {
+      "id": "lvmeng",
+      "name": "吕蒙",
+      "wins": 1044,
+      "losses": 947,
+      "games": 1991,
+      "winrate": 0.5244,
+      "se": 0.0112,
+      "bt_strength": 0.998
+    },
+    {
+      "id": "ganning",
+      "name": "甘宁",
+      "wins": 1026,
+      "losses": 952,
+      "games": 1978,
+      "winrate": 0.5187,
+      "se": 0.0112,
+      "bt_strength": 0.976
+    },
+    {
+      "id": "xiahoudun",
+      "name": "夏侯惇",
+      "wins": 1027,
+      "losses": 976,
+      "games": 2003,
+      "winrate": 0.5127,
+      "se": 0.0112,
+      "bt_strength": 0.957
+    },
+    {
+      "id": "weiyan",
+      "name": "魏延",
+      "wins": 1018,
+      "losses": 972,
+      "games": 1990,
+      "winrate": 0.5116,
+      "se": 0.0112,
+      "bt_strength": 0.947
+    },
+    {
+      "id": "xuhuang",
+      "name": "徐晃",
+      "wins": 1016,
+      "losses": 971,
+      "games": 1987,
+      "winrate": 0.5113,
+      "se": 0.0112,
+      "bt_strength": 0.942
+    },
+    {
+      "id": "huangyueying",
+      "name": "黄月英",
+      "wins": 729,
+      "losses": 1250,
+      "games": 1979,
+      "winrate": 0.3684,
+      "se": 0.0108,
+      "bt_strength": 0.527
+    },
+    {
+      "id": "zhugeliang",
+      "name": "诸葛亮",
+      "wins": 722,
+      "losses": 1266,
+      "games": 1988,
+      "winrate": 0.3632,
+      "se": 0.0108,
+      "bt_strength": 0.513
+    },
+    {
+      "id": "xushu",
+      "name": "徐庶",
+      "wins": 717,
+      "losses": 1283,
+      "games": 2000,
+      "winrate": 0.3585,
+      "se": 0.0107,
+      "bt_strength": 0.502
+    },
+    {
+      "id": "daqiao",
+      "name": "大乔",
+      "wins": 704,
+      "losses": 1304,
+      "games": 2008,
+      "winrate": 0.3506,
+      "se": 0.0106,
+      "bt_strength": 0.487
+    },
+    {
+      "id": "diaochan",
+      "name": "貂蝉",
+      "wins": 690,
+      "losses": 1291,
+      "games": 1981,
+      "winrate": 0.3483,
+      "se": 0.0107,
+      "bt_strength": 0.48
+    },
+    {
+      "id": "huatuo",
+      "name": "华佗",
+      "wins": 695,
+      "losses": 1311,
+      "games": 2006,
+      "winrate": 0.3465,
+      "se": 0.0106,
+      "bt_strength": 0.477
+    },
+    {
+      "id": "sunshangxiang",
+      "name": "孙尚香",
+      "wins": 685,
+      "losses": 1295,
+      "games": 1980,
+      "winrate": 0.346,
+      "se": 0.0107,
+      "bt_strength": 0.478
+    },
+    {
+      "id": "simayi",
+      "name": "司马懿",
+      "wins": 662,
+      "losses": 1323,
+      "games": 1985,
+      "winrate": 0.3335,
+      "se": 0.0106,
+      "bt_strength": 0.451
+    }
+  ],
+  "first_player_winrate": 0.5775,
+  "first_player_games": 26949,
+  "matrix": {
+    "liubei": {
+      "zhouyu": {
+        "wins": 32,
+        "losses": 44,
+        "timeout": 4
+      },
+      "zhugeliang": {
+        "wins": 51,
+        "losses": 28,
+        "timeout": 1
+      },
+      "sunquan": {
+        "wins": 35,
+        "losses": 41,
+        "timeout": 4
+      },
+      "huangyueying": {
+        "wins": 51,
+        "losses": 24,
+        "timeout": 5
+      },
+      "simayi": {
+        "wins": 61,
+        "losses": 17,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 16,
+        "losses": 63,
+        "timeout": 1
+      },
+      "caocao": {
+        "wins": 42,
+        "losses": 35,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 26,
+        "losses": 50,
+        "timeout": 4
+      },
+      "zhangfei": {
+        "wins": 33,
+        "losses": 47,
+        "timeout": 0
+      },
+      "xiahoudun": {
+        "wins": 33,
+        "losses": 43,
+        "timeout": 4
+      },
+      "zhaoyun": {
+        "wins": 30,
+        "losses": 49,
+        "timeout": 1
+      },
+      "machao": {
+        "wins": 40,
+        "losses": 37,
+        "timeout": 3
+      },
+      "huatuo": {
+        "wins": 52,
+        "losses": 24,
+        "timeout": 4
+      },
+      "daqiao": {
+        "wins": 52,
+        "losses": 27,
+        "timeout": 1
+      },
+      "diaochan": {
+        "wins": 56,
+        "losses": 19,
+        "timeout": 5
+      },
+      "caoren": {
+        "wins": 36,
+        "losses": 40,
+        "timeout": 4
+      },
+      "huangzhong": {
+        "wins": 43,
+        "losses": 36,
+        "timeout": 1
+      },
+      "ganning": {
+        "wins": 40,
+        "losses": 37,
+        "timeout": 3
+      },
+      "zhangliao": {
+        "wins": 19,
+        "losses": 54,
+        "timeout": 7
+      },
+      "xuhuang": {
+        "wins": 41,
+        "losses": 33,
+        "timeout": 6
+      },
+      "lvmeng": {
+        "wins": 40,
+        "losses": 37,
+        "timeout": 3
+      },
+      "weiyan": {
+        "wins": 45,
+        "losses": 32,
+        "timeout": 3
+      },
+      "huanggai": {
+        "wins": 37,
+        "losses": 39,
+        "timeout": 4
+      },
+      "xiahouyuan": {
+        "wins": 38,
+        "losses": 38,
+        "timeout": 4
+      },
+      "sunshangxiang": {
+        "wins": 49,
+        "losses": 29,
+        "timeout": 2
+      },
+      "xushu": {
+        "wins": 53,
+        "losses": 21,
+        "timeout": 6
+      }
+    },
+    "caocao": {
+      "liubei": {
+        "wins": 35,
+        "losses": 42,
+        "timeout": 3
+      },
+      "zhangfei": {
+        "wins": 41,
+        "losses": 35,
+        "timeout": 4
+      },
+      "zhouyu": {
+        "wins": 39,
+        "losses": 39,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 28,
+        "losses": 51,
+        "timeout": 1
+      },
+      "zhugeliang": {
+        "wins": 40,
+        "losses": 36,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 40,
+        "losses": 35,
+        "timeout": 5
+      },
+      "huangyueying": {
+        "wins": 51,
+        "losses": 27,
+        "timeout": 2
+      },
+      "simayi": {
+        "wins": 55,
+        "losses": 23,
+        "timeout": 2
+      },
+      "guanyu": {
+        "wins": 23,
+        "losses": 56,
+        "timeout": 1
+      },
+      "zhaoyun": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "machao": {
+        "wins": 35,
+        "losses": 43,
+        "timeout": 2
+      },
+      "xiahoudun": {
+        "wins": 42,
+        "losses": 34,
+        "timeout": 4
+      },
+      "daqiao": {
+        "wins": 51,
+        "losses": 27,
+        "timeout": 2
+      },
+      "huatuo": {
+        "wins": 49,
+        "losses": 27,
+        "timeout": 4
+      },
+      "diaochan": {
+        "wins": 52,
+        "losses": 24,
+        "timeout": 4
+      },
+      "zhangliao": {
+        "wins": 15,
+        "losses": 60,
+        "timeout": 5
+      },
+      "weiyan": {
+        "wins": 44,
+        "losses": 32,
+        "timeout": 4
+      },
+      "xuhuang": {
+        "wins": 42,
+        "losses": 33,
+        "timeout": 5
+      },
+      "caoren": {
+        "wins": 39,
+        "losses": 37,
+        "timeout": 4
+      },
+      "huanggai": {
+        "wins": 32,
+        "losses": 44,
+        "timeout": 4
+      },
+      "huangzhong": {
+        "wins": 32,
+        "losses": 39,
+        "timeout": 9
+      },
+      "lvmeng": {
+        "wins": 35,
+        "losses": 39,
+        "timeout": 6
+      },
+      "ganning": {
+        "wins": 36,
+        "losses": 40,
+        "timeout": 4
+      },
+      "xushu": {
+        "wins": 55,
+        "losses": 23,
+        "timeout": 2
+      },
+      "sunshangxiang": {
+        "wins": 60,
+        "losses": 18,
+        "timeout": 2
+      },
+      "xiahouyuan": {
+        "wins": 36,
+        "losses": 39,
+        "timeout": 5
+      }
+    },
+    "sunquan": {
+      "liubei": {
+        "wins": 41,
+        "losses": 35,
+        "timeout": 4
+      },
+      "caocao": {
+        "wins": 35,
+        "losses": 40,
+        "timeout": 5
+      },
+      "zhugeliang": {
+        "wins": 58,
+        "losses": 16,
+        "timeout": 6
+      },
+      "zhouyu": {
+        "wins": 36,
+        "losses": 42,
+        "timeout": 2
+      },
+      "zhangfei": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "lvbu": {
+        "wins": 24,
+        "losses": 54,
+        "timeout": 2
+      },
+      "guanyu": {
+        "wins": 28,
+        "losses": 49,
+        "timeout": 3
+      },
+      "huangyueying": {
+        "wins": 43,
+        "losses": 34,
+        "timeout": 3
+      },
+      "simayi": {
+        "wins": 53,
+        "losses": 20,
+        "timeout": 7
+      },
+      "machao": {
+        "wins": 39,
+        "losses": 39,
+        "timeout": 2
+      },
+      "zhaoyun": {
+        "wins": 33,
+        "losses": 44,
+        "timeout": 3
+      },
+      "huatuo": {
+        "wins": 53,
+        "losses": 25,
+        "timeout": 2
+      },
+      "zhangliao": {
+        "wins": 29,
+        "losses": 47,
+        "timeout": 4
+      },
+      "daqiao": {
+        "wins": 54,
+        "losses": 24,
+        "timeout": 2
+      },
+      "xiahoudun": {
+        "wins": 41,
+        "losses": 36,
+        "timeout": 3
+      },
+      "diaochan": {
+        "wins": 52,
+        "losses": 25,
+        "timeout": 3
+      },
+      "weiyan": {
+        "wins": 41,
+        "losses": 36,
+        "timeout": 3
+      },
+      "xuhuang": {
+        "wins": 44,
+        "losses": 31,
+        "timeout": 5
+      },
+      "huangzhong": {
+        "wins": 45,
+        "losses": 32,
+        "timeout": 3
+      },
+      "ganning": {
+        "wins": 41,
+        "losses": 37,
+        "timeout": 2
+      },
+      "caoren": {
+        "wins": 43,
+        "losses": 35,
+        "timeout": 2
+      },
+      "lvmeng": {
+        "wins": 45,
+        "losses": 30,
+        "timeout": 5
+      },
+      "huanggai": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "xushu": {
+        "wins": 52,
+        "losses": 25,
+        "timeout": 3
+      },
+      "sunshangxiang": {
+        "wins": 49,
+        "losses": 24,
+        "timeout": 7
+      },
+      "xiahouyuan": {
+        "wins": 43,
+        "losses": 34,
+        "timeout": 3
+      }
+    },
+    "guanyu": {
+      "liubei": {
+        "wins": 50,
+        "losses": 26,
+        "timeout": 4
+      },
+      "caocao": {
+        "wins": 56,
+        "losses": 23,
+        "timeout": 1
+      },
+      "sunquan": {
+        "wins": 49,
+        "losses": 28,
+        "timeout": 3
+      },
+      "zhugeliang": {
+        "wins": 64,
+        "losses": 15,
+        "timeout": 1
+      },
+      "zhangfei": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 30,
+        "losses": 47,
+        "timeout": 3
+      },
+      "zhouyu": {
+        "wins": 46,
+        "losses": 29,
+        "timeout": 5
+      },
+      "simayi": {
+        "wins": 62,
+        "losses": 15,
+        "timeout": 3
+      },
+      "machao": {
+        "wins": 50,
+        "losses": 28,
+        "timeout": 2
+      },
+      "zhaoyun": {
+        "wins": 48,
+        "losses": 30,
+        "timeout": 2
+      },
+      "huangyueying": {
+        "wins": 59,
+        "losses": 16,
+        "timeout": 5
+      },
+      "daqiao": {
+        "wins": 66,
+        "losses": 13,
+        "timeout": 1
+      },
+      "zhangliao": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "xiahoudun": {
+        "wins": 58,
+        "losses": 21,
+        "timeout": 1
+      },
+      "huatuo": {
+        "wins": 63,
+        "losses": 16,
+        "timeout": 1
+      },
+      "diaochan": {
+        "wins": 64,
+        "losses": 15,
+        "timeout": 1
+      },
+      "huangzhong": {
+        "wins": 47,
+        "losses": 30,
+        "timeout": 3
+      },
+      "weiyan": {
+        "wins": 45,
+        "losses": 31,
+        "timeout": 4
+      },
+      "xuhuang": {
+        "wins": 53,
+        "losses": 25,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 45,
+        "losses": 34,
+        "timeout": 1
+      },
+      "caoren": {
+        "wins": 52,
+        "losses": 28,
+        "timeout": 0
+      },
+      "ganning": {
+        "wins": 41,
+        "losses": 35,
+        "timeout": 4
+      },
+      "sunshangxiang": {
+        "wins": 58,
+        "losses": 19,
+        "timeout": 3
+      },
+      "lvmeng": {
+        "wins": 45,
+        "losses": 29,
+        "timeout": 6
+      },
+      "xushu": {
+        "wins": 62,
+        "losses": 16,
+        "timeout": 2
+      },
+      "xiahouyuan": {
+        "wins": 50,
+        "losses": 27,
+        "timeout": 3
+      }
+    },
+    "zhangfei": {
+      "liubei": {
+        "wins": 47,
+        "losses": 33,
+        "timeout": 0
+      },
+      "caocao": {
+        "wins": 35,
+        "losses": 41,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "zhugeliang": {
+        "wins": 50,
+        "losses": 29,
+        "timeout": 1
+      },
+      "zhouyu": {
+        "wins": 36,
+        "losses": 42,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 34,
+        "losses": 44,
+        "timeout": 2
+      },
+      "huangyueying": {
+        "wins": 56,
+        "losses": 23,
+        "timeout": 1
+      },
+      "simayi": {
+        "wins": 61,
+        "losses": 16,
+        "timeout": 3
+      },
+      "zhaoyun": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "machao": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      },
+      "huatuo": {
+        "wins": 57,
+        "losses": 19,
+        "timeout": 4
+      },
+      "xiahoudun": {
+        "wins": 42,
+        "losses": 36,
+        "timeout": 2
+      },
+      "diaochan": {
+        "wins": 51,
+        "losses": 28,
+        "timeout": 1
+      },
+      "daqiao": {
+        "wins": 57,
+        "losses": 20,
+        "timeout": 3
+      },
+      "zhangliao": {
+        "wins": 24,
+        "losses": 52,
+        "timeout": 4
+      },
+      "huangzhong": {
+        "wins": 38,
+        "losses": 41,
+        "timeout": 1
+      },
+      "weiyan": {
+        "wins": 44,
+        "losses": 31,
+        "timeout": 5
+      },
+      "xuhuang": {
+        "wins": 42,
+        "losses": 34,
+        "timeout": 4
+      },
+      "caoren": {
+        "wins": 37,
+        "losses": 38,
+        "timeout": 5
+      },
+      "ganning": {
+        "wins": 40,
+        "losses": 34,
+        "timeout": 6
+      },
+      "xushu": {
+        "wins": 44,
+        "losses": 30,
+        "timeout": 6
+      },
+      "lvmeng": {
+        "wins": 35,
+        "losses": 41,
+        "timeout": 4
+      },
+      "sunshangxiang": {
+        "wins": 47,
+        "losses": 26,
+        "timeout": 7
+      },
+      "xiahouyuan": {
+        "wins": 45,
+        "losses": 34,
+        "timeout": 1
+      },
+      "huanggai": {
+        "wins": 34,
+        "losses": 43,
+        "timeout": 3
+      }
+    },
+    "zhugeliang": {
+      "liubei": {
+        "wins": 28,
+        "losses": 51,
+        "timeout": 1
+      },
+      "caocao": {
+        "wins": 36,
+        "losses": 40,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 16,
+        "losses": 58,
+        "timeout": 6
+      },
+      "guanyu": {
+        "wins": 15,
+        "losses": 64,
+        "timeout": 1
+      },
+      "zhangfei": {
+        "wins": 29,
+        "losses": 50,
+        "timeout": 1
+      },
+      "zhouyu": {
+        "wins": 23,
+        "losses": 56,
+        "timeout": 1
+      },
+      "lvbu": {
+        "wins": 18,
+        "losses": 58,
+        "timeout": 4
+      },
+      "zhaoyun": {
+        "wins": 19,
+        "losses": 60,
+        "timeout": 1
+      },
+      "machao": {
+        "wins": 24,
+        "losses": 47,
+        "timeout": 9
+      },
+      "huangyueying": {
+        "wins": 38,
+        "losses": 36,
+        "timeout": 6
+      },
+      "simayi": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "daqiao": {
+        "wins": 39,
+        "losses": 40,
+        "timeout": 1
+      },
+      "xiahoudun": {
+        "wins": 22,
+        "losses": 54,
+        "timeout": 4
+      },
+      "huatuo": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "diaochan": {
+        "wins": 39,
+        "losses": 36,
+        "timeout": 5
+      },
+      "huangzhong": {
+        "wins": 21,
+        "losses": 53,
+        "timeout": 6
+      },
+      "xuhuang": {
+        "wins": 28,
+        "losses": 52,
+        "timeout": 0
+      },
+      "weiyan": {
+        "wins": 26,
+        "losses": 52,
+        "timeout": 2
+      },
+      "zhangliao": {
+        "wins": 19,
+        "losses": 57,
+        "timeout": 4
+      },
+      "caoren": {
+        "wins": 22,
+        "losses": 55,
+        "timeout": 3
+      },
+      "ganning": {
+        "wins": 24,
+        "losses": 51,
+        "timeout": 5
+      },
+      "huanggai": {
+        "wins": 24,
+        "losses": 50,
+        "timeout": 6
+      },
+      "lvmeng": {
+        "wins": 33,
+        "losses": 44,
+        "timeout": 3
+      },
+      "xushu": {
+        "wins": 43,
+        "losses": 35,
+        "timeout": 2
+      },
+      "sunshangxiang": {
+        "wins": 36,
+        "losses": 37,
+        "timeout": 7
+      },
+      "xiahouyuan": {
+        "wins": 23,
+        "losses": 53,
+        "timeout": 4
+      }
+    },
+    "zhouyu": {
+      "liubei": {
+        "wins": 44,
+        "losses": 32,
+        "timeout": 4
+      },
+      "caocao": {
+        "wins": 39,
+        "losses": 39,
+        "timeout": 2
+      },
+      "sunquan": {
+        "wins": 42,
+        "losses": 36,
+        "timeout": 2
+      },
+      "guanyu": {
+        "wins": 29,
+        "losses": 46,
+        "timeout": 5
+      },
+      "zhangfei": {
+        "wins": 42,
+        "losses": 36,
+        "timeout": 2
+      },
+      "zhugeliang": {
+        "wins": 56,
+        "losses": 23,
+        "timeout": 1
+      },
+      "huangyueying": {
+        "wins": 54,
+        "losses": 23,
+        "timeout": 3
+      },
+      "lvbu": {
+        "wins": 34,
+        "losses": 43,
+        "timeout": 3
+      },
+      "simayi": {
+        "wins": 58,
+        "losses": 17,
+        "timeout": 5
+      },
+      "zhaoyun": {
+        "wins": 37,
+        "losses": 40,
+        "timeout": 3
+      },
+      "machao": {
+        "wins": 40,
+        "losses": 36,
+        "timeout": 4
+      },
+      "xiahoudun": {
+        "wins": 48,
+        "losses": 32,
+        "timeout": 0
+      },
+      "huatuo": {
+        "wins": 53,
+        "losses": 25,
+        "timeout": 2
+      },
+      "daqiao": {
+        "wins": 55,
+        "losses": 23,
+        "timeout": 2
+      },
+      "zhangliao": {
+        "wins": 25,
+        "losses": 51,
+        "timeout": 4
+      },
+      "diaochan": {
+        "wins": 53,
+        "losses": 21,
+        "timeout": 6
+      },
+      "weiyan": {
+        "wins": 43,
+        "losses": 30,
+        "timeout": 7
+      },
+      "huangzhong": {
+        "wins": 37,
+        "losses": 37,
+        "timeout": 6
+      },
+      "xuhuang": {
+        "wins": 46,
+        "losses": 29,
+        "timeout": 5
+      },
+      "caoren": {
+        "wins": 38,
+        "losses": 41,
+        "timeout": 1
+      },
+      "ganning": {
+        "wins": 44,
+        "losses": 34,
+        "timeout": 2
+      },
+      "lvmeng": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 51,
+        "losses": 27,
+        "timeout": 2
+      },
+      "xushu": {
+        "wins": 48,
+        "losses": 27,
+        "timeout": 5
+      },
+      "sunshangxiang": {
+        "wins": 63,
+        "losses": 15,
+        "timeout": 2
+      },
+      "xiahouyuan": {
+        "wins": 45,
+        "losses": 32,
+        "timeout": 3
+      }
+    },
+    "lvbu": {
+      "liubei": {
+        "wins": 63,
+        "losses": 16,
+        "timeout": 1
+      },
+      "caocao": {
+        "wins": 51,
+        "losses": 28,
+        "timeout": 1
+      },
+      "sunquan": {
+        "wins": 54,
+        "losses": 24,
+        "timeout": 2
+      },
+      "guanyu": {
+        "wins": 47,
+        "losses": 30,
+        "timeout": 3
+      },
+      "zhangfei": {
+        "wins": 44,
+        "losses": 34,
+        "timeout": 2
+      },
+      "zhugeliang": {
+        "wins": 58,
+        "losses": 18,
+        "timeout": 4
+      },
+      "zhouyu": {
+        "wins": 43,
+        "losses": 34,
+        "timeout": 3
+      },
+      "zhaoyun": {
+        "wins": 48,
+        "losses": 30,
+        "timeout": 2
+      },
+      "huangyueying": {
+        "wins": 62,
+        "losses": 16,
+        "timeout": 2
+      },
+      "machao": {
+        "wins": 44,
+        "losses": 35,
+        "timeout": 1
+      },
+      "simayi": {
+        "wins": 59,
+        "losses": 18,
+        "timeout": 3
+      },
+      "huatuo": {
+        "wins": 59,
+        "losses": 18,
+        "timeout": 3
+      },
+      "xiahoudun": {
+        "wins": 46,
+        "losses": 32,
+        "timeout": 2
+      },
+      "daqiao": {
+        "wins": 65,
+        "losses": 15,
+        "timeout": 0
+      },
+      "zhangliao": {
+        "wins": 41,
+        "losses": 35,
+        "timeout": 4
+      },
+      "diaochan": {
+        "wins": 56,
+        "losses": 22,
+        "timeout": 2
+      },
+      "huangzhong": {
+        "wins": 53,
+        "losses": 24,
+        "timeout": 3
+      },
+      "weiyan": {
+        "wins": 57,
+        "losses": 21,
+        "timeout": 2
+      },
+      "xuhuang": {
+        "wins": 55,
+        "losses": 21,
+        "timeout": 4
+      },
+      "caoren": {
+        "wins": 55,
+        "losses": 24,
+        "timeout": 1
+      },
+      "ganning": {
+        "wins": 51,
+        "losses": 21,
+        "timeout": 8
+      },
+      "sunshangxiang": {
+        "wins": 61,
+        "losses": 17,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 50,
+        "losses": 28,
+        "timeout": 2
+      },
+      "lvmeng": {
+        "wins": 49,
+        "losses": 30,
+        "timeout": 1
+      },
+      "xushu": {
+        "wins": 59,
+        "losses": 17,
+        "timeout": 4
+      },
+      "xiahouyuan": {
+        "wins": 49,
+        "losses": 29,
+        "timeout": 2
+      }
+    },
+    "zhaoyun": {
+      "liubei": {
+        "wins": 49,
+        "losses": 30,
+        "timeout": 1
+      },
+      "caocao": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      },
+      "sunquan": {
+        "wins": 44,
+        "losses": 33,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 30,
+        "losses": 48,
+        "timeout": 2
+      },
+      "zhangfei": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "zhugeliang": {
+        "wins": 60,
+        "losses": 19,
+        "timeout": 1
+      },
+      "zhouyu": {
+        "wins": 40,
+        "losses": 37,
+        "timeout": 3
+      },
+      "lvbu": {
+        "wins": 30,
+        "losses": 48,
+        "timeout": 2
+      },
+      "huangyueying": {
+        "wins": 61,
+        "losses": 15,
+        "timeout": 4
+      },
+      "machao": {
+        "wins": 43,
+        "losses": 33,
+        "timeout": 4
+      },
+      "simayi": {
+        "wins": 59,
+        "losses": 19,
+        "timeout": 2
+      },
+      "xiahoudun": {
+        "wins": 49,
+        "losses": 28,
+        "timeout": 3
+      },
+      "zhangliao": {
+        "wins": 18,
+        "losses": 58,
+        "timeout": 4
+      },
+      "daqiao": {
+        "wins": 53,
+        "losses": 26,
+        "timeout": 1
+      },
+      "huatuo": {
+        "wins": 54,
+        "losses": 22,
+        "timeout": 4
+      },
+      "diaochan": {
+        "wins": 62,
+        "losses": 17,
+        "timeout": 1
+      },
+      "caoren": {
+        "wins": 39,
+        "losses": 40,
+        "timeout": 1
+      },
+      "huangzhong": {
+        "wins": 45,
+        "losses": 33,
+        "timeout": 2
+      },
+      "xuhuang": {
+        "wins": 48,
+        "losses": 26,
+        "timeout": 6
+      },
+      "weiyan": {
+        "wins": 46,
+        "losses": 33,
+        "timeout": 1
+      },
+      "ganning": {
+        "wins": 53,
+        "losses": 26,
+        "timeout": 1
+      },
+      "lvmeng": {
+        "wins": 48,
+        "losses": 26,
+        "timeout": 6
+      },
+      "sunshangxiang": {
+        "wins": 64,
+        "losses": 14,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 49,
+        "losses": 28,
+        "timeout": 3
+      },
+      "xushu": {
+        "wins": 58,
+        "losses": 15,
+        "timeout": 7
+      },
+      "xiahouyuan": {
+        "wins": 48,
+        "losses": 29,
+        "timeout": 3
+      }
+    },
+    "machao": {
+      "liubei": {
+        "wins": 37,
+        "losses": 40,
+        "timeout": 3
+      },
+      "caocao": {
+        "wins": 43,
+        "losses": 35,
+        "timeout": 2
+      },
+      "sunquan": {
+        "wins": 39,
+        "losses": 39,
+        "timeout": 2
+      },
+      "guanyu": {
+        "wins": 28,
+        "losses": 50,
+        "timeout": 2
+      },
+      "zhangfei": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "zhugeliang": {
+        "wins": 47,
+        "losses": 24,
+        "timeout": 9
+      },
+      "zhouyu": {
+        "wins": 36,
+        "losses": 40,
+        "timeout": 4
+      },
+      "lvbu": {
+        "wins": 35,
+        "losses": 44,
+        "timeout": 1
+      },
+      "zhaoyun": {
+        "wins": 33,
+        "losses": 43,
+        "timeout": 4
+      },
+      "huangyueying": {
+        "wins": 48,
+        "losses": 28,
+        "timeout": 4
+      },
+      "simayi": {
+        "wins": 47,
+        "losses": 29,
+        "timeout": 4
+      },
+      "daqiao": {
+        "wins": 58,
+        "losses": 19,
+        "timeout": 3
+      },
+      "zhangliao": {
+        "wins": 24,
+        "losses": 53,
+        "timeout": 3
+      },
+      "huatuo": {
+        "wins": 50,
+        "losses": 24,
+        "timeout": 6
+      },
+      "xiahoudun": {
+        "wins": 39,
+        "losses": 39,
+        "timeout": 2
+      },
+      "diaochan": {
+        "wins": 44,
+        "losses": 32,
+        "timeout": 4
+      },
+      "ganning": {
+        "wins": 41,
+        "losses": 36,
+        "timeout": 3
+      },
+      "xuhuang": {
+        "wins": 39,
+        "losses": 39,
+        "timeout": 2
+      },
+      "weiyan": {
+        "wins": 37,
+        "losses": 40,
+        "timeout": 3
+      },
+      "huangzhong": {
+        "wins": 40,
+        "losses": 39,
+        "timeout": 1
+      },
+      "lvmeng": {
+        "wins": 41,
+        "losses": 36,
+        "timeout": 3
+      },
+      "huanggai": {
+        "wins": 35,
+        "losses": 39,
+        "timeout": 6
+      },
+      "sunshangxiang": {
+        "wins": 57,
+        "losses": 21,
+        "timeout": 2
+      },
+      "caoren": {
+        "wins": 37,
+        "losses": 38,
+        "timeout": 5
+      },
+      "xiahouyuan": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "xushu": {
+        "wins": 58,
+        "losses": 17,
+        "timeout": 5
+      }
+    },
+    "huangyueying": {
+      "liubei": {
+        "wins": 24,
+        "losses": 51,
+        "timeout": 5
+      },
+      "caocao": {
+        "wins": 27,
+        "losses": 51,
+        "timeout": 2
+      },
+      "sunquan": {
+        "wins": 34,
+        "losses": 43,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 16,
+        "losses": 59,
+        "timeout": 5
+      },
+      "zhangfei": {
+        "wins": 23,
+        "losses": 56,
+        "timeout": 1
+      },
+      "zhugeliang": {
+        "wins": 36,
+        "losses": 38,
+        "timeout": 6
+      },
+      "zhouyu": {
+        "wins": 23,
+        "losses": 54,
+        "timeout": 3
+      },
+      "lvbu": {
+        "wins": 16,
+        "losses": 62,
+        "timeout": 2
+      },
+      "zhaoyun": {
+        "wins": 15,
+        "losses": 61,
+        "timeout": 4
+      },
+      "machao": {
+        "wins": 28,
+        "losses": 48,
+        "timeout": 4
+      },
+      "simayi": {
+        "wins": 32,
+        "losses": 43,
+        "timeout": 5
+      },
+      "xiahoudun": {
+        "wins": 33,
+        "losses": 41,
+        "timeout": 6
+      },
+      "daqiao": {
+        "wins": 36,
+        "losses": 43,
+        "timeout": 1
+      },
+      "zhangliao": {
+        "wins": 14,
+        "losses": 64,
+        "timeout": 2
+      },
+      "huangzhong": {
+        "wins": 29,
+        "losses": 48,
+        "timeout": 3
+      },
+      "diaochan": {
+        "wins": 38,
+        "losses": 36,
+        "timeout": 6
+      },
+      "huatuo": {
+        "wins": 36,
+        "losses": 36,
+        "timeout": 8
+      },
+      "weiyan": {
+        "wins": 30,
+        "losses": 47,
+        "timeout": 3
+      },
+      "xuhuang": {
+        "wins": 22,
+        "losses": 56,
+        "timeout": 2
+      },
+      "caoren": {
+        "wins": 22,
+        "losses": 54,
+        "timeout": 4
+      },
+      "ganning": {
+        "wins": 33,
+        "losses": 44,
+        "timeout": 3
+      },
+      "lvmeng": {
+        "wins": 29,
+        "losses": 46,
+        "timeout": 5
+      },
+      "huanggai": {
+        "wins": 29,
+        "losses": 47,
+        "timeout": 4
+      },
+      "xiahouyuan": {
+        "wins": 24,
+        "losses": 53,
+        "timeout": 3
+      },
+      "sunshangxiang": {
+        "wins": 39,
+        "losses": 32,
+        "timeout": 9
+      },
+      "xushu": {
+        "wins": 41,
+        "losses": 37,
+        "timeout": 2
+      }
+    },
+    "simayi": {
+      "liubei": {
+        "wins": 17,
+        "losses": 61,
+        "timeout": 2
+      },
+      "caocao": {
+        "wins": 23,
+        "losses": 55,
+        "timeout": 2
+      },
+      "sunquan": {
+        "wins": 20,
+        "losses": 53,
+        "timeout": 7
+      },
+      "guanyu": {
+        "wins": 15,
+        "losses": 62,
+        "timeout": 3
+      },
+      "zhangfei": {
+        "wins": 16,
+        "losses": 61,
+        "timeout": 3
+      },
+      "zhugeliang": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "zhouyu": {
+        "wins": 17,
+        "losses": 58,
+        "timeout": 5
+      },
+      "lvbu": {
+        "wins": 18,
+        "losses": 59,
+        "timeout": 3
+      },
+      "zhaoyun": {
+        "wins": 19,
+        "losses": 59,
+        "timeout": 2
+      },
+      "machao": {
+        "wins": 29,
+        "losses": 47,
+        "timeout": 4
+      },
+      "huangyueying": {
+        "wins": 43,
+        "losses": 32,
+        "timeout": 5
+      },
+      "xiahoudun": {
+        "wins": 25,
+        "losses": 51,
+        "timeout": 4
+      },
+      "huatuo": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "zhangliao": {
+        "wins": 11,
+        "losses": 69,
+        "timeout": 0
+      },
+      "diaochan": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "daqiao": {
+        "wins": 34,
+        "losses": 40,
+        "timeout": 6
+      },
+      "huangzhong": {
+        "wins": 20,
+        "losses": 56,
+        "timeout": 4
+      },
+      "weiyan": {
+        "wins": 19,
+        "losses": 56,
+        "timeout": 5
+      },
+      "xuhuang": {
+        "wins": 22,
+        "losses": 53,
+        "timeout": 5
+      },
+      "caoren": {
+        "wins": 20,
+        "losses": 55,
+        "timeout": 5
+      },
+      "ganning": {
+        "wins": 21,
+        "losses": 51,
+        "timeout": 8
+      },
+      "xushu": {
+        "wins": 41,
+        "losses": 34,
+        "timeout": 5
+      },
+      "lvmeng": {
+        "wins": 26,
+        "losses": 49,
+        "timeout": 5
+      },
+      "xiahouyuan": {
+        "wins": 28,
+        "losses": 51,
+        "timeout": 1
+      },
+      "sunshangxiang": {
+        "wins": 37,
+        "losses": 41,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 25,
+        "losses": 55,
+        "timeout": 0
+      }
+    },
+    "xiahoudun": {
+      "liubei": {
+        "wins": 43,
+        "losses": 33,
+        "timeout": 4
+      },
+      "caocao": {
+        "wins": 34,
+        "losses": 42,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 36,
+        "losses": 41,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 21,
+        "losses": 58,
+        "timeout": 1
+      },
+      "zhangfei": {
+        "wins": 36,
+        "losses": 42,
+        "timeout": 2
+      },
+      "zhugeliang": {
+        "wins": 54,
+        "losses": 22,
+        "timeout": 4
+      },
+      "zhouyu": {
+        "wins": 32,
+        "losses": 48,
+        "timeout": 0
+      },
+      "lvbu": {
+        "wins": 32,
+        "losses": 46,
+        "timeout": 2
+      },
+      "zhaoyun": {
+        "wins": 28,
+        "losses": 49,
+        "timeout": 3
+      },
+      "machao": {
+        "wins": 39,
+        "losses": 39,
+        "timeout": 2
+      },
+      "huangyueying": {
+        "wins": 41,
+        "losses": 33,
+        "timeout": 6
+      },
+      "simayi": {
+        "wins": 51,
+        "losses": 25,
+        "timeout": 4
+      },
+      "daqiao": {
+        "wins": 53,
+        "losses": 25,
+        "timeout": 2
+      },
+      "huatuo": {
+        "wins": 55,
+        "losses": 20,
+        "timeout": 5
+      },
+      "diaochan": {
+        "wins": 44,
+        "losses": 28,
+        "timeout": 8
+      },
+      "zhangliao": {
+        "wins": 23,
+        "losses": 55,
+        "timeout": 2
+      },
+      "huangzhong": {
+        "wins": 45,
+        "losses": 34,
+        "timeout": 1
+      },
+      "xuhuang": {
+        "wins": 40,
+        "losses": 37,
+        "timeout": 3
+      },
+      "weiyan": {
+        "wins": 40,
+        "losses": 40,
+        "timeout": 0
+      },
+      "lvmeng": {
+        "wins": 44,
+        "losses": 34,
+        "timeout": 2
+      },
+      "caoren": {
+        "wins": 37,
+        "losses": 41,
+        "timeout": 2
+      },
+      "ganning": {
+        "wins": 30,
+        "losses": 45,
+        "timeout": 5
+      },
+      "huanggai": {
+        "wins": 34,
+        "losses": 44,
+        "timeout": 2
+      },
+      "sunshangxiang": {
+        "wins": 51,
+        "losses": 23,
+        "timeout": 6
+      },
+      "xiahouyuan": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "xushu": {
+        "wins": 46,
+        "losses": 32,
+        "timeout": 2
+      }
+    },
+    "zhangliao": {
+      "liubei": {
+        "wins": 54,
+        "losses": 19,
+        "timeout": 7
+      },
+      "caocao": {
+        "wins": 60,
+        "losses": 15,
+        "timeout": 5
+      },
+      "sunquan": {
+        "wins": 47,
+        "losses": 29,
+        "timeout": 4
+      },
+      "guanyu": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "zhangfei": {
+        "wins": 52,
+        "losses": 24,
+        "timeout": 4
+      },
+      "zhugeliang": {
+        "wins": 57,
+        "losses": 19,
+        "timeout": 4
+      },
+      "zhouyu": {
+        "wins": 51,
+        "losses": 25,
+        "timeout": 4
+      },
+      "lvbu": {
+        "wins": 35,
+        "losses": 41,
+        "timeout": 4
+      },
+      "zhaoyun": {
+        "wins": 58,
+        "losses": 18,
+        "timeout": 4
+      },
+      "machao": {
+        "wins": 53,
+        "losses": 24,
+        "timeout": 3
+      },
+      "huangyueying": {
+        "wins": 64,
+        "losses": 14,
+        "timeout": 2
+      },
+      "simayi": {
+        "wins": 69,
+        "losses": 11,
+        "timeout": 0
+      },
+      "xiahoudun": {
+        "wins": 55,
+        "losses": 23,
+        "timeout": 2
+      },
+      "daqiao": {
+        "wins": 66,
+        "losses": 13,
+        "timeout": 1
+      },
+      "huatuo": {
+        "wins": 72,
+        "losses": 8,
+        "timeout": 0
+      },
+      "huangzhong": {
+        "wins": 53,
+        "losses": 24,
+        "timeout": 3
+      },
+      "diaochan": {
+        "wins": 61,
+        "losses": 15,
+        "timeout": 4
+      },
+      "weiyan": {
+        "wins": 57,
+        "losses": 22,
+        "timeout": 1
+      },
+      "ganning": {
+        "wins": 60,
+        "losses": 16,
+        "timeout": 4
+      },
+      "caoren": {
+        "wins": 60,
+        "losses": 19,
+        "timeout": 1
+      },
+      "xushu": {
+        "wins": 60,
+        "losses": 19,
+        "timeout": 1
+      },
+      "sunshangxiang": {
+        "wins": 59,
+        "losses": 19,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 53,
+        "losses": 26,
+        "timeout": 1
+      },
+      "xuhuang": {
+        "wins": 44,
+        "losses": 31,
+        "timeout": 5
+      },
+      "lvmeng": {
+        "wins": 58,
+        "losses": 21,
+        "timeout": 1
+      },
+      "xiahouyuan": {
+        "wins": 54,
+        "losses": 25,
+        "timeout": 1
+      }
+    },
+    "daqiao": {
+      "liubei": {
+        "wins": 27,
+        "losses": 52,
+        "timeout": 1
+      },
+      "caocao": {
+        "wins": 27,
+        "losses": 51,
+        "timeout": 2
+      },
+      "sunquan": {
+        "wins": 24,
+        "losses": 54,
+        "timeout": 2
+      },
+      "guanyu": {
+        "wins": 13,
+        "losses": 66,
+        "timeout": 1
+      },
+      "zhangfei": {
+        "wins": 20,
+        "losses": 57,
+        "timeout": 3
+      },
+      "zhugeliang": {
+        "wins": 40,
+        "losses": 39,
+        "timeout": 1
+      },
+      "zhouyu": {
+        "wins": 23,
+        "losses": 55,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 15,
+        "losses": 65,
+        "timeout": 0
+      },
+      "zhaoyun": {
+        "wins": 26,
+        "losses": 53,
+        "timeout": 1
+      },
+      "machao": {
+        "wins": 19,
+        "losses": 58,
+        "timeout": 3
+      },
+      "huangyueying": {
+        "wins": 43,
+        "losses": 36,
+        "timeout": 1
+      },
+      "simayi": {
+        "wins": 40,
+        "losses": 34,
+        "timeout": 6
+      },
+      "xiahoudun": {
+        "wins": 25,
+        "losses": 53,
+        "timeout": 2
+      },
+      "zhangliao": {
+        "wins": 13,
+        "losses": 66,
+        "timeout": 1
+      },
+      "huatuo": {
+        "wins": 32,
+        "losses": 47,
+        "timeout": 1
+      },
+      "diaochan": {
+        "wins": 47,
+        "losses": 32,
+        "timeout": 1
+      },
+      "weiyan": {
+        "wins": 21,
+        "losses": 53,
+        "timeout": 6
+      },
+      "huangzhong": {
+        "wins": 27,
+        "losses": 49,
+        "timeout": 4
+      },
+      "caoren": {
+        "wins": 26,
+        "losses": 53,
+        "timeout": 1
+      },
+      "xuhuang": {
+        "wins": 26,
+        "losses": 50,
+        "timeout": 4
+      },
+      "xushu": {
+        "wins": 35,
+        "losses": 41,
+        "timeout": 4
+      },
+      "ganning": {
+        "wins": 19,
+        "losses": 53,
+        "timeout": 8
+      },
+      "sunshangxiang": {
+        "wins": 39,
+        "losses": 31,
+        "timeout": 10
+      },
+      "lvmeng": {
+        "wins": 25,
+        "losses": 54,
+        "timeout": 1
+      },
+      "xiahouyuan": {
+        "wins": 22,
+        "losses": 55,
+        "timeout": 3
+      },
+      "huanggai": {
+        "wins": 30,
+        "losses": 47,
+        "timeout": 3
+      }
+    },
+    "huatuo": {
+      "liubei": {
+        "wins": 24,
+        "losses": 52,
+        "timeout": 4
+      },
+      "caocao": {
+        "wins": 27,
+        "losses": 49,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 25,
+        "losses": 53,
+        "timeout": 2
+      },
+      "guanyu": {
+        "wins": 16,
+        "losses": 63,
+        "timeout": 1
+      },
+      "zhangfei": {
+        "wins": 19,
+        "losses": 57,
+        "timeout": 4
+      },
+      "zhugeliang": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "zhouyu": {
+        "wins": 25,
+        "losses": 53,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 18,
+        "losses": 59,
+        "timeout": 3
+      },
+      "zhaoyun": {
+        "wins": 22,
+        "losses": 54,
+        "timeout": 4
+      },
+      "machao": {
+        "wins": 24,
+        "losses": 50,
+        "timeout": 6
+      },
+      "huangyueying": {
+        "wins": 36,
+        "losses": 36,
+        "timeout": 8
+      },
+      "simayi": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "xiahoudun": {
+        "wins": 20,
+        "losses": 55,
+        "timeout": 5
+      },
+      "zhangliao": {
+        "wins": 8,
+        "losses": 72,
+        "timeout": 0
+      },
+      "daqiao": {
+        "wins": 47,
+        "losses": 32,
+        "timeout": 1
+      },
+      "diaochan": {
+        "wins": 44,
+        "losses": 35,
+        "timeout": 1
+      },
+      "huangzhong": {
+        "wins": 26,
+        "losses": 54,
+        "timeout": 0
+      },
+      "weiyan": {
+        "wins": 26,
+        "losses": 53,
+        "timeout": 1
+      },
+      "xuhuang": {
+        "wins": 21,
+        "losses": 56,
+        "timeout": 3
+      },
+      "ganning": {
+        "wins": 24,
+        "losses": 52,
+        "timeout": 4
+      },
+      "sunshangxiang": {
+        "wins": 36,
+        "losses": 41,
+        "timeout": 3
+      },
+      "lvmeng": {
+        "wins": 21,
+        "losses": 56,
+        "timeout": 3
+      },
+      "caoren": {
+        "wins": 26,
+        "losses": 52,
+        "timeout": 2
+      },
+      "xushu": {
+        "wins": 38,
+        "losses": 41,
+        "timeout": 1
+      },
+      "huanggai": {
+        "wins": 22,
+        "losses": 54,
+        "timeout": 4
+      },
+      "xiahouyuan": {
+        "wins": 24,
+        "losses": 54,
+        "timeout": 2
+      }
+    },
+    "diaochan": {
+      "liubei": {
+        "wins": 19,
+        "losses": 56,
+        "timeout": 5
+      },
+      "caocao": {
+        "wins": 24,
+        "losses": 52,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 25,
+        "losses": 52,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 15,
+        "losses": 64,
+        "timeout": 1
+      },
+      "zhangfei": {
+        "wins": 28,
+        "losses": 51,
+        "timeout": 1
+      },
+      "zhugeliang": {
+        "wins": 36,
+        "losses": 39,
+        "timeout": 5
+      },
+      "zhouyu": {
+        "wins": 21,
+        "losses": 53,
+        "timeout": 6
+      },
+      "lvbu": {
+        "wins": 22,
+        "losses": 56,
+        "timeout": 2
+      },
+      "zhaoyun": {
+        "wins": 17,
+        "losses": 62,
+        "timeout": 1
+      },
+      "machao": {
+        "wins": 32,
+        "losses": 44,
+        "timeout": 4
+      },
+      "huangyueying": {
+        "wins": 36,
+        "losses": 38,
+        "timeout": 6
+      },
+      "simayi": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "xiahoudun": {
+        "wins": 28,
+        "losses": 44,
+        "timeout": 8
+      },
+      "zhangliao": {
+        "wins": 15,
+        "losses": 61,
+        "timeout": 4
+      },
+      "daqiao": {
+        "wins": 32,
+        "losses": 47,
+        "timeout": 1
+      },
+      "huatuo": {
+        "wins": 35,
+        "losses": 44,
+        "timeout": 1
+      },
+      "huangzhong": {
+        "wins": 20,
+        "losses": 57,
+        "timeout": 3
+      },
+      "weiyan": {
+        "wins": 23,
+        "losses": 51,
+        "timeout": 6
+      },
+      "xuhuang": {
+        "wins": 34,
+        "losses": 45,
+        "timeout": 1
+      },
+      "caoren": {
+        "wins": 23,
+        "losses": 52,
+        "timeout": 5
+      },
+      "ganning": {
+        "wins": 22,
+        "losses": 53,
+        "timeout": 5
+      },
+      "sunshangxiang": {
+        "wins": 37,
+        "losses": 41,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 21,
+        "losses": 53,
+        "timeout": 6
+      },
+      "lvmeng": {
+        "wins": 27,
+        "losses": 49,
+        "timeout": 4
+      },
+      "xiahouyuan": {
+        "wins": 22,
+        "losses": 52,
+        "timeout": 6
+      },
+      "xushu": {
+        "wins": 37,
+        "losses": 37,
+        "timeout": 6
+      }
+    },
+    "huangzhong": {
+      "liubei": {
+        "wins": 36,
+        "losses": 43,
+        "timeout": 1
+      },
+      "caocao": {
+        "wins": 39,
+        "losses": 32,
+        "timeout": 9
+      },
+      "sunquan": {
+        "wins": 32,
+        "losses": 45,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 30,
+        "losses": 47,
+        "timeout": 3
+      },
+      "zhangfei": {
+        "wins": 41,
+        "losses": 38,
+        "timeout": 1
+      },
+      "zhugeliang": {
+        "wins": 53,
+        "losses": 21,
+        "timeout": 6
+      },
+      "zhouyu": {
+        "wins": 37,
+        "losses": 37,
+        "timeout": 6
+      },
+      "lvbu": {
+        "wins": 24,
+        "losses": 53,
+        "timeout": 3
+      },
+      "zhaoyun": {
+        "wins": 33,
+        "losses": 45,
+        "timeout": 2
+      },
+      "machao": {
+        "wins": 39,
+        "losses": 40,
+        "timeout": 1
+      },
+      "huangyueying": {
+        "wins": 48,
+        "losses": 29,
+        "timeout": 3
+      },
+      "simayi": {
+        "wins": 56,
+        "losses": 20,
+        "timeout": 4
+      },
+      "xiahoudun": {
+        "wins": 34,
+        "losses": 45,
+        "timeout": 1
+      },
+      "zhangliao": {
+        "wins": 24,
+        "losses": 53,
+        "timeout": 3
+      },
+      "daqiao": {
+        "wins": 49,
+        "losses": 27,
+        "timeout": 4
+      },
+      "huatuo": {
+        "wins": 54,
+        "losses": 26,
+        "timeout": 0
+      },
+      "diaochan": {
+        "wins": 57,
+        "losses": 20,
+        "timeout": 3
+      },
+      "xuhuang": {
+        "wins": 42,
+        "losses": 34,
+        "timeout": 4
+      },
+      "caoren": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "weiyan": {
+        "wins": 41,
+        "losses": 35,
+        "timeout": 4
+      },
+      "ganning": {
+        "wins": 35,
+        "losses": 40,
+        "timeout": 5
+      },
+      "lvmeng": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "xiahouyuan": {
+        "wins": 36,
+        "losses": 38,
+        "timeout": 6
+      },
+      "huanggai": {
+        "wins": 28,
+        "losses": 49,
+        "timeout": 3
+      },
+      "sunshangxiang": {
+        "wins": 54,
+        "losses": 23,
+        "timeout": 3
+      },
+      "xushu": {
+        "wins": 49,
+        "losses": 29,
+        "timeout": 2
+      }
+    },
+    "weiyan": {
+      "liubei": {
+        "wins": 32,
+        "losses": 45,
+        "timeout": 3
+      },
+      "caocao": {
+        "wins": 32,
+        "losses": 44,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 36,
+        "losses": 41,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 31,
+        "losses": 45,
+        "timeout": 4
+      },
+      "zhangfei": {
+        "wins": 31,
+        "losses": 44,
+        "timeout": 5
+      },
+      "zhugeliang": {
+        "wins": 52,
+        "losses": 26,
+        "timeout": 2
+      },
+      "zhouyu": {
+        "wins": 30,
+        "losses": 43,
+        "timeout": 7
+      },
+      "lvbu": {
+        "wins": 21,
+        "losses": 57,
+        "timeout": 2
+      },
+      "zhaoyun": {
+        "wins": 33,
+        "losses": 46,
+        "timeout": 1
+      },
+      "machao": {
+        "wins": 40,
+        "losses": 37,
+        "timeout": 3
+      },
+      "huangyueying": {
+        "wins": 47,
+        "losses": 30,
+        "timeout": 3
+      },
+      "simayi": {
+        "wins": 56,
+        "losses": 19,
+        "timeout": 5
+      },
+      "xiahoudun": {
+        "wins": 40,
+        "losses": 40,
+        "timeout": 0
+      },
+      "zhangliao": {
+        "wins": 22,
+        "losses": 57,
+        "timeout": 1
+      },
+      "daqiao": {
+        "wins": 53,
+        "losses": 21,
+        "timeout": 6
+      },
+      "huatuo": {
+        "wins": 53,
+        "losses": 26,
+        "timeout": 1
+      },
+      "diaochan": {
+        "wins": 51,
+        "losses": 23,
+        "timeout": 6
+      },
+      "huangzhong": {
+        "wins": 35,
+        "losses": 41,
+        "timeout": 4
+      },
+      "ganning": {
+        "wins": 40,
+        "losses": 35,
+        "timeout": 5
+      },
+      "caoren": {
+        "wins": 36,
+        "losses": 43,
+        "timeout": 1
+      },
+      "xuhuang": {
+        "wins": 41,
+        "losses": 35,
+        "timeout": 4
+      },
+      "lvmeng": {
+        "wins": 30,
+        "losses": 42,
+        "timeout": 8
+      },
+      "xushu": {
+        "wins": 51,
+        "losses": 28,
+        "timeout": 1
+      },
+      "sunshangxiang": {
+        "wins": 49,
+        "losses": 29,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 41,
+        "losses": 38,
+        "timeout": 1
+      },
+      "xiahouyuan": {
+        "wins": 35,
+        "losses": 37,
+        "timeout": 8
+      }
+    },
+    "xuhuang": {
+      "liubei": {
+        "wins": 33,
+        "losses": 41,
+        "timeout": 6
+      },
+      "caocao": {
+        "wins": 33,
+        "losses": 42,
+        "timeout": 5
+      },
+      "sunquan": {
+        "wins": 31,
+        "losses": 44,
+        "timeout": 5
+      },
+      "guanyu": {
+        "wins": 25,
+        "losses": 53,
+        "timeout": 2
+      },
+      "zhangfei": {
+        "wins": 34,
+        "losses": 42,
+        "timeout": 4
+      },
+      "zhugeliang": {
+        "wins": 52,
+        "losses": 28,
+        "timeout": 0
+      },
+      "zhouyu": {
+        "wins": 29,
+        "losses": 46,
+        "timeout": 5
+      },
+      "lvbu": {
+        "wins": 21,
+        "losses": 55,
+        "timeout": 4
+      },
+      "zhaoyun": {
+        "wins": 26,
+        "losses": 48,
+        "timeout": 6
+      },
+      "machao": {
+        "wins": 39,
+        "losses": 39,
+        "timeout": 2
+      },
+      "huangyueying": {
+        "wins": 56,
+        "losses": 22,
+        "timeout": 2
+      },
+      "simayi": {
+        "wins": 53,
+        "losses": 22,
+        "timeout": 5
+      },
+      "xiahoudun": {
+        "wins": 37,
+        "losses": 40,
+        "timeout": 3
+      },
+      "zhangliao": {
+        "wins": 31,
+        "losses": 44,
+        "timeout": 5
+      },
+      "daqiao": {
+        "wins": 50,
+        "losses": 26,
+        "timeout": 4
+      },
+      "huatuo": {
+        "wins": 56,
+        "losses": 21,
+        "timeout": 3
+      },
+      "diaochan": {
+        "wins": 45,
+        "losses": 34,
+        "timeout": 1
+      },
+      "huangzhong": {
+        "wins": 34,
+        "losses": 42,
+        "timeout": 4
+      },
+      "weiyan": {
+        "wins": 35,
+        "losses": 41,
+        "timeout": 4
+      },
+      "lvmeng": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "caoren": {
+        "wins": 34,
+        "losses": 39,
+        "timeout": 7
+      },
+      "ganning": {
+        "wins": 37,
+        "losses": 40,
+        "timeout": 3
+      },
+      "huanggai": {
+        "wins": 43,
+        "losses": 36,
+        "timeout": 1
+      },
+      "xushu": {
+        "wins": 51,
+        "losses": 26,
+        "timeout": 3
+      },
+      "sunshangxiang": {
+        "wins": 52,
+        "losses": 24,
+        "timeout": 4
+      },
+      "xiahouyuan": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      }
+    },
+    "caoren": {
+      "liubei": {
+        "wins": 40,
+        "losses": 36,
+        "timeout": 4
+      },
+      "caocao": {
+        "wins": 37,
+        "losses": 39,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 35,
+        "losses": 43,
+        "timeout": 2
+      },
+      "guanyu": {
+        "wins": 28,
+        "losses": 52,
+        "timeout": 0
+      },
+      "zhangfei": {
+        "wins": 38,
+        "losses": 37,
+        "timeout": 5
+      },
+      "zhugeliang": {
+        "wins": 55,
+        "losses": 22,
+        "timeout": 3
+      },
+      "zhouyu": {
+        "wins": 41,
+        "losses": 38,
+        "timeout": 1
+      },
+      "lvbu": {
+        "wins": 24,
+        "losses": 55,
+        "timeout": 1
+      },
+      "zhaoyun": {
+        "wins": 40,
+        "losses": 39,
+        "timeout": 1
+      },
+      "machao": {
+        "wins": 38,
+        "losses": 37,
+        "timeout": 5
+      },
+      "huangyueying": {
+        "wins": 54,
+        "losses": 22,
+        "timeout": 4
+      },
+      "simayi": {
+        "wins": 55,
+        "losses": 20,
+        "timeout": 5
+      },
+      "xiahoudun": {
+        "wins": 41,
+        "losses": 37,
+        "timeout": 2
+      },
+      "zhangliao": {
+        "wins": 19,
+        "losses": 60,
+        "timeout": 1
+      },
+      "daqiao": {
+        "wins": 53,
+        "losses": 26,
+        "timeout": 1
+      },
+      "huatuo": {
+        "wins": 52,
+        "losses": 26,
+        "timeout": 2
+      },
+      "diaochan": {
+        "wins": 52,
+        "losses": 23,
+        "timeout": 5
+      },
+      "huangzhong": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      },
+      "weiyan": {
+        "wins": 43,
+        "losses": 36,
+        "timeout": 1
+      },
+      "xuhuang": {
+        "wins": 39,
+        "losses": 34,
+        "timeout": 7
+      },
+      "ganning": {
+        "wins": 39,
+        "losses": 40,
+        "timeout": 1
+      },
+      "sunshangxiang": {
+        "wins": 47,
+        "losses": 33,
+        "timeout": 0
+      },
+      "lvmeng": {
+        "wins": 43,
+        "losses": 36,
+        "timeout": 1
+      },
+      "huanggai": {
+        "wins": 35,
+        "losses": 39,
+        "timeout": 6
+      },
+      "xiahouyuan": {
+        "wins": 31,
+        "losses": 47,
+        "timeout": 2
+      },
+      "xushu": {
+        "wins": 58,
+        "losses": 21,
+        "timeout": 1
+      }
+    },
+    "ganning": {
+      "liubei": {
+        "wins": 37,
+        "losses": 40,
+        "timeout": 3
+      },
+      "caocao": {
+        "wins": 40,
+        "losses": 36,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 37,
+        "losses": 41,
+        "timeout": 2
+      },
+      "guanyu": {
+        "wins": 35,
+        "losses": 41,
+        "timeout": 4
+      },
+      "zhangfei": {
+        "wins": 34,
+        "losses": 40,
+        "timeout": 6
+      },
+      "zhugeliang": {
+        "wins": 51,
+        "losses": 24,
+        "timeout": 5
+      },
+      "zhouyu": {
+        "wins": 34,
+        "losses": 44,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 21,
+        "losses": 51,
+        "timeout": 8
+      },
+      "zhaoyun": {
+        "wins": 26,
+        "losses": 53,
+        "timeout": 1
+      },
+      "machao": {
+        "wins": 36,
+        "losses": 41,
+        "timeout": 3
+      },
+      "huangyueying": {
+        "wins": 44,
+        "losses": 33,
+        "timeout": 3
+      },
+      "simayi": {
+        "wins": 51,
+        "losses": 21,
+        "timeout": 8
+      },
+      "xiahoudun": {
+        "wins": 45,
+        "losses": 30,
+        "timeout": 5
+      },
+      "zhangliao": {
+        "wins": 16,
+        "losses": 60,
+        "timeout": 4
+      },
+      "daqiao": {
+        "wins": 53,
+        "losses": 19,
+        "timeout": 8
+      },
+      "huatuo": {
+        "wins": 52,
+        "losses": 24,
+        "timeout": 4
+      },
+      "diaochan": {
+        "wins": 53,
+        "losses": 22,
+        "timeout": 5
+      },
+      "huangzhong": {
+        "wins": 40,
+        "losses": 35,
+        "timeout": 5
+      },
+      "weiyan": {
+        "wins": 35,
+        "losses": 40,
+        "timeout": 5
+      },
+      "xuhuang": {
+        "wins": 40,
+        "losses": 37,
+        "timeout": 3
+      },
+      "caoren": {
+        "wins": 40,
+        "losses": 39,
+        "timeout": 1
+      },
+      "xiahouyuan": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 43,
+        "losses": 34,
+        "timeout": 3
+      },
+      "lvmeng": {
+        "wins": 34,
+        "losses": 44,
+        "timeout": 2
+      },
+      "sunshangxiang": {
+        "wins": 42,
+        "losses": 34,
+        "timeout": 4
+      },
+      "xushu": {
+        "wins": 49,
+        "losses": 29,
+        "timeout": 2
+      }
+    },
+    "lvmeng": {
+      "liubei": {
+        "wins": 37,
+        "losses": 40,
+        "timeout": 3
+      },
+      "caocao": {
+        "wins": 39,
+        "losses": 35,
+        "timeout": 6
+      },
+      "sunquan": {
+        "wins": 30,
+        "losses": 45,
+        "timeout": 5
+      },
+      "guanyu": {
+        "wins": 29,
+        "losses": 45,
+        "timeout": 6
+      },
+      "zhangfei": {
+        "wins": 41,
+        "losses": 35,
+        "timeout": 4
+      },
+      "zhugeliang": {
+        "wins": 44,
+        "losses": 33,
+        "timeout": 3
+      },
+      "zhouyu": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 30,
+        "losses": 49,
+        "timeout": 1
+      },
+      "zhaoyun": {
+        "wins": 26,
+        "losses": 48,
+        "timeout": 6
+      },
+      "machao": {
+        "wins": 36,
+        "losses": 41,
+        "timeout": 3
+      },
+      "huangyueying": {
+        "wins": 46,
+        "losses": 29,
+        "timeout": 5
+      },
+      "simayi": {
+        "wins": 49,
+        "losses": 26,
+        "timeout": 5
+      },
+      "xiahoudun": {
+        "wins": 34,
+        "losses": 44,
+        "timeout": 2
+      },
+      "zhangliao": {
+        "wins": 21,
+        "losses": 58,
+        "timeout": 1
+      },
+      "daqiao": {
+        "wins": 54,
+        "losses": 25,
+        "timeout": 1
+      },
+      "huatuo": {
+        "wins": 56,
+        "losses": 21,
+        "timeout": 3
+      },
+      "diaochan": {
+        "wins": 49,
+        "losses": 27,
+        "timeout": 4
+      },
+      "huangzhong": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "weiyan": {
+        "wins": 42,
+        "losses": 30,
+        "timeout": 8
+      },
+      "xuhuang": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "caoren": {
+        "wins": 36,
+        "losses": 43,
+        "timeout": 1
+      },
+      "ganning": {
+        "wins": 44,
+        "losses": 34,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 39,
+        "losses": 38,
+        "timeout": 3
+      },
+      "xushu": {
+        "wins": 52,
+        "losses": 24,
+        "timeout": 4
+      },
+      "sunshangxiang": {
+        "wins": 54,
+        "losses": 23,
+        "timeout": 3
+      },
+      "xiahouyuan": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      }
+    },
+    "huanggai": {
+      "liubei": {
+        "wins": 39,
+        "losses": 37,
+        "timeout": 4
+      },
+      "caocao": {
+        "wins": 44,
+        "losses": 32,
+        "timeout": 4
+      },
+      "sunquan": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 34,
+        "losses": 45,
+        "timeout": 1
+      },
+      "zhangfei": {
+        "wins": 43,
+        "losses": 34,
+        "timeout": 3
+      },
+      "zhugeliang": {
+        "wins": 50,
+        "losses": 24,
+        "timeout": 6
+      },
+      "zhouyu": {
+        "wins": 27,
+        "losses": 51,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 28,
+        "losses": 50,
+        "timeout": 2
+      },
+      "zhaoyun": {
+        "wins": 28,
+        "losses": 49,
+        "timeout": 3
+      },
+      "machao": {
+        "wins": 39,
+        "losses": 35,
+        "timeout": 6
+      },
+      "huangyueying": {
+        "wins": 47,
+        "losses": 29,
+        "timeout": 4
+      },
+      "simayi": {
+        "wins": 55,
+        "losses": 25,
+        "timeout": 0
+      },
+      "xiahoudun": {
+        "wins": 44,
+        "losses": 34,
+        "timeout": 2
+      },
+      "zhangliao": {
+        "wins": 26,
+        "losses": 53,
+        "timeout": 1
+      },
+      "daqiao": {
+        "wins": 47,
+        "losses": 30,
+        "timeout": 3
+      },
+      "huatuo": {
+        "wins": 54,
+        "losses": 22,
+        "timeout": 4
+      },
+      "diaochan": {
+        "wins": 53,
+        "losses": 21,
+        "timeout": 6
+      },
+      "huangzhong": {
+        "wins": 49,
+        "losses": 28,
+        "timeout": 3
+      },
+      "weiyan": {
+        "wins": 38,
+        "losses": 41,
+        "timeout": 1
+      },
+      "xuhuang": {
+        "wins": 36,
+        "losses": 43,
+        "timeout": 1
+      },
+      "caoren": {
+        "wins": 39,
+        "losses": 35,
+        "timeout": 6
+      },
+      "ganning": {
+        "wins": 34,
+        "losses": 43,
+        "timeout": 3
+      },
+      "lvmeng": {
+        "wins": 38,
+        "losses": 39,
+        "timeout": 3
+      },
+      "sunshangxiang": {
+        "wins": 59,
+        "losses": 16,
+        "timeout": 5
+      },
+      "xiahouyuan": {
+        "wins": 46,
+        "losses": 32,
+        "timeout": 2
+      },
+      "xushu": {
+        "wins": 51,
+        "losses": 29,
+        "timeout": 0
+      }
+    },
+    "xiahouyuan": {
+      "liubei": {
+        "wins": 38,
+        "losses": 38,
+        "timeout": 4
+      },
+      "caocao": {
+        "wins": 39,
+        "losses": 36,
+        "timeout": 5
+      },
+      "sunquan": {
+        "wins": 34,
+        "losses": 43,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 27,
+        "losses": 50,
+        "timeout": 3
+      },
+      "zhangfei": {
+        "wins": 34,
+        "losses": 45,
+        "timeout": 1
+      },
+      "zhugeliang": {
+        "wins": 53,
+        "losses": 23,
+        "timeout": 4
+      },
+      "zhouyu": {
+        "wins": 32,
+        "losses": 45,
+        "timeout": 3
+      },
+      "lvbu": {
+        "wins": 29,
+        "losses": 49,
+        "timeout": 2
+      },
+      "zhaoyun": {
+        "wins": 29,
+        "losses": 48,
+        "timeout": 3
+      },
+      "machao": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      },
+      "huangyueying": {
+        "wins": 53,
+        "losses": 24,
+        "timeout": 3
+      },
+      "simayi": {
+        "wins": 51,
+        "losses": 28,
+        "timeout": 1
+      },
+      "xiahoudun": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      },
+      "zhangliao": {
+        "wins": 25,
+        "losses": 54,
+        "timeout": 1
+      },
+      "daqiao": {
+        "wins": 55,
+        "losses": 22,
+        "timeout": 3
+      },
+      "huatuo": {
+        "wins": 54,
+        "losses": 24,
+        "timeout": 2
+      },
+      "diaochan": {
+        "wins": 52,
+        "losses": 22,
+        "timeout": 6
+      },
+      "huangzhong": {
+        "wins": 38,
+        "losses": 36,
+        "timeout": 6
+      },
+      "weiyan": {
+        "wins": 37,
+        "losses": 35,
+        "timeout": 8
+      },
+      "xuhuang": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "caoren": {
+        "wins": 47,
+        "losses": 31,
+        "timeout": 2
+      },
+      "ganning": {
+        "wins": 40,
+        "losses": 38,
+        "timeout": 2
+      },
+      "lvmeng": {
+        "wins": 38,
+        "losses": 40,
+        "timeout": 2
+      },
+      "huanggai": {
+        "wins": 32,
+        "losses": 46,
+        "timeout": 2
+      },
+      "sunshangxiang": {
+        "wins": 60,
+        "losses": 14,
+        "timeout": 6
+      },
+      "xushu": {
+        "wins": 51,
+        "losses": 28,
+        "timeout": 1
+      }
+    },
+    "sunshangxiang": {
+      "liubei": {
+        "wins": 29,
+        "losses": 49,
+        "timeout": 2
+      },
+      "caocao": {
+        "wins": 18,
+        "losses": 60,
+        "timeout": 2
+      },
+      "sunquan": {
+        "wins": 24,
+        "losses": 49,
+        "timeout": 7
+      },
+      "guanyu": {
+        "wins": 19,
+        "losses": 58,
+        "timeout": 3
+      },
+      "zhangfei": {
+        "wins": 26,
+        "losses": 47,
+        "timeout": 7
+      },
+      "zhugeliang": {
+        "wins": 37,
+        "losses": 36,
+        "timeout": 7
+      },
+      "zhouyu": {
+        "wins": 15,
+        "losses": 63,
+        "timeout": 2
+      },
+      "lvbu": {
+        "wins": 17,
+        "losses": 61,
+        "timeout": 2
+      },
+      "zhaoyun": {
+        "wins": 14,
+        "losses": 64,
+        "timeout": 2
+      },
+      "machao": {
+        "wins": 21,
+        "losses": 57,
+        "timeout": 2
+      },
+      "huangyueying": {
+        "wins": 32,
+        "losses": 39,
+        "timeout": 9
+      },
+      "simayi": {
+        "wins": 41,
+        "losses": 37,
+        "timeout": 2
+      },
+      "xiahoudun": {
+        "wins": 23,
+        "losses": 51,
+        "timeout": 6
+      },
+      "zhangliao": {
+        "wins": 19,
+        "losses": 59,
+        "timeout": 2
+      },
+      "daqiao": {
+        "wins": 31,
+        "losses": 39,
+        "timeout": 10
+      },
+      "huatuo": {
+        "wins": 41,
+        "losses": 36,
+        "timeout": 3
+      },
+      "diaochan": {
+        "wins": 41,
+        "losses": 37,
+        "timeout": 2
+      },
+      "huangzhong": {
+        "wins": 23,
+        "losses": 54,
+        "timeout": 3
+      },
+      "weiyan": {
+        "wins": 29,
+        "losses": 49,
+        "timeout": 2
+      },
+      "xuhuang": {
+        "wins": 24,
+        "losses": 52,
+        "timeout": 4
+      },
+      "caoren": {
+        "wins": 33,
+        "losses": 47,
+        "timeout": 0
+      },
+      "ganning": {
+        "wins": 34,
+        "losses": 42,
+        "timeout": 4
+      },
+      "lvmeng": {
+        "wins": 23,
+        "losses": 54,
+        "timeout": 3
+      },
+      "huanggai": {
+        "wins": 16,
+        "losses": 59,
+        "timeout": 5
+      },
+      "xiahouyuan": {
+        "wins": 14,
+        "losses": 60,
+        "timeout": 6
+      },
+      "xushu": {
+        "wins": 41,
+        "losses": 36,
+        "timeout": 3
+      }
+    },
+    "xushu": {
+      "liubei": {
+        "wins": 21,
+        "losses": 53,
+        "timeout": 6
+      },
+      "caocao": {
+        "wins": 23,
+        "losses": 55,
+        "timeout": 2
+      },
+      "sunquan": {
+        "wins": 25,
+        "losses": 52,
+        "timeout": 3
+      },
+      "guanyu": {
+        "wins": 16,
+        "losses": 62,
+        "timeout": 2
+      },
+      "zhangfei": {
+        "wins": 30,
+        "losses": 44,
+        "timeout": 6
+      },
+      "zhugeliang": {
+        "wins": 35,
+        "losses": 43,
+        "timeout": 2
+      },
+      "zhouyu": {
+        "wins": 27,
+        "losses": 48,
+        "timeout": 5
+      },
+      "lvbu": {
+        "wins": 17,
+        "losses": 59,
+        "timeout": 4
+      },
+      "zhaoyun": {
+        "wins": 15,
+        "losses": 58,
+        "timeout": 7
+      },
+      "machao": {
+        "wins": 17,
+        "losses": 58,
+        "timeout": 5
+      },
+      "huangyueying": {
+        "wins": 37,
+        "losses": 41,
+        "timeout": 2
+      },
+      "simayi": {
+        "wins": 34,
+        "losses": 41,
+        "timeout": 5
+      },
+      "xiahoudun": {
+        "wins": 32,
+        "losses": 46,
+        "timeout": 2
+      },
+      "zhangliao": {
+        "wins": 19,
+        "losses": 60,
+        "timeout": 1
+      },
+      "daqiao": {
+        "wins": 41,
+        "losses": 35,
+        "timeout": 4
+      },
+      "huatuo": {
+        "wins": 41,
+        "losses": 38,
+        "timeout": 1
+      },
+      "diaochan": {
+        "wins": 37,
+        "losses": 37,
+        "timeout": 6
+      },
+      "huangzhong": {
+        "wins": 29,
+        "losses": 49,
+        "timeout": 2
+      },
+      "weiyan": {
+        "wins": 28,
+        "losses": 51,
+        "timeout": 1
+      },
+      "xuhuang": {
+        "wins": 26,
+        "losses": 51,
+        "timeout": 3
+      },
+      "caoren": {
+        "wins": 21,
+        "losses": 58,
+        "timeout": 1
+      },
+      "ganning": {
+        "wins": 29,
+        "losses": 49,
+        "timeout": 2
+      },
+      "lvmeng": {
+        "wins": 24,
+        "losses": 52,
+        "timeout": 4
+      },
+      "huanggai": {
+        "wins": 29,
+        "losses": 51,
+        "timeout": 0
+      },
+      "sunshangxiang": {
+        "wins": 36,
+        "losses": 41,
+        "timeout": 3
+      },
+      "xiahouyuan": {
+        "wins": 28,
+        "losses": 51,
+        "timeout": 1
+      }
+    }
+  },
+  "names": {
+    "liubei": "刘备",
+    "caocao": "曹操",
+    "sunquan": "孙权",
+    "guanyu": "界关羽",
+    "zhangfei": "张飞",
+    "zhugeliang": "诸葛亮",
+    "zhouyu": "周瑜",
+    "lvbu": "吕布",
+    "zhaoyun": "界赵云",
+    "machao": "马超",
+    "huangyueying": "黄月英",
+    "simayi": "司马懿",
+    "xiahoudun": "夏侯惇",
+    "zhangliao": "界张辽",
+    "daqiao": "大乔",
+    "huatuo": "华佗",
+    "diaochan": "貂蝉",
+    "huangzhong": "黄忠",
+    "weiyan": "魏延",
+    "xuhuang": "徐晃",
+    "caoren": "曹仁",
+    "ganning": "甘宁",
+    "lvmeng": "吕蒙",
+    "huanggai": "黄盖",
+    "xiahouyuan": "夏侯渊",
+    "sunshangxiang": "孙尚香",
+    "xushu": "徐庶"
+  }
+}

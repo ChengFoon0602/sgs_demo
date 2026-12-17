@@ -1,0 +1,3047 @@
+{
+  "meta": {
+    "games": 60000,
+    "pool": 28,
+    "workers": 14,
+    "difficulty": "hard",
+    "elapsed_s": 93.1,
+    "max_rounds": 200,
+    "rules": "symmetric 2v2: equal HP, no lord/lord skills, no death rewards, open teams, win = opponent team wiped; random start seat + random within-team seat order"
+  },
+  "names": {
+    "liubei": "刘备",
+    "caocao": "曹操",
+    "sunquan": "孙权",
+    "guanyu": "界关羽",
+    "zhangfei": "张飞",
+    "zhugeliang": "诸葛亮",
+    "zhouyu": "周瑜",
+    "lvbu": "吕布",
+    "zhaoyun": "界赵云",
+    "machao": "马超",
+    "huangyueying": "黄月英",
+    "simayi": "司马懿",
+    "xiahoudun": "夏侯惇",
+    "zhangliao": "界张辽",
+    "daqiao": "大乔",
+    "huatuo": "华佗",
+    "diaochan": "貂蝉",
+    "huangzhong": "黄忠",
+    "weiyan": "魏延",
+    "xuhuang": "徐晃",
+    "caoren": "曹仁",
+    "ganning": "甘宁",
+    "lvmeng": "吕蒙",
+    "huanggai": "黄盖",
+    "xiahouyuan": "夏侯渊",
+    "sunshangxiang": "孙尚香",
+    "xushu": "徐庶",
+    "chendao": "陈到"
+  },
+  "max_hp": {
+    "liubei": 4,
+    "caocao": 4,
+    "sunquan": 4,
+    "guanyu": 4,
+    "zhangfei": 4,
+    "zhugeliang": 3,
+    "zhouyu": 3,
+    "lvbu": 4,
+    "zhaoyun": 4,
+    "machao": 4,
+    "huangyueying": 3,
+    "simayi": 3,
+    "xiahoudun": 4,
+    "zhangliao": 4,
+    "daqiao": 3,
+    "huatuo": 3,
+    "diaochan": 3,
+    "huangzhong": 4,
+    "weiyan": 4,
+    "xuhuang": 4,
+    "caoren": 4,
+    "ganning": 4,
+    "lvmeng": 4,
+    "huanggai": 4,
+    "xiahouyuan": 4,
+    "sunshangxiang": 3,
+    "xushu": 3,
+    "chendao": 3
+  },
+  "ranking": [
+    {
+      "id": "guanyu",
+      "name": "界关羽",
+      "max_hp": 4,
+      "wins": 5101,
+      "losses": 3434,
+      "games": 8535,
+      "winrate": 0.5977,
+      "se": 0.0053
+    },
+    {
+      "id": "lvbu",
+      "name": "吕布",
+      "max_hp": 4,
+      "wins": 4976,
+      "losses": 3512,
+      "games": 8488,
+      "winrate": 0.5862,
+      "se": 0.0053
+    },
+    {
+      "id": "zhaoyun",
+      "name": "界赵云",
+      "max_hp": 4,
+      "wins": 4836,
+      "losses": 3703,
+      "games": 8539,
+      "winrate": 0.5663,
+      "se": 0.0054
+    },
+    {
+      "id": "zhouyu",
+      "name": "周瑜",
+      "max_hp": 3,
+      "wins": 4765,
+      "losses": 3748,
+      "games": 8513,
+      "winrate": 0.5597,
+      "se": 0.0054
+    },
+    {
+      "id": "zhangliao",
+      "name": "界张辽",
+      "max_hp": 4,
+      "wins": 4720,
+      "losses": 3867,
+      "games": 8587,
+      "winrate": 0.5497,
+      "se": 0.0054
+    },
+    {
+      "id": "caocao",
+      "name": "曹操",
+      "max_hp": 4,
+      "wins": 4549,
+      "losses": 4020,
+      "games": 8569,
+      "winrate": 0.5309,
+      "se": 0.0054
+    },
+    {
+      "id": "sunquan",
+      "name": "孙权",
+      "max_hp": 4,
+      "wins": 4535,
+      "losses": 4087,
+      "games": 8622,
+      "winrate": 0.526,
+      "se": 0.0054
+    },
+    {
+      "id": "zhangfei",
+      "name": "张飞",
+      "max_hp": 4,
+      "wins": 4496,
+      "losses": 4052,
+      "games": 8548,
+      "winrate": 0.526,
+      "se": 0.0054
+    },
+    {
+      "id": "chendao",
+      "name": "陈到",
+      "max_hp": 3,
+      "wins": 4468,
+      "losses": 4071,
+      "games": 8539,
+      "winrate": 0.5232,
+      "se": 0.0054
+    },
+    {
+      "id": "ganning",
+      "name": "甘宁",
+      "max_hp": 4,
+      "wins": 4486,
+      "losses": 4108,
+      "games": 8594,
+      "winrate": 0.522,
+      "se": 0.0054
+    },
+    {
+      "id": "huanggai",
+      "name": "黄盖",
+      "max_hp": 4,
+      "wins": 4507,
+      "losses": 4132,
+      "games": 8639,
+      "winrate": 0.5217,
+      "se": 0.0054
+    },
+    {
+      "id": "xiahouyuan",
+      "name": "夏侯渊",
+      "max_hp": 4,
+      "wins": 4489,
+      "losses": 4115,
+      "games": 8604,
+      "winrate": 0.5217,
+      "se": 0.0054
+    },
+    {
+      "id": "machao",
+      "name": "马超",
+      "max_hp": 4,
+      "wins": 4421,
+      "losses": 4065,
+      "games": 8486,
+      "winrate": 0.521,
+      "se": 0.0054
+    },
+    {
+      "id": "huangzhong",
+      "name": "黄忠",
+      "max_hp": 4,
+      "wins": 4445,
+      "losses": 4101,
+      "games": 8546,
+      "winrate": 0.5201,
+      "se": 0.0054
+    },
+    {
+      "id": "lvmeng",
+      "name": "吕蒙",
+      "max_hp": 4,
+      "wins": 4449,
+      "losses": 4191,
+      "games": 8640,
+      "winrate": 0.5149,
+      "se": 0.0054
+    },
+    {
+      "id": "liubei",
+      "name": "刘备",
+      "max_hp": 4,
+      "wins": 4464,
+      "losses": 4215,
+      "games": 8679,
+      "winrate": 0.5143,
+      "se": 0.0054
+    },
+    {
+      "id": "weiyan",
+      "name": "魏延",
+      "max_hp": 4,
+      "wins": 4403,
+      "losses": 4193,
+      "games": 8596,
+      "winrate": 0.5122,
+      "se": 0.0054
+    },
+    {
+      "id": "caoren",
+      "name": "曹仁",
+      "max_hp": 4,
+      "wins": 4405,
+      "losses": 4196,
+      "games": 8601,
+      "winrate": 0.5121,
+      "se": 0.0054
+    },
+    {
+      "id": "xiahoudun",
+      "name": "夏侯惇",
+      "max_hp": 4,
+      "wins": 4381,
+      "losses": 4181,
+      "games": 8562,
+      "winrate": 0.5117,
+      "se": 0.0054
+    },
+    {
+      "id": "xuhuang",
+      "name": "徐晃",
+      "max_hp": 4,
+      "wins": 4320,
+      "losses": 4124,
+      "games": 8444,
+      "winrate": 0.5116,
+      "se": 0.0054
+    },
+    {
+      "id": "zhugeliang",
+      "name": "诸葛亮",
+      "max_hp": 3,
+      "wins": 3783,
+      "losses": 4776,
+      "games": 8559,
+      "winrate": 0.442,
+      "se": 0.0054
+    },
+    {
+      "id": "xushu",
+      "name": "徐庶",
+      "max_hp": 3,
+      "wins": 3587,
+      "losses": 4867,
+      "games": 8454,
+      "winrate": 0.4243,
+      "se": 0.0054
+    },
+    {
+      "id": "simayi",
+      "name": "司马懿",
+      "max_hp": 3,
+      "wins": 3657,
+      "losses": 4982,
+      "games": 8639,
+      "winrate": 0.4233,
+      "se": 0.0053
+    },
+    {
+      "id": "huatuo",
+      "name": "华佗",
+      "max_hp": 3,
+      "wins": 3647,
+      "losses": 5112,
+      "games": 8759,
+      "winrate": 0.4164,
+      "se": 0.0053
+    },
+    {
+      "id": "daqiao",
+      "name": "大乔",
+      "max_hp": 3,
+      "wins": 3499,
+      "losses": 4908,
+      "games": 8407,
+      "winrate": 0.4162,
+      "se": 0.0054
+    },
+    {
+      "id": "sunshangxiang",
+      "name": "孙尚香",
+      "max_hp": 3,
+      "wins": 3567,
+      "losses": 5083,
+      "games": 8650,
+      "winrate": 0.4124,
+      "se": 0.0053
+    },
+    {
+      "id": "huangyueying",
+      "name": "黄月英",
+      "max_hp": 3,
+      "wins": 3554,
+      "losses": 5082,
+      "games": 8636,
+      "winrate": 0.4115,
+      "se": 0.0053
+    },
+    {
+      "id": "diaochan",
+      "name": "貂蝉",
+      "max_hp": 3,
+      "wins": 3490,
+      "losses": 5075,
+      "games": 8565,
+      "winrate": 0.4075,
+      "se": 0.0053
+    }
+  ],
+  "first_starter_team_winrate": 0.5656,
+  "first_starter_games": 60000,
+  "mutual_death": 0,
+  "timeouts": 0,
+  "avg_rounds": 8.14,
+  "rounds_hist": {
+    "1": 72,
+    "2": 1806,
+    "3": 4183,
+    "4": 5672,
+    "5": 6264,
+    "6": 6472,
+    "7": 6151,
+    "8": 5590,
+    "9": 4945,
+    "10": 4199,
+    "11": 3532,
+    "12": 2710,
+    "13": 2178,
+    "14": 1601,
+    "15": 1234,
+    "16": 804,
+    "17": 645,
+    "18": 524,
+    "19": 346,
+    "20": 273,
+    "21": 198,
+    "22": 171,
+    "23": 103,
+    "24": 95,
+    "25": 69,
+    "26": 37,
+    "27": 30,
+    "28": 31,
+    "29": 16,
+    "30": 15,
+    "31": 6,
+    "32": 5,
+    "33": 6,
+    "34": 3,
+    "35": 3,
+    "36": 2,
+    "37": 2,
+    "38": 3,
+    "40": 4
+  },
+  "pairs_random_context": {
+    "lvbu+weiyan": {
+      "wins": 194,
+      "losses": 122,
+      "games": 316,
+      "winrate": 0.6139,
+      "se": 0.0274
+    },
+    "liubei+lvbu": {
+      "wins": 166,
+      "losses": 112,
+      "games": 278,
+      "winrate": 0.5971,
+      "se": 0.0294
+    },
+    "weiyan+xushu": {
+      "wins": 157,
+      "losses": 199,
+      "games": 356,
+      "winrate": 0.441,
+      "se": 0.0263
+    },
+    "caoren+huanggai": {
+      "wins": 149,
+      "losses": 151,
+      "games": 300,
+      "winrate": 0.4967,
+      "se": 0.0289
+    },
+    "chendao+simayi": {
+      "wins": 156,
+      "losses": 183,
+      "games": 339,
+      "winrate": 0.4602,
+      "se": 0.0271
+    },
+    "machao+zhangfei": {
+      "wins": 207,
+      "losses": 144,
+      "games": 351,
+      "winrate": 0.5897,
+      "se": 0.0263
+    },
+    "xiahouyuan+zhangliao": {
+      "wins": 174,
+      "losses": 148,
+      "games": 322,
+      "winrate": 0.5404,
+      "se": 0.0278
+    },
+    "caocao+zhangfei": {
+      "wins": 215,
+      "losses": 121,
+      "games": 336,
+      "winrate": 0.6399,
+      "se": 0.0262
+    },
+    "machao+zhugeliang": {
+      "wins": 151,
+      "losses": 168,
+      "games": 319,
+      "winrate": 0.4734,
+      "se": 0.028
+    },
+    "huanggai+liubei": {
+      "wins": 165,
+      "losses": 145,
+      "games": 310,
+      "winrate": 0.5323,
+      "se": 0.0283
+    },
+    "chendao+lvmeng": {
+      "wins": 159,
+      "losses": 156,
+      "games": 315,
+      "winrate": 0.5048,
+      "se": 0.0282
+    },
+    "caocao+simayi": {
+      "wins": 151,
+      "losses": 166,
+      "games": 317,
+      "winrate": 0.4763,
+      "se": 0.0281
+    },
+    "huanggai+sunshangxiang": {
+      "wins": 138,
+      "losses": 191,
+      "games": 329,
+      "winrate": 0.4195,
+      "se": 0.0272
+    },
+    "xuhuang+zhangfei": {
+      "wins": 188,
+      "losses": 144,
+      "games": 332,
+      "winrate": 0.5663,
+      "se": 0.0272
+    },
+    "liubei+xiahouyuan": {
+      "wins": 150,
+      "losses": 147,
+      "games": 297,
+      "winrate": 0.5051,
+      "se": 0.029
+    },
+    "huangyueying+lvbu": {
+      "wins": 184,
+      "losses": 163,
+      "games": 347,
+      "winrate": 0.5303,
+      "se": 0.0268
+    },
+    "caocao+lvmeng": {
+      "wins": 163,
+      "losses": 150,
+      "games": 313,
+      "winrate": 0.5208,
+      "se": 0.0282
+    },
+    "guanyu+weiyan": {
+      "wins": 192,
+      "losses": 125,
+      "games": 317,
+      "winrate": 0.6057,
+      "se": 0.0274
+    },
+    "caoren+liubei": {
+      "wins": 186,
+      "losses": 149,
+      "games": 335,
+      "winrate": 0.5552,
+      "se": 0.0272
+    },
+    "xuhuang+zhugeliang": {
+      "wins": 127,
+      "losses": 159,
+      "games": 286,
+      "winrate": 0.4441,
+      "se": 0.0294
+    },
+    "chendao+lvbu": {
+      "wins": 198,
+      "losses": 119,
+      "games": 317,
+      "winrate": 0.6246,
+      "se": 0.0272
+    },
+    "xiahouyuan+xuhuang": {
+      "wins": 164,
+      "losses": 168,
+      "games": 332,
+      "winrate": 0.494,
+      "se": 0.0274
+    },
+    "caoren+sunshangxiang": {
+      "wins": 149,
+      "losses": 178,
+      "games": 327,
+      "winrate": 0.4557,
+      "se": 0.0275
+    },
+    "chendao+diaochan": {
+      "wins": 128,
+      "losses": 183,
+      "games": 311,
+      "winrate": 0.4116,
+      "se": 0.0279
+    },
+    "caocao+lvbu": {
+      "wins": 188,
+      "losses": 115,
+      "games": 303,
+      "winrate": 0.6205,
+      "se": 0.0279
+    },
+    "daqiao+zhangfei": {
+      "wins": 138,
+      "losses": 167,
+      "games": 305,
+      "winrate": 0.4525,
+      "se": 0.0285
+    },
+    "huangyueying+xiahouyuan": {
+      "wins": 138,
+      "losses": 176,
+      "games": 314,
+      "winrate": 0.4395,
+      "se": 0.028
+    },
+    "huanggai+xiahoudun": {
+      "wins": 148,
+      "losses": 143,
+      "games": 291,
+      "winrate": 0.5086,
+      "se": 0.0293
+    },
+    "caocao+diaochan": {
+      "wins": 121,
+      "losses": 168,
+      "games": 289,
+      "winrate": 0.4187,
+      "se": 0.029
+    },
+    "daqiao+simayi": {
+      "wins": 99,
+      "losses": 203,
+      "games": 302,
+      "winrate": 0.3278,
+      "se": 0.027
+    },
+    "machao+xiahouyuan": {
+      "wins": 207,
+      "losses": 135,
+      "games": 342,
+      "winrate": 0.6053,
+      "se": 0.0264
+    },
+    "caoren+xiahoudun": {
+      "wins": 161,
+      "losses": 154,
+      "games": 315,
+      "winrate": 0.5111,
+      "se": 0.0282
+    },
+    "daqiao+zhaoyun": {
+      "wins": 158,
+      "losses": 176,
+      "games": 334,
+      "winrate": 0.4731,
+      "se": 0.0273
+    },
+    "daqiao+lvmeng": {
+      "wins": 149,
+      "losses": 184,
+      "games": 333,
+      "winrate": 0.4474,
+      "se": 0.0272
+    },
+    "huatuo+zhouyu": {
+      "wins": 151,
+      "losses": 158,
+      "games": 309,
+      "winrate": 0.4887,
+      "se": 0.0284
+    },
+    "liubei+xushu": {
+      "wins": 143,
+      "losses": 184,
+      "games": 327,
+      "winrate": 0.4373,
+      "se": 0.0274
+    },
+    "lvbu+zhouyu": {
+      "wins": 209,
+      "losses": 115,
+      "games": 324,
+      "winrate": 0.6451,
+      "se": 0.0266
+    },
+    "sunshangxiang+zhugeliang": {
+      "wins": 97,
+      "losses": 209,
+      "games": 306,
+      "winrate": 0.317,
+      "se": 0.0266
+    },
+    "huangyueying+huangzhong": {
+      "wins": 124,
+      "losses": 167,
+      "games": 291,
+      "winrate": 0.4261,
+      "se": 0.029
+    },
+    "sunquan+sunshangxiang": {
+      "wins": 143,
+      "losses": 176,
+      "games": 319,
+      "winrate": 0.4483,
+      "se": 0.0278
+    },
+    "guanyu+sunquan": {
+      "wins": 197,
+      "losses": 118,
+      "games": 315,
+      "winrate": 0.6254,
+      "se": 0.0273
+    },
+    "chendao+huanggai": {
+      "wins": 180,
+      "losses": 128,
+      "games": 308,
+      "winrate": 0.5844,
+      "se": 0.0281
+    },
+    "daqiao+diaochan": {
+      "wins": 81,
+      "losses": 215,
+      "games": 296,
+      "winrate": 0.2736,
+      "se": 0.0259
+    },
+    "huangyueying+xushu": {
+      "wins": 102,
+      "losses": 205,
+      "games": 307,
+      "winrate": 0.3322,
+      "se": 0.0269
+    },
+    "caocao+huanggai": {
+      "wins": 192,
+      "losses": 151,
+      "games": 343,
+      "winrate": 0.5598,
+      "se": 0.0268
+    },
+    "huangzhong+zhangfei": {
+      "wins": 184,
+      "losses": 147,
+      "games": 331,
+      "winrate": 0.5559,
+      "se": 0.0273
+    },
+    "guanyu+zhouyu": {
+      "wins": 198,
+      "losses": 118,
+      "games": 316,
+      "winrate": 0.6266,
+      "se": 0.0272
+    },
+    "machao+xushu": {
+      "wins": 132,
+      "losses": 162,
+      "games": 294,
+      "winrate": 0.449,
+      "se": 0.029
+    },
+    "huangzhong+zhugeliang": {
+      "wins": 146,
+      "losses": 198,
+      "games": 344,
+      "winrate": 0.4244,
+      "se": 0.0266
+    },
+    "sunquan+xiahoudun": {
+      "wins": 163,
+      "losses": 150,
+      "games": 313,
+      "winrate": 0.5208,
+      "se": 0.0282
+    },
+    "chendao+sunshangxiang": {
+      "wins": 155,
+      "losses": 191,
+      "games": 346,
+      "winrate": 0.448,
+      "se": 0.0267
+    },
+    "xuhuang+xushu": {
+      "wins": 125,
+      "losses": 182,
+      "games": 307,
+      "winrate": 0.4072,
+      "se": 0.028
+    },
+    "sunshangxiang+xiahouyuan": {
+      "wins": 132,
+      "losses": 162,
+      "games": 294,
+      "winrate": 0.449,
+      "se": 0.029
+    },
+    "caocao+sunshangxiang": {
+      "wins": 148,
+      "losses": 166,
+      "games": 314,
+      "winrate": 0.4713,
+      "se": 0.0282
+    },
+    "huangzhong+lvbu": {
+      "wins": 216,
+      "losses": 117,
+      "games": 333,
+      "winrate": 0.6486,
+      "se": 0.0262
+    },
+    "daqiao+huanggai": {
+      "wins": 144,
+      "losses": 160,
+      "games": 304,
+      "winrate": 0.4737,
+      "se": 0.0286
+    },
+    "huatuo+zhaoyun": {
+      "wins": 157,
+      "losses": 169,
+      "games": 326,
+      "winrate": 0.4816,
+      "se": 0.0277
+    },
+    "huatuo+lvmeng": {
+      "wins": 125,
+      "losses": 173,
+      "games": 298,
+      "winrate": 0.4195,
+      "se": 0.0286
+    },
+    "xushu+zhangfei": {
+      "wins": 135,
+      "losses": 166,
+      "games": 301,
+      "winrate": 0.4485,
+      "se": 0.0287
+    },
+    "ganning+zhangliao": {
+      "wins": 177,
+      "losses": 148,
+      "games": 325,
+      "winrate": 0.5446,
+      "se": 0.0276
+    },
+    "lvbu+zhaoyun": {
+      "wins": 219,
+      "losses": 108,
+      "games": 327,
+      "winrate": 0.6697,
+      "se": 0.026
+    },
+    "lvbu+lvmeng": {
+      "wins": 203,
+      "losses": 131,
+      "games": 334,
+      "winrate": 0.6078,
+      "se": 0.0267
+    },
+    "xushu+zhugeliang": {
+      "wins": 109,
+      "losses": 182,
+      "games": 291,
+      "winrate": 0.3746,
+      "se": 0.0284
+    },
+    "simayi+zhugeliang": {
+      "wins": 101,
+      "losses": 199,
+      "games": 300,
+      "winrate": 0.3367,
+      "se": 0.0273
+    },
+    "huangyueying+huatuo": {
+      "wins": 107,
+      "losses": 231,
+      "games": 338,
+      "winrate": 0.3166,
+      "se": 0.0253
+    },
+    "huangzhong+xiahouyuan": {
+      "wins": 168,
+      "losses": 142,
+      "games": 310,
+      "winrate": 0.5419,
+      "se": 0.0283
+    },
+    "caoren+chendao": {
+      "wins": 180,
+      "losses": 148,
+      "games": 328,
+      "winrate": 0.5488,
+      "se": 0.0275
+    },
+    "daqiao+liubei": {
+      "wins": 157,
+      "losses": 181,
+      "games": 338,
+      "winrate": 0.4645,
+      "se": 0.0271
+    },
+    "daqiao+sunshangxiang": {
+      "wins": 113,
+      "losses": 198,
+      "games": 311,
+      "winrate": 0.3633,
+      "se": 0.0273
+    },
+    "ganning+xuhuang": {
+      "wins": 147,
+      "losses": 131,
+      "games": 278,
+      "winrate": 0.5288,
+      "se": 0.0299
+    },
+    "lvmeng+weiyan": {
+      "wins": 169,
+      "losses": 143,
+      "games": 312,
+      "winrate": 0.5417,
+      "se": 0.0282
+    },
+    "sunshangxiang+xushu": {
+      "wins": 97,
+      "losses": 230,
+      "games": 327,
+      "winrate": 0.2966,
+      "se": 0.0253
+    },
+    "xiahoudun+zhangfei": {
+      "wins": 171,
+      "losses": 152,
+      "games": 323,
+      "winrate": 0.5294,
+      "se": 0.0278
+    },
+    "huatuo+zhangliao": {
+      "wins": 159,
+      "losses": 152,
+      "games": 311,
+      "winrate": 0.5113,
+      "se": 0.0283
+    },
+    "guanyu+zhaoyun": {
+      "wins": 221,
+      "losses": 106,
+      "games": 327,
+      "winrate": 0.6758,
+      "se": 0.0259
+    },
+    "guanyu+lvmeng": {
+      "wins": 221,
+      "losses": 118,
+      "games": 339,
+      "winrate": 0.6519,
+      "se": 0.0259
+    },
+    "lvbu+zhangliao": {
+      "wins": 163,
+      "losses": 121,
+      "games": 284,
+      "winrate": 0.5739,
+      "se": 0.0293
+    },
+    "xiahoudun+zhugeliang": {
+      "wins": 142,
+      "losses": 153,
+      "games": 295,
+      "winrate": 0.4814,
+      "se": 0.0291
+    },
+    "zhangliao+zhouyu": {
+      "wins": 213,
+      "losses": 102,
+      "games": 315,
+      "winrate": 0.6762,
+      "se": 0.0264
+    },
+    "caoren+guanyu": {
+      "wins": 174,
+      "losses": 117,
+      "games": 291,
+      "winrate": 0.5979,
+      "se": 0.0287
+    },
+    "huanggai+huangyueying": {
+      "wins": 147,
+      "losses": 173,
+      "games": 320,
+      "winrate": 0.4594,
+      "se": 0.0279
+    },
+    "simayi+xiahouyuan": {
+      "wins": 140,
+      "losses": 170,
+      "games": 310,
+      "winrate": 0.4516,
+      "se": 0.0283
+    },
+    "huatuo+xuhuang": {
+      "wins": 149,
+      "losses": 185,
+      "games": 334,
+      "winrate": 0.4461,
+      "se": 0.0272
+    },
+    "ganning+huatuo": {
+      "wins": 140,
+      "losses": 190,
+      "games": 330,
+      "winrate": 0.4242,
+      "se": 0.0272
+    },
+    "lvbu+xuhuang": {
+      "wins": 198,
+      "losses": 139,
+      "games": 337,
+      "winrate": 0.5875,
+      "se": 0.0268
+    },
+    "diaochan+zhangliao": {
+      "wins": 159,
+      "losses": 155,
+      "games": 314,
+      "winrate": 0.5064,
+      "se": 0.0282
+    },
+    "huangzhong+xushu": {
+      "wins": 137,
+      "losses": 147,
+      "games": 284,
+      "winrate": 0.4824,
+      "se": 0.0297
+    },
+    "caoren+huangyueying": {
+      "wins": 132,
+      "losses": 196,
+      "games": 328,
+      "winrate": 0.4024,
+      "se": 0.0271
+    },
+    "huanggai+zhangfei": {
+      "wins": 166,
+      "losses": 128,
+      "games": 294,
+      "winrate": 0.5646,
+      "se": 0.0289
+    },
+    "xiahouyuan+zhouyu": {
+      "wins": 163,
+      "losses": 126,
+      "games": 289,
+      "winrate": 0.564,
+      "se": 0.0292
+    },
+    "huanggai+zhugeliang": {
+      "wins": 135,
+      "losses": 201,
+      "games": 336,
+      "winrate": 0.4018,
+      "se": 0.0267
+    },
+    "xiahoudun+xiahouyuan": {
+      "wins": 141,
+      "losses": 138,
+      "games": 279,
+      "winrate": 0.5054,
+      "se": 0.0299
+    },
+    "weiyan+zhugeliang": {
+      "wins": 148,
+      "losses": 166,
+      "games": 314,
+      "winrate": 0.4713,
+      "se": 0.0282
+    },
+    "diaochan+xuhuang": {
+      "wins": 146,
+      "losses": 154,
+      "games": 300,
+      "winrate": 0.4867,
+      "se": 0.0289
+    },
+    "huanggai+simayi": {
+      "wins": 148,
+      "losses": 188,
+      "games": 336,
+      "winrate": 0.4405,
+      "se": 0.0271
+    },
+    "huatuo+liubei": {
+      "wins": 141,
+      "losses": 190,
+      "games": 331,
+      "winrate": 0.426,
+      "se": 0.0272
+    },
+    "caoren+zhugeliang": {
+      "wins": 148,
+      "losses": 174,
+      "games": 322,
+      "winrate": 0.4596,
+      "se": 0.0278
+    },
+    "huatuo+sunshangxiang": {
+      "wins": 104,
+      "losses": 223,
+      "games": 327,
+      "winrate": 0.318,
+      "se": 0.0258
+    },
+    "simayi+xushu": {
+      "wins": 109,
+      "losses": 210,
+      "games": 319,
+      "winrate": 0.3417,
+      "se": 0.0266
+    },
+    "guanyu+huanggai": {
+      "wins": 204,
+      "losses": 118,
+      "games": 322,
+      "winrate": 0.6335,
+      "se": 0.0269
+    },
+    "lvbu+sunshangxiang": {
+      "wins": 170,
+      "losses": 156,
+      "games": 326,
+      "winrate": 0.5215,
+      "se": 0.0277
+    },
+    "lvmeng+zhouyu": {
+      "wins": 176,
+      "losses": 135,
+      "games": 311,
+      "winrate": 0.5659,
+      "se": 0.0281
+    },
+    "diaochan+ganning": {
+      "wins": 149,
+      "losses": 180,
+      "games": 329,
+      "winrate": 0.4529,
+      "se": 0.0274
+    },
+    "huanggai+lvbu": {
+      "wins": 189,
+      "losses": 113,
+      "games": 302,
+      "winrate": 0.6258,
+      "se": 0.0278
+    },
+    "diaochan+huatuo": {
+      "wins": 90,
+      "losses": 238,
+      "games": 328,
+      "winrate": 0.2744,
+      "se": 0.0246
+    },
+    "huangzhong+huatuo": {
+      "wins": 156,
+      "losses": 173,
+      "games": 329,
+      "winrate": 0.4742,
+      "se": 0.0275
+    },
+    "caoren+lvbu": {
+      "wins": 181,
+      "losses": 130,
+      "games": 311,
+      "winrate": 0.582,
+      "se": 0.028
+    },
+    "guanyu+liubei": {
+      "wins": 206,
+      "losses": 143,
+      "games": 349,
+      "winrate": 0.5903,
+      "se": 0.0263
+    },
+    "huatuo+xiahoudun": {
+      "wins": 132,
+      "losses": 174,
+      "games": 306,
+      "winrate": 0.4314,
+      "se": 0.0283
+    },
+    "xiahoudun+xushu": {
+      "wins": 142,
+      "losses": 165,
+      "games": 307,
+      "winrate": 0.4625,
+      "se": 0.0285
+    },
+    "huanggai+xiahouyuan": {
+      "wins": 155,
+      "losses": 145,
+      "games": 300,
+      "winrate": 0.5167,
+      "se": 0.0289
+    },
+    "lvbu+xiahoudun": {
+      "wins": 179,
+      "losses": 126,
+      "games": 305,
+      "winrate": 0.5869,
+      "se": 0.0282
+    },
+    "weiyan+xiahouyuan": {
+      "wins": 171,
+      "losses": 141,
+      "games": 312,
+      "winrate": 0.5481,
+      "se": 0.0282
+    },
+    "guanyu+sunshangxiang": {
+      "wins": 159,
+      "losses": 139,
+      "games": 298,
+      "winrate": 0.5336,
+      "se": 0.0289
+    },
+    "zhaoyun+zhouyu": {
+      "wins": 205,
+      "losses": 106,
+      "games": 311,
+      "winrate": 0.6592,
+      "se": 0.0269
+    },
+    "caoren+diaochan": {
+      "wins": 141,
+      "losses": 189,
+      "games": 330,
+      "winrate": 0.4273,
+      "se": 0.0272
+    },
+    "sunquan+zhangfei": {
+      "wins": 162,
+      "losses": 138,
+      "games": 300,
+      "winrate": 0.54,
+      "se": 0.0288
+    },
+    "ganning+weiyan": {
+      "wins": 169,
+      "losses": 167,
+      "games": 336,
+      "winrate": 0.503,
+      "se": 0.0273
+    },
+    "sunquan+zhugeliang": {
+      "wins": 149,
+      "losses": 161,
+      "games": 310,
+      "winrate": 0.4806,
+      "se": 0.0284
+    },
+    "caoren+xiahouyuan": {
+      "wins": 171,
+      "losses": 162,
+      "games": 333,
+      "winrate": 0.5135,
+      "se": 0.0274
+    },
+    "xiahouyuan+zhaoyun": {
+      "wins": 203,
+      "losses": 146,
+      "games": 349,
+      "winrate": 0.5817,
+      "se": 0.0264
+    },
+    "zhangfei+zhouyu": {
+      "wins": 178,
+      "losses": 143,
+      "games": 321,
+      "winrate": 0.5545,
+      "se": 0.0277
+    },
+    "guanyu+xiahoudun": {
+      "wins": 210,
+      "losses": 131,
+      "games": 341,
+      "winrate": 0.6158,
+      "se": 0.0263
+    },
+    "huanggai+huangzhong": {
+      "wins": 171,
+      "losses": 146,
+      "games": 317,
+      "winrate": 0.5394,
+      "se": 0.028
+    },
+    "ganning+machao": {
+      "wins": 178,
+      "losses": 120,
+      "games": 298,
+      "winrate": 0.5973,
+      "se": 0.0284
+    },
+    "huangyueying+zhouyu": {
+      "wins": 151,
+      "losses": 166,
+      "games": 317,
+      "winrate": 0.4763,
+      "se": 0.0281
+    },
+    "lvmeng+zhaoyun": {
+      "wins": 182,
+      "losses": 134,
+      "games": 316,
+      "winrate": 0.5759,
+      "se": 0.0278
+    },
+    "chendao+zhugeliang": {
+      "wins": 134,
+      "losses": 177,
+      "games": 311,
+      "winrate": 0.4309,
+      "se": 0.0281
+    },
+    "caoren+huangzhong": {
+      "wins": 181,
+      "losses": 173,
+      "games": 354,
+      "winrate": 0.5113,
+      "se": 0.0266
+    },
+    "huanggai+xushu": {
+      "wins": 157,
+      "losses": 168,
+      "games": 325,
+      "winrate": 0.4831,
+      "se": 0.0277
+    },
+    "machao+zhouyu": {
+      "wins": 175,
+      "losses": 132,
+      "games": 307,
+      "winrate": 0.57,
+      "se": 0.0283
+    },
+    "caocao+zhugeliang": {
+      "wins": 154,
+      "losses": 189,
+      "games": 343,
+      "winrate": 0.449,
+      "se": 0.0269
+    },
+    "sunquan+xiahouyuan": {
+      "wins": 194,
+      "losses": 132,
+      "games": 326,
+      "winrate": 0.5951,
+      "se": 0.0272
+    },
+    "caoren+xushu": {
+      "wins": 149,
+      "losses": 182,
+      "games": 331,
+      "winrate": 0.4502,
+      "se": 0.0273
+    },
+    "daqiao+huangyueying": {
+      "wins": 93,
+      "losses": 200,
+      "games": 293,
+      "winrate": 0.3174,
+      "se": 0.0272
+    },
+    "huatuo+machao": {
+      "wins": 147,
+      "losses": 182,
+      "games": 329,
+      "winrate": 0.4468,
+      "se": 0.0274
+    },
+    "ganning+sunquan": {
+      "wins": 177,
+      "losses": 143,
+      "games": 320,
+      "winrate": 0.5531,
+      "se": 0.0278
+    },
+    "lvbu+machao": {
+      "wins": 171,
+      "losses": 111,
+      "games": 282,
+      "winrate": 0.6064,
+      "se": 0.0291
+    },
+    "diaochan+weiyan": {
+      "wins": 117,
+      "losses": 168,
+      "games": 285,
+      "winrate": 0.4105,
+      "se": 0.0291
+    },
+    "xuhuang+zhouyu": {
+      "wins": 179,
+      "losses": 122,
+      "games": 301,
+      "winrate": 0.5947,
+      "se": 0.0283
+    },
+    "lvmeng+zhangliao": {
+      "wins": 205,
+      "losses": 144,
+      "games": 349,
+      "winrate": 0.5874,
+      "se": 0.0264
+    },
+    "chendao+daqiao": {
+      "wins": 128,
+      "losses": 187,
+      "games": 315,
+      "winrate": 0.4063,
+      "se": 0.0277
+    },
+    "ganning+zhouyu": {
+      "wins": 200,
+      "losses": 117,
+      "games": 317,
+      "winrate": 0.6309,
+      "se": 0.0271
+    },
+    "caocao+daqiao": {
+      "wins": 141,
+      "losses": 166,
+      "games": 307,
+      "winrate": 0.4593,
+      "se": 0.0284
+    },
+    "diaochan+machao": {
+      "wins": 129,
+      "losses": 187,
+      "games": 316,
+      "winrate": 0.4082,
+      "se": 0.0276
+    },
+    "zhangfei+zhaoyun": {
+      "wins": 181,
+      "losses": 127,
+      "games": 308,
+      "winrate": 0.5877,
+      "se": 0.028
+    },
+    "chendao+xiahouyuan": {
+      "wins": 160,
+      "losses": 157,
+      "games": 317,
+      "winrate": 0.5047,
+      "se": 0.0281
+    },
+    "daqiao+zhugeliang": {
+      "wins": 91,
+      "losses": 173,
+      "games": 264,
+      "winrate": 0.3447,
+      "se": 0.0293
+    },
+    "guanyu+machao": {
+      "wins": 188,
+      "losses": 106,
+      "games": 294,
+      "winrate": 0.6395,
+      "se": 0.028
+    },
+    "huatuo+sunquan": {
+      "wins": 145,
+      "losses": 186,
+      "games": 331,
+      "winrate": 0.4381,
+      "se": 0.0273
+    },
+    "lvbu+sunquan": {
+      "wins": 209,
+      "losses": 118,
+      "games": 327,
+      "winrate": 0.6391,
+      "se": 0.0266
+    },
+    "lvmeng+xuhuang": {
+      "wins": 143,
+      "losses": 136,
+      "games": 279,
+      "winrate": 0.5125,
+      "se": 0.0299
+    },
+    "caocao+xiahouyuan": {
+      "wins": 174,
+      "losses": 133,
+      "games": 307,
+      "winrate": 0.5668,
+      "se": 0.0283
+    },
+    "sunquan+xushu": {
+      "wins": 128,
+      "losses": 189,
+      "games": 317,
+      "winrate": 0.4038,
+      "se": 0.0276
+    },
+    "sunshangxiang+zhouyu": {
+      "wins": 138,
+      "losses": 181,
+      "games": 319,
+      "winrate": 0.4326,
+      "se": 0.0277
+    },
+    "liubei+zhangliao": {
+      "wins": 174,
+      "losses": 157,
+      "games": 331,
+      "winrate": 0.5257,
+      "se": 0.0274
+    },
+    "caoren+huatuo": {
+      "wins": 119,
+      "losses": 193,
+      "games": 312,
+      "winrate": 0.3814,
+      "se": 0.0275
+    },
+    "daqiao+lvbu": {
+      "wins": 157,
+      "losses": 160,
+      "games": 317,
+      "winrate": 0.4953,
+      "se": 0.0281
+    },
+    "zhangfei+zhangliao": {
+      "wins": 148,
+      "losses": 146,
+      "games": 294,
+      "winrate": 0.5034,
+      "se": 0.0292
+    },
+    "diaochan+sunquan": {
+      "wins": 145,
+      "losses": 203,
+      "games": 348,
+      "winrate": 0.4167,
+      "se": 0.0264
+    },
+    "chendao+huangzhong": {
+      "wins": 175,
+      "losses": 152,
+      "games": 327,
+      "winrate": 0.5352,
+      "se": 0.0276
+    },
+    "caocao+huangzhong": {
+      "wins": 165,
+      "losses": 139,
+      "games": 304,
+      "winrate": 0.5428,
+      "se": 0.0286
+    },
+    "huangyueying+zhangliao": {
+      "wins": 174,
+      "losses": 161,
+      "games": 335,
+      "winrate": 0.5194,
+      "se": 0.0273
+    },
+    "chendao+xushu": {
+      "wins": 144,
+      "losses": 182,
+      "games": 326,
+      "winrate": 0.4417,
+      "se": 0.0275
+    },
+    "liubei+xuhuang": {
+      "wins": 167,
+      "losses": 147,
+      "games": 314,
+      "winrate": 0.5318,
+      "se": 0.0282
+    },
+    "daqiao+xiahouyuan": {
+      "wins": 127,
+      "losses": 202,
+      "games": 329,
+      "winrate": 0.386,
+      "se": 0.0268
+    },
+    "diaochan+zhouyu": {
+      "wins": 167,
+      "losses": 170,
+      "games": 337,
+      "winrate": 0.4955,
+      "se": 0.0272
+    },
+    "huangzhong+zhouyu": {
+      "wins": 196,
+      "losses": 122,
+      "games": 318,
+      "winrate": 0.6164,
+      "se": 0.0273
+    },
+    "caocao+xushu": {
+      "wins": 145,
+      "losses": 176,
+      "games": 321,
+      "winrate": 0.4517,
+      "se": 0.0278
+    },
+    "ganning+zhaoyun": {
+      "wins": 163,
+      "losses": 123,
+      "games": 286,
+      "winrate": 0.5699,
+      "se": 0.0293
+    },
+    "ganning+lvmeng": {
+      "wins": 190,
+      "losses": 132,
+      "games": 322,
+      "winrate": 0.5901,
+      "se": 0.0274
+    },
+    "machao+zhangliao": {
+      "wins": 199,
+      "losses": 147,
+      "games": 346,
+      "winrate": 0.5751,
+      "se": 0.0266
+    },
+    "huangyueying+xuhuang": {
+      "wins": 119,
+      "losses": 195,
+      "games": 314,
+      "winrate": 0.379,
+      "se": 0.0274
+    },
+    "huatuo+zhangfei": {
+      "wins": 154,
+      "losses": 172,
+      "games": 326,
+      "winrate": 0.4724,
+      "se": 0.0277
+    },
+    "lvbu+zhangfei": {
+      "wins": 178,
+      "losses": 126,
+      "games": 304,
+      "winrate": 0.5855,
+      "se": 0.0283
+    },
+    "guanyu+huangyueying": {
+      "wins": 148,
+      "losses": 141,
+      "games": 289,
+      "winrate": 0.5121,
+      "se": 0.0294
+    },
+    "xuhuang+zhangliao": {
+      "wins": 170,
+      "losses": 122,
+      "games": 292,
+      "winrate": 0.5822,
+      "se": 0.0289
+    },
+    "lvmeng+xiahoudun": {
+      "wins": 200,
+      "losses": 162,
+      "games": 362,
+      "winrate": 0.5525,
+      "se": 0.0261
+    },
+    "huatuo+simayi": {
+      "wins": 109,
+      "losses": 218,
+      "games": 327,
+      "winrate": 0.3333,
+      "se": 0.0261
+    },
+    "daqiao+huangzhong": {
+      "wins": 116,
+      "losses": 163,
+      "games": 279,
+      "winrate": 0.4158,
+      "se": 0.0295
+    },
+    "lvbu+simayi": {
+      "wins": 157,
+      "losses": 139,
+      "games": 296,
+      "winrate": 0.5304,
+      "se": 0.029
+    },
+    "machao+xuhuang": {
+      "wins": 160,
+      "losses": 150,
+      "games": 310,
+      "winrate": 0.5161,
+      "se": 0.0284
+    },
+    "sunshangxiang+zhaoyun": {
+      "wins": 150,
+      "losses": 157,
+      "games": 307,
+      "winrate": 0.4886,
+      "se": 0.0285
+    },
+    "simayi+zhouyu": {
+      "wins": 147,
+      "losses": 177,
+      "games": 324,
+      "winrate": 0.4537,
+      "se": 0.0277
+    },
+    "daqiao+xushu": {
+      "wins": 86,
+      "losses": 184,
+      "games": 270,
+      "winrate": 0.3185,
+      "se": 0.0284
+    },
+    "guanyu+zhangfei": {
+      "wins": 193,
+      "losses": 136,
+      "games": 329,
+      "winrate": 0.5866,
+      "se": 0.0271
+    },
+    "huatuo+lvbu": {
+      "wins": 155,
+      "losses": 168,
+      "games": 323,
+      "winrate": 0.4799,
+      "se": 0.0278
+    },
+    "chendao+huatuo": {
+      "wins": 127,
+      "losses": 169,
+      "games": 296,
+      "winrate": 0.4291,
+      "se": 0.0288
+    },
+    "guanyu+simayi": {
+      "wins": 164,
+      "losses": 171,
+      "games": 335,
+      "winrate": 0.4896,
+      "se": 0.0273
+    },
+    "caocao+huatuo": {
+      "wins": 158,
+      "losses": 201,
+      "games": 359,
+      "winrate": 0.4401,
+      "se": 0.0262
+    },
+    "diaochan+zhaoyun": {
+      "wins": 135,
+      "losses": 156,
+      "games": 291,
+      "winrate": 0.4639,
+      "se": 0.0292
+    },
+    "diaochan+lvmeng": {
+      "wins": 152,
+      "losses": 175,
+      "games": 327,
+      "winrate": 0.4648,
+      "se": 0.0276
+    },
+    "xiahoudun+zhouyu": {
+      "wins": 181,
+      "losses": 132,
+      "games": 313,
+      "winrate": 0.5783,
+      "se": 0.0279
+    },
+    "sunshangxiang+zhangliao": {
+      "wins": 149,
+      "losses": 162,
+      "games": 311,
+      "winrate": 0.4791,
+      "se": 0.0283
+    },
+    "ganning+huanggai": {
+      "wins": 166,
+      "losses": 155,
+      "games": 321,
+      "winrate": 0.5171,
+      "se": 0.0279
+    },
+    "guanyu+lvbu": {
+      "wins": 219,
+      "losses": 90,
+      "games": 309,
+      "winrate": 0.7087,
+      "se": 0.0258
+    },
+    "caocao+caoren": {
+      "wins": 175,
+      "losses": 143,
+      "games": 318,
+      "winrate": 0.5503,
+      "se": 0.0279
+    },
+    "lvmeng+machao": {
+      "wins": 168,
+      "losses": 152,
+      "games": 320,
+      "winrate": 0.525,
+      "se": 0.0279
+    },
+    "sunshangxiang+xuhuang": {
+      "wins": 155,
+      "losses": 185,
+      "games": 340,
+      "winrate": 0.4559,
+      "se": 0.027
+    },
+    "ganning+liubei": {
+      "wins": 190,
+      "losses": 160,
+      "games": 350,
+      "winrate": 0.5429,
+      "se": 0.0266
+    },
+    "huangzhong+zhangliao": {
+      "wins": 174,
+      "losses": 144,
+      "games": 318,
+      "winrate": 0.5472,
+      "se": 0.0279
+    },
+    "daqiao+huatuo": {
+      "wins": 110,
+      "losses": 210,
+      "games": 320,
+      "winrate": 0.3438,
+      "se": 0.0266
+    },
+    "ganning+sunshangxiang": {
+      "wins": 159,
+      "losses": 189,
+      "games": 348,
+      "winrate": 0.4569,
+      "se": 0.0267
+    },
+    "liubei+weiyan": {
+      "wins": 194,
+      "losses": 144,
+      "games": 338,
+      "winrate": 0.574,
+      "se": 0.0269
+    },
+    "huatuo+xushu": {
+      "wins": 104,
+      "losses": 230,
+      "games": 334,
+      "winrate": 0.3114,
+      "se": 0.0253
+    },
+    "weiyan+zhouyu": {
+      "wins": 177,
+      "losses": 163,
+      "games": 340,
+      "winrate": 0.5206,
+      "se": 0.0271
+    },
+    "lvbu+xushu": {
+      "wins": 157,
+      "losses": 143,
+      "games": 300,
+      "winrate": 0.5233,
+      "se": 0.0288
+    },
+    "lvmeng+sunquan": {
+      "wins": 149,
+      "losses": 142,
+      "games": 291,
+      "winrate": 0.512,
+      "se": 0.0293
+    },
+    "huangzhong+xuhuang": {
+      "wins": 153,
+      "losses": 150,
+      "games": 303,
+      "winrate": 0.505,
+      "se": 0.0287
+    },
+    "caoren+zhouyu": {
+      "wins": 174,
+      "losses": 136,
+      "games": 310,
+      "winrate": 0.5613,
+      "se": 0.0282
+    },
+    "huangyueying+weiyan": {
+      "wins": 128,
+      "losses": 201,
+      "games": 329,
+      "winrate": 0.3891,
+      "se": 0.0269
+    },
+    "liubei+machao": {
+      "wins": 160,
+      "losses": 157,
+      "games": 317,
+      "winrate": 0.5047,
+      "se": 0.0281
+    },
+    "ganning+xiahoudun": {
+      "wins": 168,
+      "losses": 169,
+      "games": 337,
+      "winrate": 0.4985,
+      "se": 0.0272
+    },
+    "diaochan+huanggai": {
+      "wins": 116,
+      "losses": 200,
+      "games": 316,
+      "winrate": 0.3671,
+      "se": 0.0271
+    },
+    "xushu+zhangliao": {
+      "wins": 157,
+      "losses": 165,
+      "games": 322,
+      "winrate": 0.4876,
+      "se": 0.0279
+    },
+    "simayi+zhangliao": {
+      "wins": 154,
+      "losses": 158,
+      "games": 312,
+      "winrate": 0.4936,
+      "se": 0.0283
+    },
+    "zhangliao+zhaoyun": {
+      "wins": 166,
+      "losses": 133,
+      "games": 299,
+      "winrate": 0.5552,
+      "se": 0.0287
+    },
+    "machao+weiyan": {
+      "wins": 172,
+      "losses": 132,
+      "games": 304,
+      "winrate": 0.5658,
+      "se": 0.0284
+    },
+    "caocao+weiyan": {
+      "wins": 172,
+      "losses": 145,
+      "games": 317,
+      "winrate": 0.5426,
+      "se": 0.028
+    },
+    "guanyu+xushu": {
+      "wins": 152,
+      "losses": 152,
+      "games": 304,
+      "winrate": 0.5,
+      "se": 0.0287
+    },
+    "huangyueying+machao": {
+      "wins": 119,
+      "losses": 175,
+      "games": 294,
+      "winrate": 0.4048,
+      "se": 0.0286
+    },
+    "diaochan+liubei": {
+      "wins": 141,
+      "losses": 197,
+      "games": 338,
+      "winrate": 0.4172,
+      "se": 0.0268
+    },
+    "liubei+sunquan": {
+      "wins": 175,
+      "losses": 141,
+      "games": 316,
+      "winrate": 0.5538,
+      "se": 0.028
+    },
+    "sunshangxiang+xiahoudun": {
+      "wins": 115,
+      "losses": 200,
+      "games": 315,
+      "winrate": 0.3651,
+      "se": 0.0271
+    },
+    "diaochan+sunshangxiang": {
+      "wins": 101,
+      "losses": 207,
+      "games": 308,
+      "winrate": 0.3279,
+      "se": 0.0267
+    },
+    "caoren+daqiao": {
+      "wins": 148,
+      "losses": 157,
+      "games": 305,
+      "winrate": 0.4852,
+      "se": 0.0286
+    },
+    "simayi+xuhuang": {
+      "wins": 130,
+      "losses": 186,
+      "games": 316,
+      "winrate": 0.4114,
+      "se": 0.0277
+    },
+    "xiahouyuan+zhangfei": {
+      "wins": 172,
+      "losses": 137,
+      "games": 309,
+      "winrate": 0.5566,
+      "se": 0.0283
+    },
+    "xiahoudun+zhangliao": {
+      "wins": 159,
+      "losses": 142,
+      "games": 301,
+      "winrate": 0.5282,
+      "se": 0.0288
+    },
+    "sunquan+zhouyu": {
+      "wins": 186,
+      "losses": 140,
+      "games": 326,
+      "winrate": 0.5706,
+      "se": 0.0274
+    },
+    "liubei+zhouyu": {
+      "wins": 164,
+      "losses": 116,
+      "games": 280,
+      "winrate": 0.5857,
+      "se": 0.0294
+    },
+    "huangyueying+sunquan": {
+      "wins": 156,
+      "losses": 190,
+      "games": 346,
+      "winrate": 0.4509,
+      "se": 0.0268
+    },
+    "weiyan+zhaoyun": {
+      "wins": 183,
+      "losses": 115,
+      "games": 298,
+      "winrate": 0.6141,
+      "se": 0.0282
+    },
+    "lvmeng+zhangfei": {
+      "wins": 153,
+      "losses": 138,
+      "games": 291,
+      "winrate": 0.5258,
+      "se": 0.0293
+    },
+    "diaochan+xiahoudun": {
+      "wins": 149,
+      "losses": 185,
+      "games": 334,
+      "winrate": 0.4461,
+      "se": 0.0272
+    },
+    "xiahoudun+xuhuang": {
+      "wins": 162,
+      "losses": 130,
+      "games": 292,
+      "winrate": 0.5548,
+      "se": 0.0291
+    },
+    "machao+sunquan": {
+      "wins": 177,
+      "losses": 157,
+      "games": 334,
+      "winrate": 0.5299,
+      "se": 0.0273
+    },
+    "lvmeng+simayi": {
+      "wins": 124,
+      "losses": 170,
+      "games": 294,
+      "winrate": 0.4218,
+      "se": 0.0288
+    },
+    "sunshangxiang+weiyan": {
+      "wins": 137,
+      "losses": 217,
+      "games": 354,
+      "winrate": 0.387,
+      "se": 0.0259
+    },
+    "chendao+zhouyu": {
+      "wins": 180,
+      "losses": 124,
+      "games": 304,
+      "winrate": 0.5921,
+      "se": 0.0282
+    },
+    "huanggai+zhangliao": {
+      "wins": 194,
+      "losses": 160,
+      "games": 354,
+      "winrate": 0.548,
+      "se": 0.0265
+    },
+    "weiyan+zhangliao": {
+      "wins": 177,
+      "losses": 134,
+      "games": 311,
+      "winrate": 0.5691,
+      "se": 0.0281
+    },
+    "caocao+zhouyu": {
+      "wins": 186,
+      "losses": 131,
+      "games": 317,
+      "winrate": 0.5868,
+      "se": 0.0277
+    },
+    "caoren+zhangliao": {
+      "wins": 178,
+      "losses": 120,
+      "games": 298,
+      "winrate": 0.5973,
+      "se": 0.0284
+    },
+    "simayi+xiahoudun": {
+      "wins": 147,
+      "losses": 165,
+      "games": 312,
+      "winrate": 0.4712,
+      "se": 0.0283
+    },
+    "huangzhong+weiyan": {
+      "wins": 160,
+      "losses": 139,
+      "games": 299,
+      "winrate": 0.5351,
+      "se": 0.0288
+    },
+    "huanggai+xuhuang": {
+      "wins": 211,
+      "losses": 166,
+      "games": 377,
+      "winrate": 0.5597,
+      "se": 0.0256
+    },
+    "weiyan+xuhuang": {
+      "wins": 156,
+      "losses": 161,
+      "games": 317,
+      "winrate": 0.4921,
+      "se": 0.0281
+    },
+    "liubei+zhaoyun": {
+      "wins": 192,
+      "losses": 133,
+      "games": 325,
+      "winrate": 0.5908,
+      "se": 0.0273
+    },
+    "ganning+guanyu": {
+      "wins": 199,
+      "losses": 113,
+      "games": 312,
+      "winrate": 0.6378,
+      "se": 0.0272
+    },
+    "liubei+lvmeng": {
+      "wins": 170,
+      "losses": 142,
+      "games": 312,
+      "winrate": 0.5449,
+      "se": 0.0282
+    },
+    "huangyueying+zhangfei": {
+      "wins": 131,
+      "losses": 165,
+      "games": 296,
+      "winrate": 0.4426,
+      "se": 0.0289
+    },
+    "caoren+xuhuang": {
+      "wins": 172,
+      "losses": 146,
+      "games": 318,
+      "winrate": 0.5409,
+      "se": 0.0279
+    },
+    "daqiao+zhouyu": {
+      "wins": 168,
+      "losses": 160,
+      "games": 328,
+      "winrate": 0.5122,
+      "se": 0.0276
+    },
+    "huangzhong+machao": {
+      "wins": 150,
+      "losses": 153,
+      "games": 303,
+      "winrate": 0.495,
+      "se": 0.0287
+    },
+    "huangyueying+simayi": {
+      "wins": 112,
+      "losses": 209,
+      "games": 321,
+      "winrate": 0.3489,
+      "se": 0.0266
+    },
+    "xiahouyuan+xushu": {
+      "wins": 140,
+      "losses": 172,
+      "games": 312,
+      "winrate": 0.4487,
+      "se": 0.0282
+    },
+    "ganning+huangyueying": {
+      "wins": 128,
+      "losses": 156,
+      "games": 284,
+      "winrate": 0.4507,
+      "se": 0.0295
+    },
+    "huangyueying+zhaoyun": {
+      "wins": 144,
+      "losses": 164,
+      "games": 308,
+      "winrate": 0.4675,
+      "se": 0.0284
+    },
+    "huangyueying+lvmeng": {
+      "wins": 142,
+      "losses": 194,
+      "games": 336,
+      "winrate": 0.4226,
+      "se": 0.0269
+    },
+    "caoren+ganning": {
+      "wins": 170,
+      "losses": 162,
+      "games": 332,
+      "winrate": 0.512,
+      "se": 0.0274
+    },
+    "huanggai+huatuo": {
+      "wins": 145,
+      "losses": 169,
+      "games": 314,
+      "winrate": 0.4618,
+      "se": 0.0281
+    },
+    "sunquan+zhangliao": {
+      "wins": 183,
+      "losses": 130,
+      "games": 313,
+      "winrate": 0.5847,
+      "se": 0.0279
+    },
+    "chendao+zhaoyun": {
+      "wins": 184,
+      "losses": 141,
+      "games": 325,
+      "winrate": 0.5662,
+      "se": 0.0275
+    },
+    "simayi+weiyan": {
+      "wins": 148,
+      "losses": 178,
+      "games": 326,
+      "winrate": 0.454,
+      "se": 0.0276
+    },
+    "machao+simayi": {
+      "wins": 167,
+      "losses": 176,
+      "games": 343,
+      "winrate": 0.4869,
+      "se": 0.027
+    },
+    "machao+zhaoyun": {
+      "wins": 179,
+      "losses": 122,
+      "games": 301,
+      "winrate": 0.5947,
+      "se": 0.0283
+    },
+    "zhouyu+zhugeliang": {
+      "wins": 167,
+      "losses": 155,
+      "games": 322,
+      "winrate": 0.5186,
+      "se": 0.0278
+    },
+    "caocao+zhaoyun": {
+      "wins": 189,
+      "losses": 127,
+      "games": 316,
+      "winrate": 0.5981,
+      "se": 0.0276
+    },
+    "lvmeng+xushu": {
+      "wins": 136,
+      "losses": 198,
+      "games": 334,
+      "winrate": 0.4072,
+      "se": 0.0269
+    },
+    "huangzhong+sunquan": {
+      "wins": 176,
+      "losses": 145,
+      "games": 321,
+      "winrate": 0.5483,
+      "se": 0.0278
+    },
+    "sunquan+xuhuang": {
+      "wins": 163,
+      "losses": 161,
+      "games": 324,
+      "winrate": 0.5031,
+      "se": 0.0278
+    },
+    "ganning+zhangfei": {
+      "wins": 161,
+      "losses": 148,
+      "games": 309,
+      "winrate": 0.521,
+      "se": 0.0284
+    },
+    "xuhuang+zhaoyun": {
+      "wins": 174,
+      "losses": 136,
+      "games": 310,
+      "winrate": 0.5613,
+      "se": 0.0282
+    },
+    "ganning+zhugeliang": {
+      "wins": 150,
+      "losses": 154,
+      "games": 304,
+      "winrate": 0.4934,
+      "se": 0.0287
+    },
+    "chendao+zhangliao": {
+      "wins": 192,
+      "losses": 133,
+      "games": 325,
+      "winrate": 0.5908,
+      "se": 0.0273
+    },
+    "ganning+simayi": {
+      "wins": 158,
+      "losses": 207,
+      "games": 365,
+      "winrate": 0.4329,
+      "se": 0.0259
+    },
+    "diaochan+guanyu": {
+      "wins": 161,
+      "losses": 168,
+      "games": 329,
+      "winrate": 0.4894,
+      "se": 0.0276
+    },
+    "lvmeng+sunshangxiang": {
+      "wins": 122,
+      "losses": 167,
+      "games": 289,
+      "winrate": 0.4221,
+      "se": 0.0291
+    },
+    "weiyan+xiahoudun": {
+      "wins": 194,
+      "losses": 147,
+      "games": 341,
+      "winrate": 0.5689,
+      "se": 0.0268
+    },
+    "caocao+zhangliao": {
+      "wins": 175,
+      "losses": 135,
+      "games": 310,
+      "winrate": 0.5645,
+      "se": 0.0282
+    },
+    "diaochan+huangyueying": {
+      "wins": 94,
+      "losses": 208,
+      "games": 302,
+      "winrate": 0.3113,
+      "se": 0.0266
+    },
+    "sunshangxiang+zhangfei": {
+      "wins": 136,
+      "losses": 187,
+      "games": 323,
+      "winrate": 0.4211,
+      "se": 0.0275
+    },
+    "ganning+lvbu": {
+      "wins": 162,
+      "losses": 119,
+      "games": 281,
+      "winrate": 0.5765,
+      "se": 0.0295
+    },
+    "chendao+xuhuang": {
+      "wins": 170,
+      "losses": 128,
+      "games": 298,
+      "winrate": 0.5705,
+      "se": 0.0287
+    },
+    "simayi+sunquan": {
+      "wins": 162,
+      "losses": 200,
+      "games": 362,
+      "winrate": 0.4475,
+      "se": 0.0261
+    },
+    "huatuo+zhugeliang": {
+      "wins": 110,
+      "losses": 233,
+      "games": 343,
+      "winrate": 0.3207,
+      "se": 0.0252
+    },
+    "lvbu+zhugeliang": {
+      "wins": 181,
+      "losses": 153,
+      "games": 334,
+      "winrate": 0.5419,
+      "se": 0.0273
+    },
+    "caocao+xuhuang": {
+      "wins": 173,
+      "losses": 132,
+      "games": 305,
+      "winrate": 0.5672,
+      "se": 0.0284
+    },
+    "xushu+zhouyu": {
+      "wins": 147,
+      "losses": 157,
+      "games": 304,
+      "winrate": 0.4836,
+      "se": 0.0287
+    },
+    "liubei+sunshangxiang": {
+      "wins": 151,
+      "losses": 200,
+      "games": 351,
+      "winrate": 0.4302,
+      "se": 0.0264
+    },
+    "huanggai+weiyan": {
+      "wins": 179,
+      "losses": 140,
+      "games": 319,
+      "winrate": 0.5611,
+      "se": 0.0278
+    },
+    "ganning+xiahouyuan": {
+      "wins": 210,
+      "losses": 141,
+      "games": 351,
+      "winrate": 0.5983,
+      "se": 0.0262
+    },
+    "chendao+ganning": {
+      "wins": 162,
+      "losses": 130,
+      "games": 292,
+      "winrate": 0.5548,
+      "se": 0.0291
+    },
+    "daqiao+zhangliao": {
+      "wins": 160,
+      "losses": 189,
+      "games": 349,
+      "winrate": 0.4585,
+      "se": 0.0267
+    },
+    "diaochan+zhangfei": {
+      "wins": 160,
+      "losses": 195,
+      "games": 355,
+      "winrate": 0.4507,
+      "se": 0.0264
+    },
+    "caocao+ganning": {
+      "wins": 143,
+      "losses": 157,
+      "games": 300,
+      "winrate": 0.4767,
+      "se": 0.0288
+    },
+    "diaochan+zhugeliang": {
+      "wins": 105,
+      "losses": 197,
+      "games": 302,
+      "winrate": 0.3477,
+      "se": 0.0274
+    },
+    "huangyueying+liubei": {
+      "wins": 131,
+      "losses": 211,
+      "games": 342,
+      "winrate": 0.383,
+      "se": 0.0263
+    },
+    "caoren+weiyan": {
+      "wins": 160,
+      "losses": 142,
+      "games": 302,
+      "winrate": 0.5298,
+      "se": 0.0287
+    },
+    "guanyu+zhugeliang": {
+      "wins": 157,
+      "losses": 143,
+      "games": 300,
+      "winrate": 0.5233,
+      "se": 0.0288
+    },
+    "chendao+liubei": {
+      "wins": 191,
+      "losses": 147,
+      "games": 338,
+      "winrate": 0.5651,
+      "se": 0.027
+    },
+    "diaochan+simayi": {
+      "wins": 110,
+      "losses": 212,
+      "games": 322,
+      "winrate": 0.3416,
+      "se": 0.0264
+    },
+    "huangyueying+sunshangxiang": {
+      "wins": 86,
+      "losses": 228,
+      "games": 314,
+      "winrate": 0.2739,
+      "se": 0.0252
+    },
+    "huangzhong+simayi": {
+      "wins": 140,
+      "losses": 183,
+      "games": 323,
+      "winrate": 0.4334,
+      "se": 0.0276
+    },
+    "huanggai+machao": {
+      "wins": 184,
+      "losses": 140,
+      "games": 324,
+      "winrate": 0.5679,
+      "se": 0.0275
+    },
+    "liubei+xiahoudun": {
+      "wins": 181,
+      "losses": 137,
+      "games": 318,
+      "winrate": 0.5692,
+      "se": 0.0278
+    },
+    "caocao+liubei": {
+      "wins": 162,
+      "losses": 146,
+      "games": 308,
+      "winrate": 0.526,
+      "se": 0.0285
+    },
+    "huangzhong+zhaoyun": {
+      "wins": 164,
+      "losses": 138,
+      "games": 302,
+      "winrate": 0.543,
+      "se": 0.0287
+    },
+    "huangzhong+lvmeng": {
+      "wins": 167,
+      "losses": 162,
+      "games": 329,
+      "winrate": 0.5076,
+      "se": 0.0276
+    },
+    "daqiao+xuhuang": {
+      "wins": 127,
+      "losses": 183,
+      "games": 310,
+      "winrate": 0.4097,
+      "se": 0.0279
+    },
+    "huatuo+xiahouyuan": {
+      "wins": 152,
+      "losses": 180,
+      "games": 332,
+      "winrate": 0.4578,
+      "se": 0.0273
+    },
+    "ganning+huangzhong": {
+      "wins": 200,
+      "losses": 145,
+      "games": 345,
+      "winrate": 0.5797,
+      "se": 0.0266
+    },
+    "lvbu+xiahouyuan": {
+      "wins": 209,
+      "losses": 133,
+      "games": 342,
+      "winrate": 0.6111,
+      "se": 0.0264
+    },
+    "machao+sunshangxiang": {
+      "wins": 131,
+      "losses": 200,
+      "games": 331,
+      "winrate": 0.3958,
+      "se": 0.0269
+    },
+    "caoren+machao": {
+      "wins": 154,
+      "losses": 135,
+      "games": 289,
+      "winrate": 0.5329,
+      "se": 0.0293
+    },
+    "diaochan+lvbu": {
+      "wins": 164,
+      "losses": 165,
+      "games": 329,
+      "winrate": 0.4985,
+      "se": 0.0276
+    },
+    "ganning+xushu": {
+      "wins": 142,
+      "losses": 176,
+      "games": 318,
+      "winrate": 0.4465,
+      "se": 0.0279
+    },
+    "huangyueying+xiahoudun": {
+      "wins": 161,
+      "losses": 200,
+      "games": 361,
+      "winrate": 0.446,
+      "se": 0.0262
+    },
+    "daqiao+ganning": {
+      "wins": 128,
+      "losses": 176,
+      "games": 304,
+      "winrate": 0.4211,
+      "se": 0.0283
+    },
+    "simayi+zhangfei": {
+      "wins": 131,
+      "losses": 191,
+      "games": 322,
+      "winrate": 0.4068,
+      "se": 0.0274
+    },
+    "chendao+xiahoudun": {
+      "wins": 153,
+      "losses": 134,
+      "games": 287,
+      "winrate": 0.5331,
+      "se": 0.0294
+    },
+    "huanggai+sunquan": {
+      "wins": 181,
+      "losses": 134,
+      "games": 315,
+      "winrate": 0.5746,
+      "se": 0.0279
+    },
+    "sunquan+weiyan": {
+      "wins": 152,
+      "losses": 127,
+      "games": 279,
+      "winrate": 0.5448,
+      "se": 0.0298
+    },
+    "diaochan+xiahouyuan": {
+      "wins": 113,
+      "losses": 186,
+      "games": 299,
+      "winrate": 0.3779,
+      "se": 0.028
+    },
+    "machao+xiahoudun": {
+      "wins": 140,
+      "losses": 161,
+      "games": 301,
+      "winrate": 0.4651,
+      "se": 0.0287
+    },
+    "caocao+xiahoudun": {
+      "wins": 172,
+      "losses": 159,
+      "games": 331,
+      "winrate": 0.5196,
+      "se": 0.0275
+    },
+    "guanyu+xiahouyuan": {
+      "wins": 215,
+      "losses": 115,
+      "games": 330,
+      "winrate": 0.6515,
+      "se": 0.0262
+    },
+    "xushu+zhaoyun": {
+      "wins": 155,
+      "losses": 146,
+      "games": 301,
+      "winrate": 0.515,
+      "se": 0.0288
+    },
+    "simayi+zhaoyun": {
+      "wins": 155,
+      "losses": 192,
+      "games": 347,
+      "winrate": 0.4467,
+      "se": 0.0267
+    },
+    "caoren+sunquan": {
+      "wins": 166,
+      "losses": 146,
+      "games": 312,
+      "winrate": 0.5321,
+      "se": 0.0282
+    },
+    "huanggai+zhouyu": {
+      "wins": 189,
+      "losses": 144,
+      "games": 333,
+      "winrate": 0.5676,
+      "se": 0.0271
+    },
+    "zhangliao+zhugeliang": {
+      "wins": 190,
+      "losses": 140,
+      "games": 330,
+      "winrate": 0.5758,
+      "se": 0.0272
+    },
+    "diaochan+huangzhong": {
+      "wins": 116,
+      "losses": 199,
+      "games": 315,
+      "winrate": 0.3683,
+      "se": 0.0272
+    },
+    "chendao+weiyan": {
+      "wins": 164,
+      "losses": 141,
+      "games": 305,
+      "winrate": 0.5377,
+      "se": 0.0285
+    },
+    "guanyu+huangzhong": {
+      "wins": 211,
+      "losses": 97,
+      "games": 308,
+      "winrate": 0.6851,
+      "se": 0.0265
+    },
+    "xiahoudun+zhaoyun": {
+      "wins": 184,
+      "losses": 131,
+      "games": 315,
+      "winrate": 0.5841,
+      "se": 0.0278
+    },
+    "daqiao+xiahoudun": {
+      "wins": 120,
+      "losses": 198,
+      "games": 318,
+      "winrate": 0.3774,
+      "se": 0.0272
+    },
+    "diaochan+xushu": {
+      "wins": 100,
+      "losses": 215,
+      "games": 315,
+      "winrate": 0.3175,
+      "se": 0.0262
+    },
+    "guanyu+zhangliao": {
+      "wins": 197,
+      "losses": 119,
+      "games": 316,
+      "winrate": 0.6234,
+      "se": 0.0273
+    },
+    "chendao+machao": {
+      "wins": 153,
+      "losses": 144,
+      "games": 297,
+      "winrate": 0.5152,
+      "se": 0.029
+    },
+    "huangzhong+liubei": {
+      "wins": 172,
+      "losses": 139,
+      "games": 311,
+      "winrate": 0.5531,
+      "se": 0.0282
+    },
+    "weiyan+zhangfei": {
+      "wins": 165,
+      "losses": 144,
+      "games": 309,
+      "winrate": 0.534,
+      "se": 0.0284
+    },
+    "caocao+machao": {
+      "wins": 184,
+      "losses": 132,
+      "games": 316,
+      "winrate": 0.5823,
+      "se": 0.0277
+    },
+    "huangzhong+sunshangxiang": {
+      "wins": 121,
+      "losses": 178,
+      "games": 299,
+      "winrate": 0.4047,
+      "se": 0.0284
+    },
+    "xiahouyuan+zhugeliang": {
+      "wins": 145,
+      "losses": 181,
+      "games": 326,
+      "winrate": 0.4448,
+      "se": 0.0275
+    },
+    "guanyu+xuhuang": {
+      "wins": 192,
+      "losses": 126,
+      "games": 318,
+      "winrate": 0.6038,
+      "se": 0.0274
+    },
+    "caoren+zhangfei": {
+      "wins": 170,
+      "losses": 139,
+      "games": 309,
+      "winrate": 0.5502,
+      "se": 0.0283
+    },
+    "daqiao+weiyan": {
+      "wins": 122,
+      "losses": 192,
+      "games": 314,
+      "winrate": 0.3885,
+      "se": 0.0275
+    },
+    "huanggai+zhaoyun": {
+      "wins": 193,
+      "losses": 124,
+      "games": 317,
+      "winrate": 0.6088,
+      "se": 0.0274
+    },
+    "huanggai+lvmeng": {
+      "wins": 161,
+      "losses": 151,
+      "games": 312,
+      "winrate": 0.516,
+      "se": 0.0283
+    },
+    "caoren+simayi": {
+      "wins": 123,
+      "losses": 170,
+      "games": 293,
+      "winrate": 0.4198,
+      "se": 0.0288
+    },
+    "chendao+sunquan": {
+      "wins": 157,
+      "losses": 138,
+      "games": 295,
+      "winrate": 0.5322,
+      "se": 0.0291
+    },
+    "caocao+chendao": {
+      "wins": 186,
+      "losses": 139,
+      "games": 325,
+      "winrate": 0.5723,
+      "se": 0.0274
+    },
+    "huangzhong+xiahoudun": {
+      "wins": 206,
+      "losses": 143,
+      "games": 349,
+      "winrate": 0.5903,
+      "se": 0.0263
+    },
+    "caoren+lvmeng": {
+      "wins": 174,
+      "losses": 166,
+      "games": 340,
+      "winrate": 0.5118,
+      "se": 0.0271
+    },
+    "caoren+zhaoyun": {
+      "wins": 220,
+      "losses": 138,
+      "games": 358,
+      "winrate": 0.6145,
+      "se": 0.0257
+    },
+    "lvmeng+zhugeliang": {
+      "wins": 145,
+      "losses": 196,
+      "games": 341,
+      "winrate": 0.4252,
+      "se": 0.0268
+    },
+    "caocao+sunquan": {
+      "wins": 178,
+      "losses": 130,
+      "games": 308,
+      "winrate": 0.5779,
+      "se": 0.0281
+    },
+    "daqiao+machao": {
+      "wins": 139,
+      "losses": 185,
+      "games": 324,
+      "winrate": 0.429,
+      "se": 0.0275
+    },
+    "guanyu+huatuo": {
+      "wins": 155,
+      "losses": 145,
+      "games": 300,
+      "winrate": 0.5167,
+      "se": 0.0289
+    },
+    "chendao+guanyu": {
+      "wins": 240,
+      "losses": 104,
+      "games": 344,
+      "winrate": 0.6977,
+      "se": 0.0248
+    },
+    "simayi+sunshangxiang": {
+      "wins": 111,
+      "losses": 206,
+      "games": 317,
+      "winrate": 0.3502,
+      "se": 0.0268
+    },
+    "caocao+guanyu": {
+      "wins": 193,
+      "losses": 118,
+      "games": 311,
+      "winrate": 0.6206,
+      "se": 0.0275
+    },
+    "zhaoyun+zhugeliang": {
+      "wins": 182,
+      "losses": 145,
+      "games": 327,
+      "winrate": 0.5566,
+      "se": 0.0275
+    },
+    "chendao+huangyueying": {
+      "wins": 134,
+      "losses": 198,
+      "games": 332,
+      "winrate": 0.4036,
+      "se": 0.0269
+    },
+    "liubei+zhangfei": {
+      "wins": 188,
+      "losses": 151,
+      "games": 339,
+      "winrate": 0.5546,
+      "se": 0.027
+    },
+    "daqiao+sunquan": {
+      "wins": 164,
+      "losses": 182,
+      "games": 346,
+      "winrate": 0.474,
+      "se": 0.0268
+    },
+    "liubei+zhugeliang": {
+      "wins": 143,
+      "losses": 184,
+      "games": 327,
+      "winrate": 0.4373,
+      "se": 0.0274
+    },
+    "caocao+huangyueying": {
+      "wins": 146,
+      "losses": 185,
+      "games": 331,
+      "winrate": 0.4411,
+      "se": 0.0273
+    },
+    "sunquan+zhaoyun": {
+      "wins": 198,
+      "losses": 110,
+      "games": 308,
+      "winrate": 0.6429,
+      "se": 0.0273
+    },
+    "liubei+simayi": {
+      "wins": 104,
+      "losses": 155,
+      "games": 259,
+      "winrate": 0.4015,
+      "se": 0.0305
+    },
+    "lvmeng+xiahouyuan": {
+      "wins": 201,
+      "losses": 140,
+      "games": 341,
+      "winrate": 0.5894,
+      "se": 0.0266
+    },
+    "zhangfei+zhugeliang": {
+      "wins": 153,
+      "losses": 162,
+      "games": 315,
+      "winrate": 0.4857,
+      "se": 0.0282
+    },
+    "huatuo+weiyan": {
+      "wins": 146,
+      "losses": 200,
+      "games": 346,
+      "winrate": 0.422,
+      "se": 0.0266
+    },
+    "chendao+zhangfei": {
+      "wins": 178,
+      "losses": 138,
+      "games": 316,
+      "winrate": 0.5633,
+      "se": 0.0279
+    },
+    "daqiao+guanyu": {
+      "wins": 135,
+      "losses": 157,
+      "games": 292,
+      "winrate": 0.4623,
+      "se": 0.0292
+    },
+    "huangyueying+zhugeliang": {
+      "wins": 123,
+      "losses": 224,
+      "games": 347,
+      "winrate": 0.3545,
+      "se": 0.0257
+    }
+  }
+}

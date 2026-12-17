@@ -1,0 +1,541 @@
+{
+  "spearman_normal_vs_hard": 0.9481,
+  "p_value": 6.011086005040832e-14,
+  "first_player_winrate_normal": 0.5749,
+  "first_player_winrate_hard": 0.5775,
+  "timeout_rate_normal": 3.82,
+  "newhero_overall": {
+    "wins": 4290,
+    "losses": 3528,
+    "games_decided": 7818,
+    "winrate": 0.5487,
+    "se": 0.0056
+  },
+  "newhero_matchups": [
+    {
+      "opp": "simayi",
+      "name": "司马懿",
+      "wins": 214,
+      "losses": 75,
+      "timeouts": 11,
+      "winrate": 0.7405
+    },
+    {
+      "opp": "zhugeliang",
+      "name": "诸葛亮",
+      "wins": 210,
+      "losses": 83,
+      "timeouts": 7,
+      "winrate": 0.7167
+    },
+    {
+      "opp": "huangyueying",
+      "name": "黄月英",
+      "wins": 200,
+      "losses": 91,
+      "timeouts": 9,
+      "winrate": 0.6873
+    },
+    {
+      "opp": "daqiao",
+      "name": "大乔",
+      "wins": 192,
+      "losses": 92,
+      "timeouts": 16,
+      "winrate": 0.6761
+    },
+    {
+      "opp": "diaochan",
+      "name": "貂蝉",
+      "wins": 196,
+      "losses": 95,
+      "timeouts": 9,
+      "winrate": 0.6735
+    },
+    {
+      "opp": "huatuo",
+      "name": "华佗",
+      "wins": 195,
+      "losses": 95,
+      "timeouts": 10,
+      "winrate": 0.6724
+    },
+    {
+      "opp": "sunshangxiang",
+      "name": "孙尚香",
+      "wins": 194,
+      "losses": 98,
+      "timeouts": 8,
+      "winrate": 0.6644
+    },
+    {
+      "opp": "xushu",
+      "name": "徐庶",
+      "wins": 191,
+      "losses": 104,
+      "timeouts": 5,
+      "winrate": 0.6475
+    },
+    {
+      "opp": "liubei",
+      "name": "刘备",
+      "wins": 163,
+      "losses": 128,
+      "timeouts": 9,
+      "winrate": 0.5601
+    },
+    {
+      "opp": "ganning",
+      "name": "甘宁",
+      "wins": 161,
+      "losses": 129,
+      "timeouts": 10,
+      "winrate": 0.5552
+    },
+    {
+      "opp": "huanggai",
+      "name": "黄盖",
+      "wins": 159,
+      "losses": 132,
+      "timeouts": 9,
+      "winrate": 0.5464
+    },
+    {
+      "opp": "xiahouyuan",
+      "name": "夏侯渊",
+      "wins": 155,
+      "losses": 132,
+      "timeouts": 13,
+      "winrate": 0.5401
+    },
+    {
+      "opp": "xiahoudun",
+      "name": "夏侯惇",
+      "wins": 154,
+      "losses": 134,
+      "timeouts": 12,
+      "winrate": 0.5347
+    },
+    {
+      "opp": "zhaoyun",
+      "name": "界赵云",
+      "wins": 156,
+      "losses": 136,
+      "timeouts": 8,
+      "winrate": 0.5342
+    },
+    {
+      "opp": "machao",
+      "name": "马超",
+      "wins": 155,
+      "losses": 138,
+      "timeouts": 7,
+      "winrate": 0.529
+    },
+    {
+      "opp": "caoren",
+      "name": "曹仁",
+      "wins": 150,
+      "losses": 137,
+      "timeouts": 13,
+      "winrate": 0.5226
+    },
+    {
+      "opp": "xuhuang",
+      "name": "徐晃",
+      "wins": 149,
+      "losses": 137,
+      "timeouts": 14,
+      "winrate": 0.521
+    },
+    {
+      "opp": "huangzhong",
+      "name": "黄忠",
+      "wins": 150,
+      "losses": 141,
+      "timeouts": 9,
+      "winrate": 0.5155
+    },
+    {
+      "opp": "lvmeng",
+      "name": "吕蒙",
+      "wins": 147,
+      "losses": 140,
+      "timeouts": 13,
+      "winrate": 0.5122
+    },
+    {
+      "opp": "weiyan",
+      "name": "魏延",
+      "wins": 142,
+      "losses": 141,
+      "timeouts": 17,
+      "winrate": 0.5018
+    },
+    {
+      "opp": "sunquan",
+      "name": "孙权",
+      "wins": 141,
+      "losses": 145,
+      "timeouts": 14,
+      "winrate": 0.493
+    },
+    {
+      "opp": "zhangfei",
+      "name": "张飞",
+      "wins": 141,
+      "losses": 149,
+      "timeouts": 10,
+      "winrate": 0.4862
+    },
+    {
+      "opp": "caocao",
+      "name": "曹操",
+      "wins": 141,
+      "losses": 152,
+      "timeouts": 7,
+      "winrate": 0.4812
+    },
+    {
+      "opp": "guanyu",
+      "name": "界关羽",
+      "wins": 123,
+      "losses": 171,
+      "timeouts": 6,
+      "winrate": 0.4184
+    },
+    {
+      "opp": "zhouyu",
+      "name": "周瑜",
+      "wins": 115,
+      "losses": 170,
+      "timeouts": 15,
+      "winrate": 0.4035
+    },
+    {
+      "opp": "lvbu",
+      "name": "吕布",
+      "wins": 110,
+      "losses": 185,
+      "timeouts": 5,
+      "winrate": 0.3729
+    },
+    {
+      "opp": "zhangliao",
+      "name": "界张辽",
+      "wins": 86,
+      "losses": 198,
+      "timeouts": 16,
+      "winrate": 0.3028
+    }
+  ],
+  "ablation": [
+    {
+      "variant": "longdan_only_hp3",
+      "wins": 1082,
+      "losses": 1501,
+      "timeouts": 117,
+      "winrate": 0.4189
+    },
+    {
+      "variant": "wushuang_only_hp3",
+      "wins": 1321,
+      "losses": 1271,
+      "timeouts": 108,
+      "winrate": 0.5096
+    },
+    {
+      "variant": "both_hp3",
+      "wins": 1420,
+      "losses": 1166,
+      "timeouts": 114,
+      "winrate": 0.5491
+    },
+    {
+      "variant": "both_hp4",
+      "wins": 1908,
+      "losses": 725,
+      "timeouts": 67,
+      "winrate": 0.7246
+    },
+    {
+      "variant": "both_hp2",
+      "wins": 837,
+      "losses": 1789,
+      "timeouts": 74,
+      "winrate": 0.3187
+    }
+  ],
+  "ranking_normal": [
+    {
+      "id": "zhangliao",
+      "name": "界张辽",
+      "wins": 3648,
+      "losses": 1365,
+      "games": 5013,
+      "winrate": 0.7277,
+      "se": 0.0063,
+      "bt_strength": 2.413
+    },
+    {
+      "id": "lvbu",
+      "name": "吕布",
+      "wins": 3426,
+      "losses": 1604,
+      "games": 5030,
+      "winrate": 0.6811,
+      "se": 0.0066,
+      "bt_strength": 1.936
+    },
+    {
+      "id": "guanyu",
+      "name": "界关羽",
+      "wins": 3326,
+      "losses": 1725,
+      "games": 5051,
+      "winrate": 0.6585,
+      "se": 0.0067,
+      "bt_strength": 1.747
+    },
+    {
+      "id": "zhaoyun",
+      "name": "界赵云",
+      "wins": 3045,
+      "losses": 1991,
+      "games": 5036,
+      "winrate": 0.6046,
+      "se": 0.0069,
+      "bt_strength": 1.387
+    },
+    {
+      "id": "zhouyu",
+      "name": "周瑜",
+      "wins": 2977,
+      "losses": 2032,
+      "games": 5009,
+      "winrate": 0.5943,
+      "se": 0.0069,
+      "bt_strength": 1.327
+    },
+    {
+      "id": "zhangfei",
+      "name": "张飞",
+      "wins": 2772,
+      "losses": 2249,
+      "games": 5021,
+      "winrate": 0.5521,
+      "se": 0.007,
+      "bt_strength": 1.113
+    },
+    {
+      "id": "sunquan",
+      "name": "孙权",
+      "wins": 2734,
+      "losses": 2249,
+      "games": 4983,
+      "winrate": 0.5487,
+      "se": 0.007,
+      "bt_strength": 1.102
+    },
+    {
+      "id": "machao",
+      "name": "马超",
+      "wins": 2680,
+      "losses": 2311,
+      "games": 4991,
+      "winrate": 0.537,
+      "se": 0.0071,
+      "bt_strength": 1.049
+    },
+    {
+      "id": "huanggai",
+      "name": "黄盖",
+      "wins": 2670,
+      "losses": 2338,
+      "games": 5008,
+      "winrate": 0.5331,
+      "se": 0.007,
+      "bt_strength": 1.034
+    },
+    {
+      "id": "ganning",
+      "name": "甘宁",
+      "wins": 2656,
+      "losses": 2328,
+      "games": 4984,
+      "winrate": 0.5329,
+      "se": 0.0071,
+      "bt_strength": 1.033
+    },
+    {
+      "id": "xiahouyuan",
+      "name": "夏侯渊",
+      "wins": 2652,
+      "losses": 2346,
+      "games": 4998,
+      "winrate": 0.5306,
+      "se": 0.0071,
+      "bt_strength": 1.024
+    },
+    {
+      "id": "weiyan",
+      "name": "魏延",
+      "wins": 2647,
+      "losses": 2347,
+      "games": 4994,
+      "winrate": 0.53,
+      "se": 0.0071,
+      "bt_strength": 1.019
+    },
+    {
+      "id": "caoren",
+      "name": "曹仁",
+      "wins": 2664,
+      "losses": 2363,
+      "games": 5027,
+      "winrate": 0.5299,
+      "se": 0.007,
+      "bt_strength": 1.019
+    },
+    {
+      "id": "lvmeng",
+      "name": "吕蒙",
+      "wins": 2647,
+      "losses": 2354,
+      "games": 5001,
+      "winrate": 0.5293,
+      "se": 0.0071,
+      "bt_strength": 1.017
+    },
+    {
+      "id": "huangzhong",
+      "name": "黄忠",
+      "wins": 2638,
+      "losses": 2348,
+      "games": 4986,
+      "winrate": 0.5291,
+      "se": 0.0071,
+      "bt_strength": 1.016
+    },
+    {
+      "id": "xiahoudun",
+      "name": "夏侯惇",
+      "wins": 2628,
+      "losses": 2393,
+      "games": 5021,
+      "winrate": 0.5234,
+      "se": 0.007,
+      "bt_strength": 0.994
+    },
+    {
+      "id": "liubei",
+      "name": "刘备",
+      "wins": 2609,
+      "losses": 2423,
+      "games": 5032,
+      "winrate": 0.5185,
+      "se": 0.007,
+      "bt_strength": 0.972
+    },
+    {
+      "id": "xuhuang",
+      "name": "徐晃",
+      "wins": 2575,
+      "losses": 2408,
+      "games": 4983,
+      "winrate": 0.5168,
+      "se": 0.0071,
+      "bt_strength": 0.967
+    },
+    {
+      "id": "caocao",
+      "name": "曹操",
+      "wins": 2567,
+      "losses": 2428,
+      "games": 4995,
+      "winrate": 0.5139,
+      "se": 0.0071,
+      "bt_strength": 0.955
+    },
+    {
+      "id": "zhugeliang",
+      "name": "诸葛亮",
+      "wins": 1804,
+      "losses": 3165,
+      "games": 4969,
+      "winrate": 0.3631,
+      "se": 0.0068,
+      "bt_strength": 0.511
+    },
+    {
+      "id": "diaochan",
+      "name": "貂蝉",
+      "wins": 1763,
+      "losses": 3212,
+      "games": 4975,
+      "winrate": 0.3544,
+      "se": 0.0068,
+      "bt_strength": 0.494
+    },
+    {
+      "id": "huangyueying",
+      "name": "黄月英",
+      "wins": 1758,
+      "losses": 3216,
+      "games": 4974,
+      "winrate": 0.3534,
+      "se": 0.0068,
+      "bt_strength": 0.493
+    },
+    {
+      "id": "xushu",
+      "name": "徐庶",
+      "wins": 1757,
+      "losses": 3228,
+      "games": 4985,
+      "winrate": 0.3525,
+      "se": 0.0068,
+      "bt_strength": 0.489
+    },
+    {
+      "id": "huatuo",
+      "name": "华佗",
+      "wins": 1748,
+      "losses": 3270,
+      "games": 5018,
+      "winrate": 0.3483,
+      "se": 0.0067,
+      "bt_strength": 0.481
+    },
+    {
+      "id": "daqiao",
+      "name": "大乔",
+      "wins": 1728,
+      "losses": 3285,
+      "games": 5013,
+      "winrate": 0.3447,
+      "se": 0.0067,
+      "bt_strength": 0.473
+    },
+    {
+      "id": "simayi",
+      "name": "司马懿",
+      "wins": 1698,
+      "losses": 3264,
+      "games": 4962,
+      "winrate": 0.3422,
+      "se": 0.0067,
+      "bt_strength": 0.469
+    },
+    {
+      "id": "sunshangxiang",
+      "name": "孙尚香",
+      "wins": 1701,
+      "losses": 3276,
+      "games": 4977,
+      "winrate": 0.3418,
+      "se": 0.0067,
+      "bt_strength": 0.467
+    }
+  ]
+}

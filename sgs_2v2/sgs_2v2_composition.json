@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "games_per_config": 8000,
+    "elapsed_s": 64.3,
+    "difficulty": "normal",
+    "workers": 14,
+    "rules": "symmetric 2v2; random start seat + random within-team swaps; left team winrate reported"
+  },
+  "rows": [
+    {
+      "config": "4+4 vs 4+4",
+      "wins": 3922,
+      "losses": 4078,
+      "games": 8000,
+      "winrate": 0.4903,
+      "se": 0.0056,
+      "starter_winrate": 0.5524,
+      "avg_rounds": 9.12
+    },
+    {
+      "config": "3+3 vs 4+4",
+      "wins": 2493,
+      "losses": 5507,
+      "games": 8000,
+      "winrate": 0.3116,
+      "se": 0.0052,
+      "starter_winrate": 0.5541,
+      "avg_rounds": 7.42
+    },
+    {
+      "config": "4+3 vs 4+4",
+      "wins": 3169,
+      "losses": 4831,
+      "games": 8000,
+      "winrate": 0.3961,
+      "se": 0.0055,
+      "starter_winrate": 0.5651,
+      "avg_rounds": 8.54
+    },
+    {
+      "config": "3+3 vs 4+3",
+      "wins": 3125,
+      "losses": 4875,
+      "games": 8000,
+      "winrate": 0.3906,
+      "se": 0.0055,
+      "starter_winrate": 0.5627,
+      "avg_rounds": 7.02
+    },
+    {
+      "config": "4+3 vs 4+3",
+      "wins": 3930,
+      "losses": 4070,
+      "games": 8000,
+      "winrate": 0.4913,
+      "se": 0.0056,
+      "starter_winrate": 0.5681,
+      "avg_rounds": 8.05
+    },
+    {
+      "config": "3+3 vs 3+3",
+      "wins": 3839,
+      "losses": 4161,
+      "games": 8000,
+      "winrate": 0.4799,
+      "se": 0.0056,
+      "starter_winrate": 0.5663,
+      "avg_rounds": 6.31
+    }
+  ]
+}

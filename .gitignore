@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build_pkg/
+dist/
+exports/
+_scratch/
+_probe_json.py
+HANDOFF.md
+AGENT_TASK_*.md
+*.log
+.DS_Store
+Thumbs.db

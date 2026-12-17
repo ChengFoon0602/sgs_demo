@@ -1,0 +1,246 @@
+{
+  "hero": {
+    "id": "chendao",
+    "name": "陈到",
+    "kingdom": "shu",
+    "max_hp": 3,
+    "skills": [
+      "longdan",
+      "wushuang"
+    ],
+    "title": "白毦先锋"
+  },
+  "meta": {
+    "games_per_opponent": 300,
+    "opponents": 27,
+    "total_games": 8100,
+    "elapsed_s": 7.1,
+    "timeouts": 282,
+    "first_player_winrate": 0.59
+  },
+  "overall": {
+    "wins": 4290,
+    "losses": 3528,
+    "games_decided": 7818,
+    "winrate": 0.5487,
+    "se": 0.0056
+  },
+  "matchups": [
+    {
+      "opp": "simayi",
+      "name": "司马懿",
+      "wins": 214,
+      "losses": 75,
+      "timeouts": 11,
+      "winrate": 0.7405
+    },
+    {
+      "opp": "zhugeliang",
+      "name": "诸葛亮",
+      "wins": 210,
+      "losses": 83,
+      "timeouts": 7,
+      "winrate": 0.7167
+    },
+    {
+      "opp": "huangyueying",
+      "name": "黄月英",
+      "wins": 200,
+      "losses": 91,
+      "timeouts": 9,
+      "winrate": 0.6873
+    },
+    {
+      "opp": "daqiao",
+      "name": "大乔",
+      "wins": 192,
+      "losses": 92,
+      "timeouts": 16,
+      "winrate": 0.6761
+    },
+    {
+      "opp": "diaochan",
+      "name": "貂蝉",
+      "wins": 196,
+      "losses": 95,
+      "timeouts": 9,
+      "winrate": 0.6735
+    },
+    {
+      "opp": "huatuo",
+      "name": "华佗",
+      "wins": 195,
+      "losses": 95,
+      "timeouts": 10,
+      "winrate": 0.6724
+    },
+    {
+      "opp": "sunshangxiang",
+      "name": "孙尚香",
+      "wins": 194,
+      "losses": 98,
+      "timeouts": 8,
+      "winrate": 0.6644
+    },
+    {
+      "opp": "xushu",
+      "name": "徐庶",
+      "wins": 191,
+      "losses": 104,
+      "timeouts": 5,
+      "winrate": 0.6475
+    },
+    {
+      "opp": "liubei",
+      "name": "刘备",
+      "wins": 163,
+      "losses": 128,
+      "timeouts": 9,
+      "winrate": 0.5601
+    },
+    {
+      "opp": "ganning",
+      "name": "甘宁",
+      "wins": 161,
+      "losses": 129,
+      "timeouts": 10,
+      "winrate": 0.5552
+    },
+    {
+      "opp": "huanggai",
+      "name": "黄盖",
+      "wins": 159,
+      "losses": 132,
+      "timeouts": 9,
+      "winrate": 0.5464
+    },
+    {
+      "opp": "xiahouyuan",
+      "name": "夏侯渊",
+      "wins": 155,
+      "losses": 132,
+      "timeouts": 13,
+      "winrate": 0.5401
+    },
+    {
+      "opp": "xiahoudun",
+      "name": "夏侯惇",
+      "wins": 154,
+      "losses": 134,
+      "timeouts": 12,
+      "winrate": 0.5347
+    },
+    {
+      "opp": "zhaoyun",
+      "name": "界赵云",
+      "wins": 156,
+      "losses": 136,
+      "timeouts": 8,
+      "winrate": 0.5342
+    },
+    {
+      "opp": "machao",
+      "name": "马超",
+      "wins": 155,
+      "losses": 138,
+      "timeouts": 7,
+      "winrate": 0.529
+    },
+    {
+      "opp": "caoren",
+      "name": "曹仁",
+      "wins": 150,
+      "losses": 137,
+      "timeouts": 13,
+      "winrate": 0.5226
+    },
+    {
+      "opp": "xuhuang",
+      "name": "徐晃",
+      "wins": 149,
+      "losses": 137,
+      "timeouts": 14,
+      "winrate": 0.521
+    },
+    {
+      "opp": "huangzhong",
+      "name": "黄忠",
+      "wins": 150,
+      "losses": 141,
+      "timeouts": 9,
+      "winrate": 0.5155
+    },
+    {
+      "opp": "lvmeng",
+      "name": "吕蒙",
+      "wins": 147,
+      "losses": 140,
+      "timeouts": 13,
+      "winrate": 0.5122
+    },
+    {
+      "opp": "weiyan",
+      "name": "魏延",
+      "wins": 142,
+      "losses": 141,
+      "timeouts": 17,
+      "winrate": 0.5018
+    },
+    {
+      "opp": "sunquan",
+      "name": "孙权",
+      "wins": 141,
+      "losses": 145,
+      "timeouts": 14,
+      "winrate": 0.493
+    },
+    {
+      "opp": "zhangfei",
+      "name": "张飞",
+      "wins": 141,
+      "losses": 149,
+      "timeouts": 10,
+      "winrate": 0.4862
+    },
+    {
+      "opp": "caocao",
+      "name": "曹操",
+      "wins": 141,
+      "losses": 152,
+      "timeouts": 7,
+      "winrate": 0.4812
+    },
+    {
+      "opp": "guanyu",
+      "name": "界关羽",
+      "wins": 123,
+      "losses": 171,
+      "timeouts": 6,
+      "winrate": 0.4184
+    },
+    {
+      "opp": "zhouyu",
+      "name": "周瑜",
+      "wins": 115,
+      "losses": 170,
+      "timeouts": 15,
+      "winrate": 0.4035
+    },
+    {
+      "opp": "lvbu",
+      "name": "吕布",
+      "wins": 110,
+      "losses": 185,
+      "timeouts": 5,
+      "winrate": 0.3729
+    },
+    {
+      "opp": "zhangliao",
+      "name": "界张辽",
+      "wins": 86,
+      "losses": 198,
+      "timeouts": 16,
+      "winrate": 0.3028
+    }
+  ]
+}

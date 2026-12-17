@@ -1,0 +1,1025 @@
+{
+  "random_meta": {
+    "games": 320000,
+    "pool": 28,
+    "workers": 14,
+    "difficulty": "normal",
+    "elapsed_s": 425.5,
+    "max_rounds": 200,
+    "rules": "symmetric 2v2: equal HP, no lord/lord skills, no death rewards, open teams, win = opponent team wiped; random start seat + random within-team seat order"
+  },
+  "avg_rounds": 8.15,
+  "first_starter_winrate": 0.5625,
+  "hard": {
+    "games": 60000,
+    "starter": 0.5656,
+    "avg_rounds": 8.14,
+    "spearman_normal_hard": 0.8476
+  },
+  "spearman_1v1_2v2": {
+    "all28": 0.8527,
+    "existing27": 0.8887
+  },
+  "hp_groups_2v2": {
+    "4hp_mean": 53.3,
+    "3hp_mean": 44.1,
+    "3hp_excl_zhouyu_chendao": 41.9
+  },
+  "hp_groups_1v1": {
+    "4hp_mean": 56.1,
+    "3hp_mean": 39.4,
+    "3hp_excl_zhouyu_chendao": 35.0
+  },
+  "1v1_cross_hp_pooled": {
+    "4hp_winrate_vs_3hp": 67.7,
+    "games": 31144
+  },
+  "composition": [
+    {
+      "config": "4+4 vs 4+4",
+      "wins": 3922,
+      "losses": 4078,
+      "games": 8000,
+      "winrate": 0.4903,
+      "se": 0.0056,
+      "starter_winrate": 0.5524,
+      "avg_rounds": 9.12
+    },
+    {
+      "config": "3+3 vs 4+4",
+      "wins": 2493,
+      "losses": 5507,
+      "games": 8000,
+      "winrate": 0.3116,
+      "se": 0.0052,
+      "starter_winrate": 0.5541,
+      "avg_rounds": 7.42
+    },
+    {
+      "config": "4+3 vs 4+4",
+      "wins": 3169,
+      "losses": 4831,
+      "games": 8000,
+      "winrate": 0.3961,
+      "se": 0.0055,
+      "starter_winrate": 0.5651,
+      "avg_rounds": 8.54
+    },
+    {
+      "config": "3+3 vs 4+3",
+      "wins": 3125,
+      "losses": 4875,
+      "games": 8000,
+      "winrate": 0.3906,
+      "se": 0.0055,
+      "starter_winrate": 0.5627,
+      "avg_rounds": 7.02
+    },
+    {
+      "config": "4+3 vs 4+3",
+      "wins": 3930,
+      "losses": 4070,
+      "games": 8000,
+      "winrate": 0.4913,
+      "se": 0.0056,
+      "starter_winrate": 0.5681,
+      "avg_rounds": 8.05
+    },
+    {
+      "config": "3+3 vs 3+3",
+      "wins": 3839,
+      "losses": 4161,
+      "games": 8000,
+      "winrate": 0.4799,
+      "se": 0.0056,
+      "starter_winrate": 0.5663,
+      "avg_rounds": 6.31
+    }
+  ],
+  "anchor_pair_hp_avg": {
+    "0": [
+      0.5066208333333333,
+      120
+    ],
+    "1": [
+      0.41855375000000006,
+      160
+    ],
+    "2": [
+      0.3252711111111111,
+      45
+    ]
+  },
+  "anchor_fit": {
+    "r2": 0.9266,
+    "resid_sd": 0.0223,
+    "hero_eff": {
+      "曹操": 0.051,
+      "曹仁": 0.047,
+      "陈到": 0.0341,
+      "大乔": -0.0506,
+      "貂蝉": -0.042,
+      "甘宁": 0.0496,
+      "界关羽": 0.143,
+      "黄盖": 0.0513,
+      "黄月英": -0.0446,
+      "黄忠": 0.0489,
+      "华佗": -0.0588,
+      "刘备": 0.0481,
+      "吕布": 0.1251,
+      "吕蒙": 0.0518,
+      "马超": 0.0489,
+      "司马懿": -0.0533,
+      "孙尚香": -0.0445,
+      "魏延": 0.0462,
+      "夏侯惇": 0.0475,
+      "夏侯渊": 0.0446,
+      "徐晃": 0.0488,
+      "徐庶": -0.0562,
+      "界张辽": 0.0638,
+      "界赵云": 0.1056,
+      "周瑜": 0.0857,
+      "诸葛亮": -0.0318
+    }
+  },
+  "top_pairs": [
+    {
+      "name": "界关羽+吕布",
+      "pair": [
+        "guanyu",
+        "lvbu"
+      ],
+      "winrate": 0.6354,
+      "se": 0.022,
+      "pred": 0.6478,
+      "resid": -0.0124
+    },
+    {
+      "name": "界关羽+夏侯渊",
+      "pair": [
+        "guanyu",
+        "xiahouyuan"
+      ],
+      "winrate": 0.6229,
+      "se": 0.0221,
+      "pred": 0.5674,
+      "resid": 0.0555
+    },
+    {
+      "name": "界关羽+界赵云",
+      "pair": [
+        "guanyu",
+        "zhaoyun"
+      ],
+      "winrate": 0.6188,
+      "se": 0.0222,
+      "pred": 0.6284,
+      "resid": -0.0096
+    },
+    {
+      "name": "吕布+界赵云",
+      "pair": [
+        "lvbu",
+        "zhaoyun"
+      ],
+      "winrate": 0.5938,
+      "se": 0.0224,
+      "pred": 0.6104,
+      "resid": -0.0166
+    },
+    {
+      "name": "界关羽+吕蒙",
+      "pair": [
+        "guanyu",
+        "lvmeng"
+      ],
+      "winrate": 0.5917,
+      "se": 0.0224,
+      "pred": 0.5746,
+      "resid": 0.0171
+    },
+    {
+      "name": "界关羽+黄忠",
+      "pair": [
+        "guanyu",
+        "huangzhong"
+      ],
+      "winrate": 0.5896,
+      "se": 0.0225,
+      "pred": 0.5717,
+      "resid": 0.0179
+    },
+    {
+      "name": "界关羽+甘宁",
+      "pair": [
+        "guanyu",
+        "ganning"
+      ],
+      "winrate": 0.5854,
+      "se": 0.0225,
+      "pred": 0.5724,
+      "resid": 0.013
+    },
+    {
+      "name": "刘备+界关羽",
+      "pair": [
+        "liubei",
+        "guanyu"
+      ],
+      "winrate": 0.5792,
+      "se": 0.0225,
+      "pred": 0.5708,
+      "resid": 0.0084
+    },
+    {
+      "name": "吕布+夏侯渊",
+      "pair": [
+        "lvbu",
+        "xiahouyuan"
+      ],
+      "winrate": 0.5792,
+      "se": 0.0225,
+      "pred": 0.5494,
+      "resid": 0.0298
+    },
+    {
+      "name": "界关羽+周瑜",
+      "pair": [
+        "guanyu",
+        "zhouyu"
+      ],
+      "winrate": 0.5771,
+      "se": 0.0225,
+      "pred": 0.6085,
+      "resid": -0.0314
+    },
+    {
+      "name": "吕布+魏延",
+      "pair": [
+        "lvbu",
+        "weiyan"
+      ],
+      "winrate": 0.5771,
+      "se": 0.0225,
+      "pred": 0.551,
+      "resid": 0.0261
+    },
+    {
+      "name": "周瑜+陈到",
+      "pair": [
+        "zhouyu",
+        "chendao"
+      ],
+      "winrate": 0.575,
+      "se": 0.0226,
+      "pred": 0.4996,
+      "resid": 0.0754
+    }
+  ],
+  "worst_pairs": [
+    {
+      "name": "司马懿+大乔",
+      "pair": [
+        "simayi",
+        "daqiao"
+      ],
+      "winrate": 0.25,
+      "se": 0.0198,
+      "pred": 0.2758,
+      "resid": -0.0258
+    },
+    {
+      "name": "诸葛亮+司马懿",
+      "pair": [
+        "zhugeliang",
+        "simayi"
+      ],
+      "winrate": 0.2521,
+      "se": 0.0198,
+      "pred": 0.2946,
+      "resid": -0.0425
+    },
+    {
+      "name": "大乔+华佗",
+      "pair": [
+        "daqiao",
+        "huatuo"
+      ],
+      "winrate": 0.2562,
+      "se": 0.0199,
+      "pred": 0.2704,
+      "resid": -0.0142
+    },
+    {
+      "name": "华佗+徐庶",
+      "pair": [
+        "huatuo",
+        "xushu"
+      ],
+      "winrate": 0.2583,
+      "se": 0.02,
+      "pred": 0.2647,
+      "resid": -0.0064
+    },
+    {
+      "name": "大乔+孙尚香",
+      "pair": [
+        "daqiao",
+        "sunshangxiang"
+      ],
+      "winrate": 0.2604,
+      "se": 0.02,
+      "pred": 0.2847,
+      "resid": -0.0243
+    },
+    {
+      "name": "貂蝉+徐庶",
+      "pair": [
+        "diaochan",
+        "xushu"
+      ],
+      "winrate": 0.2604,
+      "se": 0.02,
+      "pred": 0.2816,
+      "resid": -0.0212
+    },
+    {
+      "name": "黄月英+貂蝉",
+      "pair": [
+        "huangyueying",
+        "diaochan"
+      ],
+      "winrate": 0.2625,
+      "se": 0.0201,
+      "pred": 0.2932,
+      "resid": -0.0307
+    },
+    {
+      "name": "黄月英+华佗",
+      "pair": [
+        "huangyueying",
+        "huatuo"
+      ],
+      "winrate": 0.2687,
+      "se": 0.0202,
+      "pred": 0.2764,
+      "resid": -0.0077
+    },
+    {
+      "name": "司马懿+貂蝉",
+      "pair": [
+        "simayi",
+        "diaochan"
+      ],
+      "winrate": 0.2687,
+      "se": 0.0202,
+      "pred": 0.2844,
+      "resid": -0.0157
+    },
+    {
+      "name": "司马懿+孙尚香",
+      "pair": [
+        "simayi",
+        "sunshangxiang"
+      ],
+      "winrate": 0.2708,
+      "se": 0.0203,
+      "pred": 0.2819,
+      "resid": -0.0111
+    }
+  ],
+  "validated_pairs_pooled": [
+    {
+      "name": "界关羽+吕布",
+      "tag": "top_overall",
+      "anchor_wr": 0.6354,
+      "valid_wr": 0.6208,
+      "combined_wr": 0.6257,
+      "combined_se": 0.0128,
+      "pred": 0.6478,
+      "resid_combined": -0.0221,
+      "z_combined": -1.73,
+      "wins": 901,
+      "losses": 539,
+      "games": 1440
+    },
+    {
+      "name": "界关羽+夏侯渊",
+      "tag": "top_overall",
+      "anchor_wr": 0.6229,
+      "valid_wr": 0.5896,
+      "combined_wr": 0.6007,
+      "combined_se": 0.0129,
+      "pred": 0.5674,
+      "resid_combined": 0.0333,
+      "z_combined": 2.58,
+      "wins": 865,
+      "losses": 575,
+      "games": 1440
+    },
+    {
+      "name": "界关羽+界赵云",
+      "tag": "top_overall",
+      "anchor_wr": 0.6188,
+      "valid_wr": 0.5854,
+      "combined_wr": 0.5965,
+      "combined_se": 0.0129,
+      "pred": 0.6284,
+      "resid_combined": -0.0319,
+      "z_combined": -2.47,
+      "wins": 859,
+      "losses": 581,
+      "games": 1440
+    },
+    {
+      "name": "吕布+界赵云",
+      "tag": "top_overall",
+      "anchor_wr": 0.5938,
+      "valid_wr": 0.6031,
+      "combined_wr": 0.6,
+      "combined_se": 0.0129,
+      "pred": 0.6104,
+      "resid_combined": -0.0104,
+      "z_combined": -0.81,
+      "wins": 864,
+      "losses": 576,
+      "games": 1440
+    },
+    {
+      "name": "界关羽+吕蒙",
+      "tag": "top_overall",
+      "anchor_wr": 0.5917,
+      "valid_wr": 0.5698,
+      "combined_wr": 0.5771,
+      "combined_se": 0.013,
+      "pred": 0.5746,
+      "resid_combined": 0.0025,
+      "z_combined": 0.19,
+      "wins": 831,
+      "losses": 609,
+      "games": 1440
+    },
+    {
+      "name": "诸葛亮+界张辽",
+      "tag": "pos_synergy",
+      "anchor_wr": 0.5188,
+      "valid_wr": 0.5052,
+      "combined_wr": 0.5097,
+      "combined_se": 0.0132,
+      "pred": 0.4117,
+      "resid_combined": 0.098,
+      "z_combined": 7.44,
+      "wins": 734,
+      "losses": 706,
+      "games": 1440
+    },
+    {
+      "name": "周瑜+陈到",
+      "tag": "pos_synergy",
+      "anchor_wr": 0.575,
+      "valid_wr": 0.5271,
+      "combined_wr": 0.5431,
+      "combined_se": 0.0131,
+      "pred": 0.4996,
+      "resid_combined": 0.0435,
+      "z_combined": 3.31,
+      "wins": 782,
+      "losses": 658,
+      "games": 1440
+    },
+    {
+      "name": "界赵云+司马懿",
+      "tag": "pos_synergy",
+      "anchor_wr": 0.5042,
+      "valid_wr": 0.4385,
+      "combined_wr": 0.4604,
+      "combined_se": 0.0131,
+      "pred": 0.432,
+      "resid_combined": 0.0284,
+      "z_combined": 2.16,
+      "wins": 663,
+      "losses": 777,
+      "games": 1440
+    },
+    {
+      "name": "界关羽+孙尚香",
+      "tag": "pos_synergy",
+      "anchor_wr": 0.55,
+      "valid_wr": 0.4802,
+      "combined_wr": 0.5035,
+      "combined_se": 0.0132,
+      "pred": 0.4783,
+      "resid_combined": 0.0252,
+      "z_combined": 1.91,
+      "wins": 725,
+      "losses": 715,
+      "games": 1440
+    },
+    {
+      "name": "马超+夏侯渊",
+      "tag": "pos_synergy",
+      "anchor_wr": 0.5229,
+      "valid_wr": 0.5146,
+      "combined_wr": 0.5174,
+      "combined_se": 0.0132,
+      "pred": 0.4732,
+      "resid_combined": 0.0442,
+      "z_combined": 3.35,
+      "wins": 745,
+      "losses": 695,
+      "games": 1440
+    },
+    {
+      "name": "界张辽+徐庶",
+      "tag": "pos_synergy",
+      "anchor_wr": 0.4354,
+      "valid_wr": 0.4333,
+      "combined_wr": 0.434,
+      "combined_se": 0.0131,
+      "pred": 0.3873,
+      "resid_combined": 0.0467,
+      "z_combined": 3.58,
+      "wins": 625,
+      "losses": 815,
+      "games": 1440
+    },
+    {
+      "name": "吕布+貂蝉",
+      "tag": "pos_synergy",
+      "anchor_wr": 0.5104,
+      "valid_wr": 0.4708,
+      "combined_wr": 0.484,
+      "combined_se": 0.0132,
+      "pred": 0.4628,
+      "resid_combined": 0.0212,
+      "z_combined": 1.61,
+      "wins": 697,
+      "losses": 743,
+      "games": 1440
+    },
+    {
+      "name": "吕布+界张辽",
+      "tag": "neg_synergy",
+      "anchor_wr": 0.5,
+      "valid_wr": 0.524,
+      "combined_wr": 0.516,
+      "combined_se": 0.0132,
+      "pred": 0.5686,
+      "resid_combined": -0.0526,
+      "z_combined": -4.0,
+      "wins": 743,
+      "losses": 697,
+      "games": 1440
+    },
+    {
+      "name": "曹操+大乔",
+      "tag": "neg_synergy",
+      "anchor_wr": 0.3292,
+      "valid_wr": 0.3875,
+      "combined_wr": 0.3681,
+      "combined_se": 0.0127,
+      "pred": 0.3802,
+      "resid_combined": -0.0121,
+      "z_combined": -0.96,
+      "wins": 530,
+      "losses": 910,
+      "games": 1440
+    },
+    {
+      "name": "大乔+陈到",
+      "tag": "neg_synergy",
+      "anchor_wr": 0.3125,
+      "valid_wr": 0.3969,
+      "combined_wr": 0.3688,
+      "combined_se": 0.0127,
+      "pred": 0.3633,
+      "resid_combined": 0.0055,
+      "z_combined": 0.43,
+      "wins": 531,
+      "losses": 909,
+      "games": 1440
+    },
+    {
+      "name": "曹仁+徐庶",
+      "tag": "neg_synergy",
+      "anchor_wr": 0.3208,
+      "valid_wr": 0.3802,
+      "combined_wr": 0.3604,
+      "combined_se": 0.0127,
+      "pred": 0.3706,
+      "resid_combined": -0.0102,
+      "z_combined": -0.8,
+      "wins": 519,
+      "losses": 921,
+      "games": 1440
+    },
+    {
+      "name": "界赵云+界张辽",
+      "tag": "neg_synergy",
+      "anchor_wr": 0.5021,
+      "valid_wr": 0.4896,
+      "combined_wr": 0.4938,
+      "combined_se": 0.0132,
+      "pred": 0.5491,
+      "resid_combined": -0.0554,
+      "z_combined": -4.2,
+      "wins": 711,
+      "losses": 729,
+      "games": 1440
+    },
+    {
+      "name": "貂蝉+徐晃",
+      "tag": "neg_synergy",
+      "anchor_wr": 0.3417,
+      "valid_wr": 0.3802,
+      "combined_wr": 0.3674,
+      "combined_se": 0.0127,
+      "pred": 0.3866,
+      "resid_combined": -0.0192,
+      "z_combined": -1.51,
+      "wins": 529,
+      "losses": 911,
+      "games": 1440
+    },
+    {
+      "name": "界赵云+陈到",
+      "tag": "neg_synergy",
+      "anchor_wr": 0.475,
+      "valid_wr": 0.5115,
+      "combined_wr": 0.4993,
+      "combined_se": 0.0132,
+      "pred": 0.5194,
+      "resid_combined": -0.0201,
+      "z_combined": -1.53,
+      "wins": 719,
+      "losses": 721,
+      "games": 1440
+    },
+    {
+      "name": "周瑜+夏侯渊",
+      "tag": "neg_synergy",
+      "anchor_wr": 0.4667,
+      "valid_wr": 0.5167,
+      "combined_wr": 0.5,
+      "combined_se": 0.0132,
+      "pred": 0.5101,
+      "resid_combined": -0.0101,
+      "z_combined": -0.77,
+      "wins": 720,
+      "losses": 720,
+      "games": 1440
+    }
+  ],
+  "chendao_pairs": [
+    {
+      "pair": [
+        "zhouyu",
+        "chendao"
+      ],
+      "name": "周瑜+陈到",
+      "wins": 276,
+      "losses": 204,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.575,
+      "se": 0.0226
+    },
+    {
+      "pair": [
+        "guanyu",
+        "chendao"
+      ],
+      "name": "界关羽+陈到",
+      "wins": 267,
+      "losses": 213,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.5563,
+      "se": 0.0227
+    },
+    {
+      "pair": [
+        "lvbu",
+        "chendao"
+      ],
+      "name": "吕布+陈到",
+      "wins": 263,
+      "losses": 217,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.5479,
+      "se": 0.0227
+    },
+    {
+      "pair": [
+        "huanggai",
+        "chendao"
+      ],
+      "name": "黄盖+陈到",
+      "wins": 241,
+      "losses": 239,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.5021,
+      "se": 0.0228
+    },
+    {
+      "pair": [
+        "caocao",
+        "chendao"
+      ],
+      "name": "曹操+陈到",
+      "wins": 237,
+      "losses": 243,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.4938,
+      "se": 0.0228
+    },
+    {
+      "pair": [
+        "lvmeng",
+        "chendao"
+      ],
+      "name": "吕蒙+陈到",
+      "wins": 235,
+      "losses": 245,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.4896,
+      "se": 0.0228
+    },
+    {
+      "pair": [
+        "liubei",
+        "chendao"
+      ],
+      "name": "刘备+陈到",
+      "wins": 228,
+      "losses": 252,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.475,
+      "se": 0.0228
+    },
+    {
+      "pair": [
+        "zhaoyun",
+        "chendao"
+      ],
+      "name": "界赵云+陈到",
+      "wins": 228,
+      "losses": 252,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.475,
+      "se": 0.0228
+    },
+    {
+      "pair": [
+        "zhangliao",
+        "chendao"
+      ],
+      "name": "界张辽+陈到",
+      "wins": 228,
+      "losses": 252,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.475,
+      "se": 0.0228
+    },
+    {
+      "pair": [
+        "xuhuang",
+        "chendao"
+      ],
+      "name": "徐晃+陈到",
+      "wins": 228,
+      "losses": 252,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.475,
+      "se": 0.0228
+    },
+    {
+      "pair": [
+        "ganning",
+        "chendao"
+      ],
+      "name": "甘宁+陈到",
+      "wins": 228,
+      "losses": 252,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.475,
+      "se": 0.0228
+    },
+    {
+      "pair": [
+        "caoren",
+        "chendao"
+      ],
+      "name": "曹仁+陈到",
+      "wins": 221,
+      "losses": 259,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.4604,
+      "se": 0.0228
+    },
+    {
+      "pair": [
+        "xiahoudun",
+        "chendao"
+      ],
+      "name": "夏侯惇+陈到",
+      "wins": 219,
+      "losses": 261,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.4562,
+      "se": 0.0227
+    },
+    {
+      "pair": [
+        "huangzhong",
+        "chendao"
+      ],
+      "name": "黄忠+陈到",
+      "wins": 214,
+      "losses": 266,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.4458,
+      "se": 0.0227
+    },
+    {
+      "pair": [
+        "machao",
+        "chendao"
+      ],
+      "name": "马超+陈到",
+      "wins": 212,
+      "losses": 268,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.4417,
+      "se": 0.0227
+    },
+    {
+      "pair": [
+        "weiyan",
+        "chendao"
+      ],
+      "name": "魏延+陈到",
+      "wins": 207,
+      "losses": 273,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.4313,
+      "se": 0.0226
+    },
+    {
+      "pair": [
+        "xiahouyuan",
+        "chendao"
+      ],
+      "name": "夏侯渊+陈到",
+      "wins": 201,
+      "losses": 279,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.4188,
+      "se": 0.0225
+    },
+    {
+      "pair": [
+        "xushu",
+        "chendao"
+      ],
+      "name": "徐庶+陈到",
+      "wins": 186,
+      "losses": 294,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.3875,
+      "se": 0.0222
+    },
+    {
+      "pair": [
+        "zhugeliang",
+        "chendao"
+      ],
+      "name": "诸葛亮+陈到",
+      "wins": 185,
+      "losses": 295,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.3854,
+      "se": 0.0222
+    },
+    {
+      "pair": [
+        "simayi",
+        "chendao"
+      ],
+      "name": "司马懿+陈到",
+      "wins": 174,
+      "losses": 306,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.3625,
+      "se": 0.0219
+    },
+    {
+      "pair": [
+        "sunshangxiang",
+        "chendao"
+      ],
+      "name": "孙尚香+陈到",
+      "wins": 174,
+      "losses": 306,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.3625,
+      "se": 0.0219
+    },
+    {
+      "pair": [
+        "huatuo",
+        "chendao"
+      ],
+      "name": "华佗+陈到",
+      "wins": 172,
+      "losses": 308,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.3583,
+      "se": 0.0219
+    },
+    {
+      "pair": [
+        "diaochan",
+        "chendao"
+      ],
+      "name": "貂蝉+陈到",
+      "wins": 172,
+      "losses": 308,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.3583,
+      "se": 0.0219
+    },
+    {
+      "pair": [
+        "huangyueying",
+        "chendao"
+      ],
+      "name": "黄月英+陈到",
+      "wins": 168,
+      "losses": 312,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.35,
+      "se": 0.0218
+    },
+    {
+      "pair": [
+        "daqiao",
+        "chendao"
+      ],
+      "name": "大乔+陈到",
+      "wins": 150,
+      "losses": 330,
+      "mutual": 0,
+      "timeout": 0,
+      "games": 480,
+      "winrate": 0.3125,
+      "se": 0.0212
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "N": 126,
+  "suits": {
+    "spade": 33,
+    "diamond": 31,
+    "club": 34,
+    "heart": 28
+  },
+  "red": 59,
+  "black": 67,
+  "red_pct": 46.83,
+  "black_pct": 53.17,
+  "diamond": 31,
+  "diamond_pct": 24.6,
+  "heart": 28,
+  "heart_pct": 22.22,
+  "diamond_share_of_red_pct": 52.54,
+  "red_types": {
+    "basic": 35,
+    "equipment": 8,
+    "trick": 16
+  },
+  "black_types": {
+    "trick": 27,
+    "basic": 26,
+    "equipment": 14
+  },
+  "sha_total": 34,
+  "sha_by_suit": {
+    "spade": 8,
+    "diamond": 8,
+    "club": 14,
+    "heart": 4
+  },
+  "red_sha": 12,
+  "black_sha": 22,
+  "red_non_sha": 47,
+  "sha_capable_with_wusheng": 81,
+  "sha_capable_pct": 64.29,
+  "sha_pct_without_wusheng": 26.98,
+  "diamond_sha_capable_pct": 24.6,
+  "plus_horses": [
+    {
+      "id": "dilu_club_5",
+      "name": "的卢",
+      "suit": "club"
+    },
+    {
+      "id": "zhuahuang_heart_K",
+      "name": "爪黄飞电",
+      "suit": "heart"
+    },
+    {
+      "id": "jueying_spade_5",
+      "name": "绝影",
+      "suit": "spade"
+    }
+  ],
+  "minus_horses": [
+    {
+      "id": "chitu_heart_5",
+      "name": "赤兔",
+      "suit": "heart"
+    },
+    {
+      "id": "dawan_spade_K",
+      "name": "大宛",
+      "suit": "spade"
+    },
+    {
+      "id": "zixing_diamond_K",
+      "name": "紫骍",
+      "suit": "diamond"
+    }
+  ],
+  "weapons_total": 10,
+  "weapons_range_ge2": [
+    {
+      "id": "qinglong_spade_5",
+      "name": "青龙偃月刀",
+      "suit": "spade",
+      "range": 3
+    },
+    {
+      "id": "zhangba_spade_Q",
+      "name": "丈八蛇矛",
+      "suit": "spade",
+      "range": 3
+    },
+    {
+      "id": "guanshi_diamond_5",
+      "name": "贯石斧",
+      "suit": "diamond",
+      "range": 3
+    },
+    {
+      "id": "qilin_heart_5",
+      "name": "麒麟弓",
+      "suit": "heart",
+      "range": 5
+    },
+    {
+      "id": "fangtan_diamond_2",
+      "name": "方天画戟",
+      "suit": "diamond",
+      "range": 4
+    },
+    {
+      "id": "hanbing_spade_2",
+      "name": "寒冰剑",
+      "suit": "spade",
+      "range": 2
+    },
+    {
+      "id": "gudingdao_spade_A",
+      "name": "古锭刀",
+      "suit": "spade",
+      "range": 2
+    },
+    {
+      "id": "zhuqueyushan_diamond_A",
+      "name": "朱雀羽扇",
+      "suit": "diamond",
+      "range": 4
+    }
+  ],
+  "hand_probs": {
+    "1": {
+      "P_no_red": 0.5317,
+      "P_at_least_1_red": 0.4683,
+      "P_no_diamond": 0.754,
+      "P_at_least_1_diamond": 0.246,
+      "P_no_actual_sha": 0.7302,
+      "P_no_sha_capable_wusheng": 0.3571,
+      "P_at_least_1_sha_wusheng": 0.6429,
+      "P_no_actual_sha_but_has_red_nonsha": 0.373
+    },
+    "2": {
+      "P_no_red": 0.2808,
+      "P_at_least_1_red": 0.7192,
+      "P_no_diamond": 0.567,
+      "P_at_least_1_diamond": 0.433,
+      "P_no_actual_sha": 0.5316,
+      "P_no_sha_capable_wusheng": 0.1257,
+      "P_at_least_1_sha_wusheng": 0.8743,
+      "P_no_actual_sha_but_has_red_nonsha": 0.4058
+    },
+    "3": {
+      "P_no_red": 0.1472,
+      "P_at_least_1_red": 0.8528,
+      "P_no_diamond": 0.4252,
+      "P_at_least_1_diamond": 0.5748,
+      "P_no_actual_sha": 0.3858,
+      "P_no_sha_capable_wusheng": 0.0436,
+      "P_at_least_1_sha_wusheng": 0.9564,
+      "P_no_actual_sha_but_has_red_nonsha": 0.3422
+    },
+    "4": {
+      "P_no_red": 0.0766,
+      "P_at_least_1_red": 0.9234,
+      "P_no_diamond": 0.3181,
+      "P_at_least_1_diamond": 0.6819,
+      "P_no_actual_sha": 0.2792,
+      "P_no_sha_capable_wusheng": 0.0149,
+      "P_at_least_1_sha_wusheng": 0.9851,
+      "P_no_actual_sha_but_has_red_nonsha": 0.2643
+    },
+    "5": {
+      "P_no_red": 0.0395,
+      "P_at_least_1_red": 0.9605,
+      "P_no_diamond": 0.2372,
+      "P_at_least_1_diamond": 0.7628,
+      "P_no_actual_sha": 0.2014,
+      "P_no_sha_capable_wusheng": 0.005,
+      "P_at_least_1_sha_wusheng": 0.995,
+      "P_no_actual_sha_but_has_red_nonsha": 0.1964
+    },
+    "6": {
+      "P_no_red": 0.0203,
+      "P_at_least_1_red": 0.9797,
+      "P_no_diamond": 0.1765,
+      "P_at_least_1_diamond": 0.8235,
+      "P_no_actual_sha": 0.1448,
+      "P_no_sha_capable_wusheng": 0.0017,
+      "P_at_least_1_sha_wusheng": 0.9983,
+      "P_no_actual_sha_but_has_red_nonsha": 0.1431
+    },
+    "7": {
+      "P_no_red": 0.0103,
+      "P_at_least_1_red": 0.9897,
+      "P_no_diamond": 0.1309,
+      "P_at_least_1_diamond": 0.8691,
+      "P_no_actual_sha": 0.1038,
+      "P_no_sha_capable_wusheng": 0.0005,
+      "P_at_least_1_sha_wusheng": 0.9995,
+      "P_no_actual_sha_but_has_red_nonsha": 0.1032
+    },
+    "8": {
+      "P_no_red": 0.0052,
+      "P_at_least_1_red": 0.9948,
+      "P_no_diamond": 0.0968,
+      "P_at_least_1_diamond": 0.9032,
+      "P_no_actual_sha": 0.0741,
+      "P_no_sha_capable_wusheng": 0.0002,
+      "P_at_least_1_sha_wusheng": 0.9998,
+      "P_no_actual_sha_but_has_red_nonsha": 0.0739
+    }
+  }
+}

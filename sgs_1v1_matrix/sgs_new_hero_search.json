@@ -1,0 +1,398 @@
+{
+  "meta": {
+    "games_per_matchup": 80,
+    "elapsed_s": 66.8
+  },
+  "rows": [
+    {
+      "id": "new__yingzi__wushuang__hp4",
+      "hp": 4,
+      "skills": [
+        "yingzi",
+        "wushuang"
+      ],
+      "wins": 1833,
+      "losses": 297,
+      "timeouts": 30,
+      "winrate": 0.8606,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__longdan__hp4",
+      "hp": 4,
+      "skills": [
+        "yingzi",
+        "longdan"
+      ],
+      "wins": 1789,
+      "losses": 338,
+      "timeouts": 33,
+      "winrate": 0.8411,
+      "games": 2160
+    },
+    {
+      "id": "new__yajiao__yingzi__hp4",
+      "hp": 4,
+      "skills": [
+        "yajiao",
+        "yingzi"
+      ],
+      "wins": 1678,
+      "losses": 437,
+      "timeouts": 45,
+      "winrate": 0.7934,
+      "games": 2160
+    },
+    {
+      "id": "new__zhiheng__yingzi__hp4",
+      "hp": 4,
+      "skills": [
+        "zhiheng",
+        "yingzi"
+      ],
+      "wins": 1665,
+      "losses": 434,
+      "timeouts": 61,
+      "winrate": 0.7932,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__fankui__hp4",
+      "hp": 4,
+      "skills": [
+        "yingzi",
+        "fankui"
+      ],
+      "wins": 1661,
+      "losses": 434,
+      "timeouts": 65,
+      "winrate": 0.7928,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__jianxiong__hp4",
+      "hp": 4,
+      "skills": [
+        "yingzi",
+        "jianxiong"
+      ],
+      "wins": 1659,
+      "losses": 446,
+      "timeouts": 55,
+      "winrate": 0.7881,
+      "games": 2160
+    },
+    {
+      "id": "new__jizhi__yingzi__hp4",
+      "hp": 4,
+      "skills": [
+        "jizhi",
+        "yingzi"
+      ],
+      "wins": 1663,
+      "losses": 449,
+      "timeouts": 48,
+      "winrate": 0.7874,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__ganglie__hp4",
+      "hp": 4,
+      "skills": [
+        "yingzi",
+        "ganglie"
+      ],
+      "wins": 1662,
+      "losses": 456,
+      "timeouts": 42,
+      "winrate": 0.7847,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__liegong__hp4",
+      "hp": 4,
+      "skills": [
+        "yingzi",
+        "liegong"
+      ],
+      "wins": 1654,
+      "losses": 456,
+      "timeouts": 50,
+      "winrate": 0.7839,
+      "games": 2160
+    },
+    {
+      "id": "new__wusheng__wushuang__hp4",
+      "hp": 4,
+      "skills": [
+        "wusheng",
+        "wushuang"
+      ],
+      "wins": 1634,
+      "losses": 477,
+      "timeouts": 49,
+      "winrate": 0.774,
+      "games": 2160
+    },
+    {
+      "id": "new__longdan__wushuang__hp4",
+      "hp": 4,
+      "skills": [
+        "longdan",
+        "wushuang"
+      ],
+      "wins": 1541,
+      "losses": 565,
+      "timeouts": 54,
+      "winrate": 0.7317,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__wushuang__hp3",
+      "hp": 3,
+      "skills": [
+        "yingzi",
+        "wushuang"
+      ],
+      "wins": 1471,
+      "losses": 617,
+      "timeouts": 72,
+      "winrate": 0.7045,
+      "games": 2160
+    },
+    {
+      "id": "new__wusheng__paoxiao__hp4",
+      "hp": 4,
+      "skills": [
+        "wusheng",
+        "paoxiao"
+      ],
+      "wins": 1453,
+      "losses": 658,
+      "timeouts": 49,
+      "winrate": 0.6883,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__longdan__hp3",
+      "hp": 3,
+      "skills": [
+        "yingzi",
+        "longdan"
+      ],
+      "wins": 1418,
+      "losses": 664,
+      "timeouts": 78,
+      "winrate": 0.6811,
+      "games": 2160
+    },
+    {
+      "id": "new__tieji__wushuang__hp4",
+      "hp": 4,
+      "skills": [
+        "tieji",
+        "wushuang"
+      ],
+      "wins": 1409,
+      "losses": 681,
+      "timeouts": 70,
+      "winrate": 0.6742,
+      "games": 2160
+    },
+    {
+      "id": "new__wusheng__wushuang__hp3",
+      "hp": 3,
+      "skills": [
+        "wusheng",
+        "wushuang"
+      ],
+      "wins": 1320,
+      "losses": 771,
+      "timeouts": 69,
+      "winrate": 0.6313,
+      "games": 2160
+    },
+    {
+      "id": "new__longdan__paoxiao__hp4",
+      "hp": 4,
+      "skills": [
+        "longdan",
+        "paoxiao"
+      ],
+      "wins": 1301,
+      "losses": 792,
+      "timeouts": 67,
+      "winrate": 0.6216,
+      "games": 2160
+    },
+    {
+      "id": "new__yajiao__yingzi__hp3",
+      "hp": 3,
+      "skills": [
+        "yajiao",
+        "yingzi"
+      ],
+      "wins": 1260,
+      "losses": 814,
+      "timeouts": 86,
+      "winrate": 0.6075,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__jianxiong__hp3",
+      "hp": 3,
+      "skills": [
+        "yingzi",
+        "jianxiong"
+      ],
+      "wins": 1243,
+      "losses": 820,
+      "timeouts": 97,
+      "winrate": 0.6025,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__liegong__hp3",
+      "hp": 3,
+      "skills": [
+        "yingzi",
+        "liegong"
+      ],
+      "wins": 1242,
+      "losses": 832,
+      "timeouts": 86,
+      "winrate": 0.5988,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__ganglie__hp3",
+      "hp": 3,
+      "skills": [
+        "yingzi",
+        "ganglie"
+      ],
+      "wins": 1238,
+      "losses": 837,
+      "timeouts": 85,
+      "winrate": 0.5966,
+      "games": 2160
+    },
+    {
+      "id": "new__zhiheng__yingzi__hp3",
+      "hp": 3,
+      "skills": [
+        "zhiheng",
+        "yingzi"
+      ],
+      "wins": 1225,
+      "losses": 857,
+      "timeouts": 78,
+      "winrate": 0.5884,
+      "games": 2160
+    },
+    {
+      "id": "new__yingzi__fankui__hp3",
+      "hp": 3,
+      "skills": [
+        "yingzi",
+        "fankui"
+      ],
+      "wins": 1212,
+      "losses": 848,
+      "timeouts": 100,
+      "winrate": 0.5883,
+      "games": 2160
+    },
+    {
+      "id": "new__jizhi__yingzi__hp3",
+      "hp": 3,
+      "skills": [
+        "jizhi",
+        "yingzi"
+      ],
+      "wins": 1214,
+      "losses": 859,
+      "timeouts": 87,
+      "winrate": 0.5856,
+      "games": 2160
+    },
+    {
+      "id": "new__longdan__wushuang__hp3",
+      "hp": 3,
+      "skills": [
+        "longdan",
+        "wushuang"
+      ],
+      "wins": 1154,
+      "losses": 922,
+      "timeouts": 84,
+      "winrate": 0.5559,
+      "games": 2160
+    },
+    {
+      "id": "new__wusheng__paoxiao__hp3",
+      "hp": 3,
+      "skills": [
+        "wusheng",
+        "paoxiao"
+      ],
+      "wins": 1103,
+      "losses": 988,
+      "timeouts": 69,
+      "winrate": 0.5275,
+      "games": 2160
+    },
+    {
+      "id": "new__jianxiong__fankui__hp4",
+      "hp": 4,
+      "skills": [
+        "jianxiong",
+        "fankui"
+      ],
+      "wins": 1072,
+      "losses": 1005,
+      "timeouts": 83,
+      "winrate": 0.5161,
+      "games": 2160
+    },
+    {
+      "id": "new__tieji__wushuang__hp3",
+      "hp": 3,
+      "skills": [
+        "tieji",
+        "wushuang"
+      ],
+      "wins": 970,
+      "losses": 1099,
+      "timeouts": 91,
+      "winrate": 0.4688,
+      "games": 2160
+    },
+    {
+      "id": "new__longdan__paoxiao__hp3",
+      "hp": 3,
+      "skills": [
+        "longdan",
+        "paoxiao"
+      ],
+      "wins": 910,
+      "losses": 1149,
+      "timeouts": 101,
+      "winrate": 0.442,
+      "games": 2160
+    },
+    {
+      "id": "new__jianxiong__fankui__hp3",
+      "hp": 3,
+      "skills": [
+        "jianxiong",
+        "fankui"
+      ],
+      "wins": 716,
+      "losses": 1342,
+      "timeouts": 102,
+      "winrate": 0.3479,
+      "games": 2160
+    }
+  ]
+}

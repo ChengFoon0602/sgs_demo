@@ -1,0 +1,372 @@
+{
+  "meta": {
+    "games": 960,
+    "elapsed_s": 29.3,
+    "anchor": [
+      "zhangfei",
+      "sunquan"
+    ]
+  },
+  "rows": [
+    {
+      "tag": "top_overall",
+      "name": "界关羽+吕布",
+      "anchor_stage": {
+        "winrate": 0.6354,
+        "se": 0.022
+      },
+      "validation": {
+        "wins": 596,
+        "losses": 364,
+        "games": 960,
+        "winrate": 0.6208,
+        "se": 0.0157,
+        "z_vs_pred": -1.72
+      },
+      "resid": -0.0124,
+      "pred": 0.6478
+    },
+    {
+      "tag": "top_overall",
+      "name": "界关羽+夏侯渊",
+      "anchor_stage": {
+        "winrate": 0.6229,
+        "se": 0.0221
+      },
+      "validation": {
+        "wins": 566,
+        "losses": 394,
+        "games": 960,
+        "winrate": 0.5896,
+        "se": 0.0159,
+        "z_vs_pred": 1.4
+      },
+      "resid": 0.0555,
+      "pred": 0.5674
+    },
+    {
+      "tag": "top_overall",
+      "name": "界关羽+界赵云",
+      "anchor_stage": {
+        "winrate": 0.6188,
+        "se": 0.0222
+      },
+      "validation": {
+        "wins": 562,
+        "losses": 398,
+        "games": 960,
+        "winrate": 0.5854,
+        "se": 0.0159,
+        "z_vs_pred": -2.7
+      },
+      "resid": -0.0096,
+      "pred": 0.6284
+    },
+    {
+      "tag": "top_overall",
+      "name": "吕布+界赵云",
+      "anchor_stage": {
+        "winrate": 0.5938,
+        "se": 0.0224
+      },
+      "validation": {
+        "wins": 579,
+        "losses": 381,
+        "games": 960,
+        "winrate": 0.6031,
+        "se": 0.0158,
+        "z_vs_pred": -0.46
+      },
+      "resid": -0.0166,
+      "pred": 0.6104
+    },
+    {
+      "tag": "top_overall",
+      "name": "界关羽+吕蒙",
+      "anchor_stage": {
+        "winrate": 0.5917,
+        "se": 0.0224
+      },
+      "validation": {
+        "wins": 547,
+        "losses": 413,
+        "games": 960,
+        "winrate": 0.5698,
+        "se": 0.016,
+        "z_vs_pred": -0.3
+      },
+      "resid": 0.0171,
+      "pred": 0.5746
+    },
+    {
+      "tag": "pos_synergy",
+      "name": "诸葛亮+界张辽",
+      "anchor_stage": {
+        "winrate": 0.5188,
+        "se": 0.0228
+      },
+      "validation": {
+        "wins": 485,
+        "losses": 475,
+        "games": 960,
+        "winrate": 0.5052,
+        "se": 0.0161,
+        "z_vs_pred": 5.79
+      },
+      "resid": 0.1071,
+      "pred": 0.4117
+    },
+    {
+      "tag": "pos_synergy",
+      "name": "周瑜+陈到",
+      "anchor_stage": {
+        "winrate": 0.575,
+        "se": 0.0226
+      },
+      "validation": {
+        "wins": 506,
+        "losses": 454,
+        "games": 960,
+        "winrate": 0.5271,
+        "se": 0.0161,
+        "z_vs_pred": 1.71
+      },
+      "resid": 0.0754,
+      "pred": 0.4996
+    },
+    {
+      "tag": "pos_synergy",
+      "name": "界赵云+司马懿",
+      "anchor_stage": {
+        "winrate": 0.5042,
+        "se": 0.0228
+      },
+      "validation": {
+        "wins": 421,
+        "losses": 539,
+        "games": 960,
+        "winrate": 0.4385,
+        "se": 0.016,
+        "z_vs_pred": 0.41
+      },
+      "resid": 0.0722,
+      "pred": 0.432
+    },
+    {
+      "tag": "pos_synergy",
+      "name": "界关羽+孙尚香",
+      "anchor_stage": {
+        "winrate": 0.55,
+        "se": 0.0227
+      },
+      "validation": {
+        "wins": 461,
+        "losses": 499,
+        "games": 960,
+        "winrate": 0.4802,
+        "se": 0.0161,
+        "z_vs_pred": 0.12
+      },
+      "resid": 0.0717,
+      "pred": 0.4783
+    },
+    {
+      "tag": "pos_synergy",
+      "name": "马超+夏侯渊",
+      "anchor_stage": {
+        "winrate": 0.5229,
+        "se": 0.0228
+      },
+      "validation": {
+        "wins": 494,
+        "losses": 466,
+        "games": 960,
+        "winrate": 0.5146,
+        "se": 0.0161,
+        "z_vs_pred": 2.57
+      },
+      "resid": 0.0497,
+      "pred": 0.4732
+    },
+    {
+      "tag": "pos_synergy",
+      "name": "界张辽+徐庶",
+      "anchor_stage": {
+        "winrate": 0.4354,
+        "se": 0.0226
+      },
+      "validation": {
+        "wins": 416,
+        "losses": 544,
+        "games": 960,
+        "winrate": 0.4333,
+        "se": 0.016,
+        "z_vs_pred": 2.88
+      },
+      "resid": 0.0481,
+      "pred": 0.3873
+    },
+    {
+      "tag": "pos_synergy",
+      "name": "吕布+貂蝉",
+      "anchor_stage": {
+        "winrate": 0.5104,
+        "se": 0.0228
+      },
+      "validation": {
+        "wins": 452,
+        "losses": 508,
+        "games": 960,
+        "winrate": 0.4708,
+        "se": 0.0161,
+        "z_vs_pred": 0.5
+      },
+      "resid": 0.0476,
+      "pred": 0.4628
+    },
+    {
+      "tag": "neg_synergy",
+      "name": "吕布+界张辽",
+      "anchor_stage": {
+        "winrate": 0.5,
+        "se": 0.0228
+      },
+      "validation": {
+        "wins": 503,
+        "losses": 457,
+        "games": 960,
+        "winrate": 0.524,
+        "se": 0.0161,
+        "z_vs_pred": -2.77
+      },
+      "resid": -0.0686,
+      "pred": 0.5686
+    },
+    {
+      "tag": "neg_synergy",
+      "name": "曹操+大乔",
+      "anchor_stage": {
+        "winrate": 0.3292,
+        "se": 0.0214
+      },
+      "validation": {
+        "wins": 372,
+        "losses": 588,
+        "games": 960,
+        "winrate": 0.3875,
+        "se": 0.0157,
+        "z_vs_pred": 0.46
+      },
+      "resid": -0.051,
+      "pred": 0.3802
+    },
+    {
+      "tag": "neg_synergy",
+      "name": "大乔+陈到",
+      "anchor_stage": {
+        "winrate": 0.3125,
+        "se": 0.0212
+      },
+      "validation": {
+        "wins": 381,
+        "losses": 579,
+        "games": 960,
+        "winrate": 0.3969,
+        "se": 0.0158,
+        "z_vs_pred": 2.13
+      },
+      "resid": -0.0508,
+      "pred": 0.3633
+    },
+    {
+      "tag": "neg_synergy",
+      "name": "曹仁+徐庶",
+      "anchor_stage": {
+        "winrate": 0.3208,
+        "se": 0.0213
+      },
+      "validation": {
+        "wins": 365,
+        "losses": 595,
+        "games": 960,
+        "winrate": 0.3802,
+        "se": 0.0157,
+        "z_vs_pred": 0.61
+      },
+      "resid": -0.0498,
+      "pred": 0.3706
+    },
+    {
+      "tag": "neg_synergy",
+      "name": "界赵云+界张辽",
+      "anchor_stage": {
+        "winrate": 0.5021,
+        "se": 0.0228
+      },
+      "validation": {
+        "wins": 470,
+        "losses": 490,
+        "games": 960,
+        "winrate": 0.4896,
+        "se": 0.0161,
+        "z_vs_pred": -3.69
+      },
+      "resid": -0.047,
+      "pred": 0.5491
+    },
+    {
+      "tag": "neg_synergy",
+      "name": "貂蝉+徐晃",
+      "anchor_stage": {
+        "winrate": 0.3417,
+        "se": 0.0216
+      },
+      "validation": {
+        "wins": 365,
+        "losses": 595,
+        "games": 960,
+        "winrate": 0.3802,
+        "se": 0.0157,
+        "z_vs_pred": -0.41
+      },
+      "resid": -0.0449,
+      "pred": 0.3866
+    },
+    {
+      "tag": "neg_synergy",
+      "name": "界赵云+陈到",
+      "anchor_stage": {
+        "winrate": 0.475,
+        "se": 0.0228
+      },
+      "validation": {
+        "wins": 491,
+        "losses": 469,
+        "games": 960,
+        "winrate": 0.5115,
+        "se": 0.0161,
+        "z_vs_pred": -0.49
+      },
+      "resid": -0.0444,
+      "pred": 0.5194
+    },
+    {
+      "tag": "neg_synergy",
+      "name": "周瑜+夏侯渊",
+      "anchor_stage": {
+        "winrate": 0.4667,
+        "se": 0.0228
+      },
+      "validation": {
+        "wins": 496,
+        "losses": 464,
+        "games": 960,
+        "winrate": 0.5167,
+        "se": 0.0161,
+        "z_vs_pred": 0.41
+      },
+      "resid": -0.0434,
+      "pred": 0.5101
+    }
+  ]
+}

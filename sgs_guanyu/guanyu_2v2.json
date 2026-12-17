@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "games_per_variant": 8000,
+    "variants": [
+      "blank",
+      "biaoguan",
+      "zhengjun",
+      "jieguanyu",
+      "jieguanyu_plus"
+    ],
+    "pool": [
+      "liubei",
+      "caocao",
+      "sunquan",
+      "zhangfei",
+      "zhugeliang",
+      "zhouyu",
+      "lvbu",
+      "zhaoyun",
+      "machao",
+      "huangyueying",
+      "simayi",
+      "xiahoudun",
+      "zhangliao",
+      "daqiao",
+      "huatuo",
+      "diaochan",
+      "huangzhong",
+      "weiyan",
+      "xuhuang",
+      "caoren",
+      "ganning",
+      "lvmeng",
+      "huanggai",
+      "xiahouyuan",
+      "sunshangxiang",
+      "xushu"
+    ],
+    "elapsed_s": 56.7
+  },
+  "variants": {
+    "blank": {
+      "wins": 4063,
+      "losses": 3937,
+      "draws": 0,
+      "games": 8000,
+      "winrate": 0.5079,
+      "se": 0.0056,
+      "avg_rounds": 8.41,
+      "stats_per_game": {}
+    },
+    "biaoguan": {
+      "wins": 4996,
+      "losses": 3004,
+      "draws": 0,
+      "games": 8000,
+      "winrate": 0.6245,
+      "se": 0.0054,
+      "avg_rounds": 6.95,
+      "stats_per_game": {
+        "sha_uses": 2.278,
+        "wusheng_active_converts": 2.277,
+        "diamond_sha_uses": 1.362
+      }
+    },
+    "zhengjun": {
+      "wins": 4671,
+      "losses": 3329,
+      "draws": 0,
+      "games": 8000,
+      "winrate": 0.5839,
+      "se": 0.0055,
+      "avg_rounds": 8.25,
+      "stats_per_game": {
+        "zhengjun_uses": 2.992,
+        "zhengjun_draws": 2.992
+      }
+    },
+    "jieguanyu": {
+      "wins": 5888,
+      "losses": 2112,
+      "draws": 0,
+      "games": 8000,
+      "winrate": 0.736,
+      "se": 0.0049,
+      "avg_rounds": 6.26,
+      "stats_per_game": {
+        "zhengjun_uses": 3.103,
+        "zhengjun_draws": 3.103,
+        "sha_uses": 2.84,
+        "wusheng_active_converts": 2.564,
+        "diamond_sha_uses": 1.567
+      }
+    },
+    "jieguanyu_plus": {
+      "wins": 5767,
+      "losses": 2233,
+      "draws": 0,
+      "games": 8000,
+      "winrate": 0.7209,
+      "se": 0.005,
+      "avg_rounds": 6.22,
+      "stats_per_game": {
+        "zhengjun_uses": 3.022,
+        "zhengjun_draws": 3.022,
+        "sha_uses": 2.915,
+        "wusheng_active_converts": 2.612,
+        "diamond_sha_uses": 1.678,
+        "diamond_range_bypass": 0.203
+      }
+    }
+  }
+}

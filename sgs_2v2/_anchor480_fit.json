@@ -1,0 +1,3609 @@
+{
+  "hero_eff": {
+    "曹操": 0.051,
+    "曹仁": 0.047,
+    "陈到": 0.0341,
+    "大乔": -0.0506,
+    "貂蝉": -0.042,
+    "甘宁": 0.0496,
+    "界关羽": 0.143,
+    "黄盖": 0.0513,
+    "黄月英": -0.0446,
+    "黄忠": 0.0489,
+    "华佗": -0.0588,
+    "刘备": 0.0481,
+    "吕布": 0.1251,
+    "吕蒙": 0.0518,
+    "马超": 0.0489,
+    "司马懿": -0.0533,
+    "孙尚香": -0.0445,
+    "魏延": 0.0462,
+    "夏侯惇": 0.0475,
+    "夏侯渊": 0.0446,
+    "徐晃": 0.0488,
+    "徐庶": -0.0562,
+    "界张辽": 0.0638,
+    "界赵云": 0.1056,
+    "周瑜": 0.0857,
+    "诸葛亮": -0.0318
+  },
+  "resid_sd": 0.0223,
+  "r2": 0.9266,
+  "clean_pairs": [
+    {
+      "name": "界关羽+吕布",
+      "pair": [
+        "guanyu",
+        "lvbu"
+      ],
+      "winrate": 0.6354,
+      "se": 0.022,
+      "pred": 0.6478,
+      "resid": -0.0124
+    },
+    {
+      "name": "界关羽+夏侯渊",
+      "pair": [
+        "guanyu",
+        "xiahouyuan"
+      ],
+      "winrate": 0.6229,
+      "se": 0.0221,
+      "pred": 0.5674,
+      "resid": 0.0555
+    },
+    {
+      "name": "界关羽+界赵云",
+      "pair": [
+        "guanyu",
+        "zhaoyun"
+      ],
+      "winrate": 0.6188,
+      "se": 0.0222,
+      "pred": 0.6284,
+      "resid": -0.0096
+    },
+    {
+      "name": "吕布+界赵云",
+      "pair": [
+        "lvbu",
+        "zhaoyun"
+      ],
+      "winrate": 0.5938,
+      "se": 0.0224,
+      "pred": 0.6104,
+      "resid": -0.0166
+    },
+    {
+      "name": "界关羽+吕蒙",
+      "pair": [
+        "guanyu",
+        "lvmeng"
+      ],
+      "winrate": 0.5917,
+      "se": 0.0224,
+      "pred": 0.5746,
+      "resid": 0.0171
+    },
+    {
+      "name": "界关羽+黄忠",
+      "pair": [
+        "guanyu",
+        "huangzhong"
+      ],
+      "winrate": 0.5896,
+      "se": 0.0225,
+      "pred": 0.5717,
+      "resid": 0.0179
+    },
+    {
+      "name": "界关羽+甘宁",
+      "pair": [
+        "guanyu",
+        "ganning"
+      ],
+      "winrate": 0.5854,
+      "se": 0.0225,
+      "pred": 0.5724,
+      "resid": 0.013
+    },
+    {
+      "name": "刘备+界关羽",
+      "pair": [
+        "liubei",
+        "guanyu"
+      ],
+      "winrate": 0.5792,
+      "se": 0.0225,
+      "pred": 0.5708,
+      "resid": 0.0084
+    },
+    {
+      "name": "吕布+夏侯渊",
+      "pair": [
+        "lvbu",
+        "xiahouyuan"
+      ],
+      "winrate": 0.5792,
+      "se": 0.0225,
+      "pred": 0.5494,
+      "resid": 0.0298
+    },
+    {
+      "name": "界关羽+周瑜",
+      "pair": [
+        "guanyu",
+        "zhouyu"
+      ],
+      "winrate": 0.5771,
+      "se": 0.0225,
+      "pred": 0.6085,
+      "resid": -0.0314
+    },
+    {
+      "name": "吕布+魏延",
+      "pair": [
+        "lvbu",
+        "weiyan"
+      ],
+      "winrate": 0.5771,
+      "se": 0.0225,
+      "pred": 0.551,
+      "resid": 0.0261
+    },
+    {
+      "name": "周瑜+陈到",
+      "pair": [
+        "zhouyu",
+        "chendao"
+      ],
+      "winrate": 0.575,
+      "se": 0.0226,
+      "pred": 0.4996,
+      "resid": 0.0754
+    },
+    {
+      "name": "吕布+甘宁",
+      "pair": [
+        "lvbu",
+        "ganning"
+      ],
+      "winrate": 0.575,
+      "se": 0.0226,
+      "pred": 0.5544,
+      "resid": 0.0206
+    },
+    {
+      "name": "曹操+吕布",
+      "pair": [
+        "caocao",
+        "lvbu"
+      ],
+      "winrate": 0.5729,
+      "se": 0.0226,
+      "pred": 0.5558,
+      "resid": 0.0171
+    },
+    {
+      "name": "界赵云+夏侯惇",
+      "pair": [
+        "zhaoyun",
+        "xiahoudun"
+      ],
+      "winrate": 0.5729,
+      "se": 0.0226,
+      "pred": 0.5329,
+      "resid": 0.04
+    },
+    {
+      "name": "界关羽+马超",
+      "pair": [
+        "guanyu",
+        "machao"
+      ],
+      "winrate": 0.5687,
+      "se": 0.0226,
+      "pred": 0.5717,
+      "resid": -0.003
+    },
+    {
+      "name": "周瑜+吕布",
+      "pair": [
+        "zhouyu",
+        "lvbu"
+      ],
+      "winrate": 0.5687,
+      "se": 0.0226,
+      "pred": 0.5905,
+      "resid": -0.0218
+    },
+    {
+      "name": "界关羽+夏侯惇",
+      "pair": [
+        "guanyu",
+        "xiahoudun"
+      ],
+      "winrate": 0.5667,
+      "se": 0.0226,
+      "pred": 0.5703,
+      "resid": -0.0036
+    },
+    {
+      "name": "界关羽+界张辽",
+      "pair": [
+        "guanyu",
+        "zhangliao"
+      ],
+      "winrate": 0.5667,
+      "se": 0.0226,
+      "pred": 0.5865,
+      "resid": -0.0198
+    },
+    {
+      "name": "界赵云+徐晃",
+      "pair": [
+        "zhaoyun",
+        "xuhuang"
+      ],
+      "winrate": 0.5667,
+      "se": 0.0226,
+      "pred": 0.5342,
+      "resid": 0.0325
+    },
+    {
+      "name": "刘备+吕布",
+      "pair": [
+        "liubei",
+        "lvbu"
+      ],
+      "winrate": 0.5646,
+      "se": 0.0226,
+      "pred": 0.5529,
+      "resid": 0.0117
+    },
+    {
+      "name": "界关羽+黄盖",
+      "pair": [
+        "guanyu",
+        "huanggai"
+      ],
+      "winrate": 0.5625,
+      "se": 0.0226,
+      "pred": 0.574,
+      "resid": -0.0115
+    },
+    {
+      "name": "周瑜+界赵云",
+      "pair": [
+        "zhouyu",
+        "zhaoyun"
+      ],
+      "winrate": 0.5604,
+      "se": 0.0227,
+      "pred": 0.5711,
+      "resid": -0.0107
+    },
+    {
+      "name": "吕布+曹仁",
+      "pair": [
+        "lvbu",
+        "caoren"
+      ],
+      "winrate": 0.5604,
+      "se": 0.0227,
+      "pred": 0.5518,
+      "resid": 0.0086
+    },
+    {
+      "name": "曹操+界赵云",
+      "pair": [
+        "caocao",
+        "zhaoyun"
+      ],
+      "winrate": 0.5583,
+      "se": 0.0227,
+      "pred": 0.5364,
+      "resid": 0.0219
+    },
+    {
+      "name": "界关羽+陈到",
+      "pair": [
+        "guanyu",
+        "chendao"
+      ],
+      "winrate": 0.5563,
+      "se": 0.0227,
+      "pred": 0.5569,
+      "resid": -0.0006
+    },
+    {
+      "name": "吕布+夏侯惇",
+      "pair": [
+        "lvbu",
+        "xiahoudun"
+      ],
+      "winrate": 0.5563,
+      "se": 0.0227,
+      "pred": 0.5523,
+      "resid": 0.004
+    },
+    {
+      "name": "吕布+黄盖",
+      "pair": [
+        "lvbu",
+        "huanggai"
+      ],
+      "winrate": 0.5542,
+      "se": 0.0227,
+      "pred": 0.5561,
+      "resid": -0.0019
+    },
+    {
+      "name": "界关羽+魏延",
+      "pair": [
+        "guanyu",
+        "weiyan"
+      ],
+      "winrate": 0.5521,
+      "se": 0.0227,
+      "pred": 0.569,
+      "resid": -0.0169
+    },
+    {
+      "name": "曹操+界关羽",
+      "pair": [
+        "caocao",
+        "guanyu"
+      ],
+      "winrate": 0.55,
+      "se": 0.0227,
+      "pred": 0.5738,
+      "resid": -0.0238
+    },
+    {
+      "name": "界关羽+徐晃",
+      "pair": [
+        "guanyu",
+        "xuhuang"
+      ],
+      "winrate": 0.55,
+      "se": 0.0227,
+      "pred": 0.5716,
+      "resid": -0.0216
+    },
+    {
+      "name": "界关羽+孙尚香",
+      "pair": [
+        "guanyu",
+        "sunshangxiang"
+      ],
+      "winrate": 0.55,
+      "se": 0.0227,
+      "pred": 0.4783,
+      "resid": 0.0717
+    },
+    {
+      "name": "吕布+陈到",
+      "pair": [
+        "lvbu",
+        "chendao"
+      ],
+      "winrate": 0.5479,
+      "se": 0.0227,
+      "pred": 0.5389,
+      "resid": 0.009
+    },
+    {
+      "name": "周瑜+界张辽",
+      "pair": [
+        "zhouyu",
+        "zhangliao"
+      ],
+      "winrate": 0.5458,
+      "se": 0.0227,
+      "pred": 0.5292,
+      "resid": 0.0166
+    },
+    {
+      "name": "周瑜+黄盖",
+      "pair": [
+        "zhouyu",
+        "huanggai"
+      ],
+      "winrate": 0.5437,
+      "se": 0.0227,
+      "pred": 0.5167,
+      "resid": 0.027
+    },
+    {
+      "name": "界赵云+吕蒙",
+      "pair": [
+        "zhaoyun",
+        "lvmeng"
+      ],
+      "winrate": 0.5437,
+      "se": 0.0227,
+      "pred": 0.5372,
+      "resid": 0.0065
+    },
+    {
+      "name": "界关羽+曹仁",
+      "pair": [
+        "guanyu",
+        "caoren"
+      ],
+      "winrate": 0.5417,
+      "se": 0.0227,
+      "pred": 0.5698,
+      "resid": -0.0281
+    },
+    {
+      "name": "吕布+马超",
+      "pair": [
+        "lvbu",
+        "machao"
+      ],
+      "winrate": 0.5417,
+      "se": 0.0227,
+      "pred": 0.5537,
+      "resid": -0.012
+    },
+    {
+      "name": "吕布+黄忠",
+      "pair": [
+        "lvbu",
+        "huangzhong"
+      ],
+      "winrate": 0.5417,
+      "se": 0.0227,
+      "pred": 0.5537,
+      "resid": -0.012
+    },
+    {
+      "name": "界赵云+曹仁",
+      "pair": [
+        "zhaoyun",
+        "caoren"
+      ],
+      "winrate": 0.5417,
+      "se": 0.0227,
+      "pred": 0.5324,
+      "resid": 0.0093
+    },
+    {
+      "name": "吕布+徐晃",
+      "pair": [
+        "lvbu",
+        "xuhuang"
+      ],
+      "winrate": 0.5354,
+      "se": 0.0228,
+      "pred": 0.5536,
+      "resid": -0.0182
+    },
+    {
+      "name": "界赵云+马超",
+      "pair": [
+        "zhaoyun",
+        "machao"
+      ],
+      "winrate": 0.5354,
+      "se": 0.0228,
+      "pred": 0.5343,
+      "resid": 0.0011
+    },
+    {
+      "name": "吕布+吕蒙",
+      "pair": [
+        "lvbu",
+        "lvmeng"
+      ],
+      "winrate": 0.5312,
+      "se": 0.0228,
+      "pred": 0.5566,
+      "resid": -0.0254
+    },
+    {
+      "name": "界赵云+黄忠",
+      "pair": [
+        "zhaoyun",
+        "huangzhong"
+      ],
+      "winrate": 0.5312,
+      "se": 0.0228,
+      "pred": 0.5343,
+      "resid": -0.0031
+    },
+    {
+      "name": "周瑜+马超",
+      "pair": [
+        "zhouyu",
+        "machao"
+      ],
+      "winrate": 0.5292,
+      "se": 0.0228,
+      "pred": 0.5144,
+      "resid": 0.0148
+    },
+    {
+      "name": "界赵云+甘宁",
+      "pair": [
+        "zhaoyun",
+        "ganning"
+      ],
+      "winrate": 0.5292,
+      "se": 0.0228,
+      "pred": 0.535,
+      "resid": -0.0058
+    },
+    {
+      "name": "界关羽+诸葛亮",
+      "pair": [
+        "guanyu",
+        "zhugeliang"
+      ],
+      "winrate": 0.5271,
+      "se": 0.0228,
+      "pred": 0.491,
+      "resid": 0.0361
+    },
+    {
+      "name": "马超+夏侯渊",
+      "pair": [
+        "machao",
+        "xiahouyuan"
+      ],
+      "winrate": 0.5229,
+      "se": 0.0228,
+      "pred": 0.4732,
+      "resid": 0.0497
+    },
+    {
+      "name": "刘备+马超",
+      "pair": [
+        "liubei",
+        "machao"
+      ],
+      "winrate": 0.5208,
+      "se": 0.0228,
+      "pred": 0.4767,
+      "resid": 0.0441
+    },
+    {
+      "name": "界赵云+黄盖",
+      "pair": [
+        "zhaoyun",
+        "huanggai"
+      ],
+      "winrate": 0.5208,
+      "se": 0.0228,
+      "pred": 0.5366,
+      "resid": -0.0158
+    },
+    {
+      "name": "刘备+界赵云",
+      "pair": [
+        "liubei",
+        "zhaoyun"
+      ],
+      "winrate": 0.5188,
+      "se": 0.0228,
+      "pred": 0.5334,
+      "resid": -0.0146
+    },
+    {
+      "name": "诸葛亮+界张辽",
+      "pair": [
+        "zhugeliang",
+        "zhangliao"
+      ],
+      "winrate": 0.5188,
+      "se": 0.0228,
+      "pred": 0.4117,
+      "resid": 0.1071
+    },
+    {
+      "name": "曹操+黄盖",
+      "pair": [
+        "caocao",
+        "huanggai"
+      ],
+      "winrate": 0.5167,
+      "se": 0.0228,
+      "pred": 0.482,
+      "resid": 0.0347
+    },
+    {
+      "name": "周瑜+魏延",
+      "pair": [
+        "zhouyu",
+        "weiyan"
+      ],
+      "winrate": 0.5167,
+      "se": 0.0228,
+      "pred": 0.5117,
+      "resid": 0.005
+    },
+    {
+      "name": "周瑜+吕蒙",
+      "pair": [
+        "zhouyu",
+        "lvmeng"
+      ],
+      "winrate": 0.5146,
+      "se": 0.0228,
+      "pred": 0.5173,
+      "resid": -0.0027
+    },
+    {
+      "name": "刘备+徐晃",
+      "pair": [
+        "liubei",
+        "xuhuang"
+      ],
+      "winrate": 0.5125,
+      "se": 0.0228,
+      "pred": 0.4766,
+      "resid": 0.0359
+    },
+    {
+      "name": "曹操+周瑜",
+      "pair": [
+        "caocao",
+        "zhouyu"
+      ],
+      "winrate": 0.5125,
+      "se": 0.0228,
+      "pred": 0.5165,
+      "resid": -0.004
+    },
+    {
+      "name": "吕蒙+夏侯渊",
+      "pair": [
+        "lvmeng",
+        "xiahouyuan"
+      ],
+      "winrate": 0.5125,
+      "se": 0.0228,
+      "pred": 0.4761,
+      "resid": 0.0364
+    },
+    {
+      "name": "刘备+夏侯渊",
+      "pair": [
+        "liubei",
+        "xiahouyuan"
+      ],
+      "winrate": 0.5104,
+      "se": 0.0228,
+      "pred": 0.4724,
+      "resid": 0.038
+    },
+    {
+      "name": "周瑜+黄忠",
+      "pair": [
+        "zhouyu",
+        "huangzhong"
+      ],
+      "winrate": 0.5104,
+      "se": 0.0228,
+      "pred": 0.5144,
+      "resid": -0.004
+    },
+    {
+      "name": "周瑜+甘宁",
+      "pair": [
+        "zhouyu",
+        "ganning"
+      ],
+      "winrate": 0.5104,
+      "se": 0.0228,
+      "pred": 0.5151,
+      "resid": -0.0047
+    },
+    {
+      "name": "吕布+貂蝉",
+      "pair": [
+        "lvbu",
+        "diaochan"
+      ],
+      "winrate": 0.5104,
+      "se": 0.0228,
+      "pred": 0.4628,
+      "resid": 0.0476
+    },
+    {
+      "name": "界赵云+魏延",
+      "pair": [
+        "zhaoyun",
+        "weiyan"
+      ],
+      "winrate": 0.5104,
+      "se": 0.0228,
+      "pred": 0.5316,
+      "resid": -0.0212
+    },
+    {
+      "name": "周瑜+徐晃",
+      "pair": [
+        "zhouyu",
+        "xuhuang"
+      ],
+      "winrate": 0.5083,
+      "se": 0.0228,
+      "pred": 0.5143,
+      "resid": -0.006
+    },
+    {
+      "name": "曹仁+夏侯渊",
+      "pair": [
+        "caoren",
+        "xiahouyuan"
+      ],
+      "winrate": 0.5062,
+      "se": 0.0228,
+      "pred": 0.4713,
+      "resid": 0.0349
+    },
+    {
+      "name": "界赵云+司马懿",
+      "pair": [
+        "zhaoyun",
+        "simayi"
+      ],
+      "winrate": 0.5042,
+      "se": 0.0228,
+      "pred": 0.432,
+      "resid": 0.0722
+    },
+    {
+      "name": "马超+夏侯惇",
+      "pair": [
+        "machao",
+        "xiahoudun"
+      ],
+      "winrate": 0.5042,
+      "se": 0.0228,
+      "pred": 0.4762,
+      "resid": 0.028
+    },
+    {
+      "name": "曹操+吕蒙",
+      "pair": [
+        "caocao",
+        "lvmeng"
+      ],
+      "winrate": 0.5021,
+      "se": 0.0228,
+      "pred": 0.4826,
+      "resid": 0.0195
+    },
+    {
+      "name": "周瑜+夏侯惇",
+      "pair": [
+        "zhouyu",
+        "xiahoudun"
+      ],
+      "winrate": 0.5021,
+      "se": 0.0228,
+      "pred": 0.513,
+      "resid": -0.0109
+    },
+    {
+      "name": "界赵云+界张辽",
+      "pair": [
+        "zhaoyun",
+        "zhangliao"
+      ],
+      "winrate": 0.5021,
+      "se": 0.0228,
+      "pred": 0.5491,
+      "resid": -0.047
+    },
+    {
+      "name": "界赵云+夏侯渊",
+      "pair": [
+        "zhaoyun",
+        "xiahouyuan"
+      ],
+      "winrate": 0.5021,
+      "se": 0.0228,
+      "pred": 0.5299,
+      "resid": -0.0278
+    },
+    {
+      "name": "马超+黄盖",
+      "pair": [
+        "machao",
+        "huanggai"
+      ],
+      "winrate": 0.5021,
+      "se": 0.0228,
+      "pred": 0.4799,
+      "resid": 0.0222
+    },
+    {
+      "name": "界张辽+徐晃",
+      "pair": [
+        "zhangliao",
+        "xuhuang"
+      ],
+      "winrate": 0.5021,
+      "se": 0.0228,
+      "pred": 0.4924,
+      "resid": 0.0097
+    },
+    {
+      "name": "魏延+吕蒙",
+      "pair": [
+        "weiyan",
+        "lvmeng"
+      ],
+      "winrate": 0.5021,
+      "se": 0.0228,
+      "pred": 0.4778,
+      "resid": 0.0243
+    },
+    {
+      "name": "黄盖+陈到",
+      "pair": [
+        "huanggai",
+        "chendao"
+      ],
+      "winrate": 0.5021,
+      "se": 0.0228,
+      "pred": 0.4651,
+      "resid": 0.037
+    },
+    {
+      "name": "刘备+周瑜",
+      "pair": [
+        "liubei",
+        "zhouyu"
+      ],
+      "winrate": 0.5,
+      "se": 0.0228,
+      "pred": 0.5135,
+      "resid": -0.0135
+    },
+    {
+      "name": "吕布+界张辽",
+      "pair": [
+        "lvbu",
+        "zhangliao"
+      ],
+      "winrate": 0.5,
+      "se": 0.0228,
+      "pred": 0.5686,
+      "resid": -0.0686
+    },
+    {
+      "name": "曹操+魏延",
+      "pair": [
+        "caocao",
+        "weiyan"
+      ],
+      "winrate": 0.4979,
+      "se": 0.0228,
+      "pred": 0.477,
+      "resid": 0.0209
+    },
+    {
+      "name": "曹操+甘宁",
+      "pair": [
+        "caocao",
+        "ganning"
+      ],
+      "winrate": 0.4979,
+      "se": 0.0228,
+      "pred": 0.4804,
+      "resid": 0.0175
+    },
+    {
+      "name": "黄忠+魏延",
+      "pair": [
+        "huangzhong",
+        "weiyan"
+      ],
+      "winrate": 0.4958,
+      "se": 0.0228,
+      "pred": 0.4749,
+      "resid": 0.0209
+    },
+    {
+      "name": "刘备+曹操",
+      "pair": [
+        "liubei",
+        "caocao"
+      ],
+      "winrate": 0.4938,
+      "se": 0.0228,
+      "pred": 0.4788,
+      "resid": 0.015
+    },
+    {
+      "name": "曹操+黄忠",
+      "pair": [
+        "caocao",
+        "huangzhong"
+      ],
+      "winrate": 0.4938,
+      "se": 0.0228,
+      "pred": 0.4797,
+      "resid": 0.0141
+    },
+    {
+      "name": "曹操+陈到",
+      "pair": [
+        "caocao",
+        "chendao"
+      ],
+      "winrate": 0.4938,
+      "se": 0.0228,
+      "pred": 0.4648,
+      "resid": 0.029
+    },
+    {
+      "name": "界张辽+甘宁",
+      "pair": [
+        "zhangliao",
+        "ganning"
+      ],
+      "winrate": 0.4938,
+      "se": 0.0228,
+      "pred": 0.4931,
+      "resid": 0.0007
+    },
+    {
+      "name": "甘宁+吕蒙",
+      "pair": [
+        "ganning",
+        "lvmeng"
+      ],
+      "winrate": 0.4917,
+      "se": 0.0228,
+      "pred": 0.4812,
+      "resid": 0.0105
+    },
+    {
+      "name": "曹操+曹仁",
+      "pair": [
+        "caocao",
+        "caoren"
+      ],
+      "winrate": 0.4896,
+      "se": 0.0228,
+      "pred": 0.4778,
+      "resid": 0.0118
+    },
+    {
+      "name": "曹仁+甘宁",
+      "pair": [
+        "caoren",
+        "ganning"
+      ],
+      "winrate": 0.4896,
+      "se": 0.0228,
+      "pred": 0.4764,
+      "resid": 0.0132
+    },
+    {
+      "name": "吕蒙+陈到",
+      "pair": [
+        "lvmeng",
+        "chendao"
+      ],
+      "winrate": 0.4896,
+      "se": 0.0228,
+      "pred": 0.4656,
+      "resid": 0.024
+    },
+    {
+      "name": "周瑜+曹仁",
+      "pair": [
+        "zhouyu",
+        "caoren"
+      ],
+      "winrate": 0.4875,
+      "se": 0.0228,
+      "pred": 0.5125,
+      "resid": -0.025
+    },
+    {
+      "name": "吕布+孙尚香",
+      "pair": [
+        "lvbu",
+        "sunshangxiang"
+      ],
+      "winrate": 0.4875,
+      "se": 0.0228,
+      "pred": 0.4603,
+      "resid": 0.0272
+    },
+    {
+      "name": "界张辽+魏延",
+      "pair": [
+        "zhangliao",
+        "weiyan"
+      ],
+      "winrate": 0.4875,
+      "se": 0.0228,
+      "pred": 0.4897,
+      "resid": -0.0022
+    },
+    {
+      "name": "界张辽+黄盖",
+      "pair": [
+        "zhangliao",
+        "huanggai"
+      ],
+      "winrate": 0.4875,
+      "se": 0.0228,
+      "pred": 0.4948,
+      "resid": -0.0073
+    },
+    {
+      "name": "徐晃+曹仁",
+      "pair": [
+        "xuhuang",
+        "caoren"
+      ],
+      "winrate": 0.4875,
+      "se": 0.0228,
+      "pred": 0.4756,
+      "resid": 0.0119
+    },
+    {
+      "name": "夏侯惇+界张辽",
+      "pair": [
+        "xiahoudun",
+        "zhangliao"
+      ],
+      "winrate": 0.4854,
+      "se": 0.0228,
+      "pred": 0.491,
+      "resid": -0.0056
+    },
+    {
+      "name": "夏侯惇+黄盖",
+      "pair": [
+        "xiahoudun",
+        "huanggai"
+      ],
+      "winrate": 0.4854,
+      "se": 0.0228,
+      "pred": 0.4785,
+      "resid": 0.0069
+    },
+    {
+      "name": "界张辽+曹仁",
+      "pair": [
+        "zhangliao",
+        "caoren"
+      ],
+      "winrate": 0.4854,
+      "se": 0.0228,
+      "pred": 0.4905,
+      "resid": -0.0051
+    },
+    {
+      "name": "徐晃+吕蒙",
+      "pair": [
+        "xuhuang",
+        "lvmeng"
+      ],
+      "winrate": 0.4854,
+      "se": 0.0228,
+      "pred": 0.4804,
+      "resid": 0.005
+    },
+    {
+      "name": "黄盖+夏侯渊",
+      "pair": [
+        "huanggai",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4854,
+      "se": 0.0228,
+      "pred": 0.4756,
+      "resid": 0.0098
+    },
+    {
+      "name": "刘备+黄忠",
+      "pair": [
+        "liubei",
+        "huangzhong"
+      ],
+      "winrate": 0.4833,
+      "se": 0.0228,
+      "pred": 0.4767,
+      "resid": 0.0066
+    },
+    {
+      "name": "夏侯惇+黄忠",
+      "pair": [
+        "xiahoudun",
+        "huangzhong"
+      ],
+      "winrate": 0.4833,
+      "se": 0.0228,
+      "pred": 0.4762,
+      "resid": 0.0071
+    },
+    {
+      "name": "夏侯惇+曹仁",
+      "pair": [
+        "xiahoudun",
+        "caoren"
+      ],
+      "winrate": 0.4833,
+      "se": 0.0228,
+      "pred": 0.4743,
+      "resid": 0.009
+    },
+    {
+      "name": "界张辽+夏侯渊",
+      "pair": [
+        "zhangliao",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4833,
+      "se": 0.0228,
+      "pred": 0.4881,
+      "resid": -0.0048
+    },
+    {
+      "name": "刘备+黄盖",
+      "pair": [
+        "liubei",
+        "huanggai"
+      ],
+      "winrate": 0.4813,
+      "se": 0.0228,
+      "pred": 0.4791,
+      "resid": 0.0022
+    },
+    {
+      "name": "曹操+夏侯惇",
+      "pair": [
+        "caocao",
+        "xiahoudun"
+      ],
+      "winrate": 0.4813,
+      "se": 0.0228,
+      "pred": 0.4783,
+      "resid": 0.003
+    },
+    {
+      "name": "界张辽+黄忠",
+      "pair": [
+        "zhangliao",
+        "huangzhong"
+      ],
+      "winrate": 0.4813,
+      "se": 0.0228,
+      "pred": 0.4924,
+      "resid": -0.0111
+    },
+    {
+      "name": "黄忠+徐晃",
+      "pair": [
+        "huangzhong",
+        "xuhuang"
+      ],
+      "winrate": 0.4813,
+      "se": 0.0228,
+      "pred": 0.4775,
+      "resid": 0.0038
+    },
+    {
+      "name": "徐晃+甘宁",
+      "pair": [
+        "xuhuang",
+        "ganning"
+      ],
+      "winrate": 0.4813,
+      "se": 0.0228,
+      "pred": 0.4782,
+      "resid": 0.0031
+    },
+    {
+      "name": "吕蒙+黄盖",
+      "pair": [
+        "lvmeng",
+        "huanggai"
+      ],
+      "winrate": 0.4813,
+      "se": 0.0228,
+      "pred": 0.4828,
+      "resid": -0.0015
+    },
+    {
+      "name": "刘备+夏侯惇",
+      "pair": [
+        "liubei",
+        "xiahoudun"
+      ],
+      "winrate": 0.4792,
+      "se": 0.0228,
+      "pred": 0.4753,
+      "resid": 0.0039
+    },
+    {
+      "name": "刘备+吕蒙",
+      "pair": [
+        "liubei",
+        "lvmeng"
+      ],
+      "winrate": 0.4792,
+      "se": 0.0228,
+      "pred": 0.4796,
+      "resid": -0.0004
+    },
+    {
+      "name": "黄忠+曹仁",
+      "pair": [
+        "huangzhong",
+        "caoren"
+      ],
+      "winrate": 0.4792,
+      "se": 0.0228,
+      "pred": 0.4757,
+      "resid": 0.0035
+    },
+    {
+      "name": "界关羽+徐庶",
+      "pair": [
+        "guanyu",
+        "xushu"
+      ],
+      "winrate": 0.4771,
+      "se": 0.0228,
+      "pred": 0.4666,
+      "resid": 0.0105
+    },
+    {
+      "name": "马超+吕蒙",
+      "pair": [
+        "machao",
+        "lvmeng"
+      ],
+      "winrate": 0.4771,
+      "se": 0.0228,
+      "pred": 0.4805,
+      "resid": -0.0034
+    },
+    {
+      "name": "徐晃+黄盖",
+      "pair": [
+        "xuhuang",
+        "huanggai"
+      ],
+      "winrate": 0.4771,
+      "se": 0.0228,
+      "pred": 0.4799,
+      "resid": -0.0028
+    },
+    {
+      "name": "曹仁+吕蒙",
+      "pair": [
+        "caoren",
+        "lvmeng"
+      ],
+      "winrate": 0.4771,
+      "se": 0.0228,
+      "pred": 0.4785,
+      "resid": -0.0014
+    },
+    {
+      "name": "刘备+陈到",
+      "pair": [
+        "liubei",
+        "chendao"
+      ],
+      "winrate": 0.475,
+      "se": 0.0228,
+      "pred": 0.4619,
+      "resid": 0.0131
+    },
+    {
+      "name": "界关羽+大乔",
+      "pair": [
+        "guanyu",
+        "daqiao"
+      ],
+      "winrate": 0.475,
+      "se": 0.0228,
+      "pred": 0.4722,
+      "resid": 0.0028
+    },
+    {
+      "name": "界赵云+陈到",
+      "pair": [
+        "zhaoyun",
+        "chendao"
+      ],
+      "winrate": 0.475,
+      "se": 0.0228,
+      "pred": 0.5194,
+      "resid": -0.0444
+    },
+    {
+      "name": "界张辽+陈到",
+      "pair": [
+        "zhangliao",
+        "chendao"
+      ],
+      "winrate": 0.475,
+      "se": 0.0228,
+      "pred": 0.4776,
+      "resid": -0.0026
+    },
+    {
+      "name": "黄忠+吕蒙",
+      "pair": [
+        "huangzhong",
+        "lvmeng"
+      ],
+      "winrate": 0.475,
+      "se": 0.0228,
+      "pred": 0.4805,
+      "resid": -0.0055
+    },
+    {
+      "name": "魏延+甘宁",
+      "pair": [
+        "weiyan",
+        "ganning"
+      ],
+      "winrate": 0.475,
+      "se": 0.0228,
+      "pred": 0.4756,
+      "resid": -0.0006
+    },
+    {
+      "name": "徐晃+陈到",
+      "pair": [
+        "xuhuang",
+        "chendao"
+      ],
+      "winrate": 0.475,
+      "se": 0.0228,
+      "pred": 0.4627,
+      "resid": 0.0123
+    },
+    {
+      "name": "甘宁+陈到",
+      "pair": [
+        "ganning",
+        "chendao"
+      ],
+      "winrate": 0.475,
+      "se": 0.0228,
+      "pred": 0.4634,
+      "resid": 0.0116
+    },
+    {
+      "name": "界关羽+司马懿",
+      "pair": [
+        "guanyu",
+        "simayi"
+      ],
+      "winrate": 0.4729,
+      "se": 0.0228,
+      "pred": 0.4694,
+      "resid": 0.0035
+    },
+    {
+      "name": "马超+魏延",
+      "pair": [
+        "machao",
+        "weiyan"
+      ],
+      "winrate": 0.4729,
+      "se": 0.0228,
+      "pred": 0.4749,
+      "resid": -0.002
+    },
+    {
+      "name": "夏侯惇+甘宁",
+      "pair": [
+        "xiahoudun",
+        "ganning"
+      ],
+      "winrate": 0.4729,
+      "se": 0.0228,
+      "pred": 0.4769,
+      "resid": -0.004
+    },
+    {
+      "name": "黄忠+甘宁",
+      "pair": [
+        "huangzhong",
+        "ganning"
+      ],
+      "winrate": 0.4729,
+      "se": 0.0228,
+      "pred": 0.4783,
+      "resid": -0.0054
+    },
+    {
+      "name": "吕布+黄月英",
+      "pair": [
+        "lvbu",
+        "huangyueying"
+      ],
+      "winrate": 0.4708,
+      "se": 0.0228,
+      "pred": 0.4602,
+      "resid": 0.0106
+    },
+    {
+      "name": "夏侯惇+夏侯渊",
+      "pair": [
+        "xiahoudun",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4708,
+      "se": 0.0228,
+      "pred": 0.4719,
+      "resid": -0.0011
+    },
+    {
+      "name": "魏延+徐晃",
+      "pair": [
+        "weiyan",
+        "xuhuang"
+      ],
+      "winrate": 0.4708,
+      "se": 0.0228,
+      "pred": 0.4748,
+      "resid": -0.004
+    },
+    {
+      "name": "曹仁+黄盖",
+      "pair": [
+        "caoren",
+        "huanggai"
+      ],
+      "winrate": 0.4708,
+      "se": 0.0228,
+      "pred": 0.478,
+      "resid": -0.0072
+    },
+    {
+      "name": "刘备+甘宁",
+      "pair": [
+        "liubei",
+        "ganning"
+      ],
+      "winrate": 0.4688,
+      "se": 0.0228,
+      "pred": 0.4774,
+      "resid": -0.0086
+    },
+    {
+      "name": "马超+界张辽",
+      "pair": [
+        "machao",
+        "zhangliao"
+      ],
+      "winrate": 0.4688,
+      "se": 0.0228,
+      "pred": 0.4924,
+      "resid": -0.0236
+    },
+    {
+      "name": "黄忠+黄盖",
+      "pair": [
+        "huangzhong",
+        "huanggai"
+      ],
+      "winrate": 0.4688,
+      "se": 0.0228,
+      "pred": 0.4799,
+      "resid": -0.0111
+    },
+    {
+      "name": "甘宁+夏侯渊",
+      "pair": [
+        "ganning",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4688,
+      "se": 0.0228,
+      "pred": 0.4739,
+      "resid": -0.0051
+    },
+    {
+      "name": "刘备+曹仁",
+      "pair": [
+        "liubei",
+        "caoren"
+      ],
+      "winrate": 0.4667,
+      "se": 0.0228,
+      "pred": 0.4748,
+      "resid": -0.0081
+    },
+    {
+      "name": "曹操+界张辽",
+      "pair": [
+        "caocao",
+        "zhangliao"
+      ],
+      "winrate": 0.4667,
+      "se": 0.0228,
+      "pred": 0.4945,
+      "resid": -0.0278
+    },
+    {
+      "name": "周瑜+貂蝉",
+      "pair": [
+        "zhouyu",
+        "diaochan"
+      ],
+      "winrate": 0.4667,
+      "se": 0.0228,
+      "pred": 0.4235,
+      "resid": 0.0432
+    },
+    {
+      "name": "周瑜+夏侯渊",
+      "pair": [
+        "zhouyu",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4667,
+      "se": 0.0228,
+      "pred": 0.5101,
+      "resid": -0.0434
+    },
+    {
+      "name": "界赵云+大乔",
+      "pair": [
+        "zhaoyun",
+        "daqiao"
+      ],
+      "winrate": 0.4667,
+      "se": 0.0228,
+      "pred": 0.4348,
+      "resid": 0.0319
+    },
+    {
+      "name": "黄忠+夏侯渊",
+      "pair": [
+        "huangzhong",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4667,
+      "se": 0.0228,
+      "pred": 0.4733,
+      "resid": -0.0066
+    },
+    {
+      "name": "曹操+马超",
+      "pair": [
+        "caocao",
+        "machao"
+      ],
+      "winrate": 0.4646,
+      "se": 0.0228,
+      "pred": 0.4797,
+      "resid": -0.0151
+    },
+    {
+      "name": "曹操+徐晃",
+      "pair": [
+        "caocao",
+        "xuhuang"
+      ],
+      "winrate": 0.4646,
+      "se": 0.0228,
+      "pred": 0.4796,
+      "resid": -0.015
+    },
+    {
+      "name": "曹操+夏侯渊",
+      "pair": [
+        "caocao",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4646,
+      "se": 0.0228,
+      "pred": 0.4753,
+      "resid": -0.0107
+    },
+    {
+      "name": "界赵云+黄月英",
+      "pair": [
+        "zhaoyun",
+        "huangyueying"
+      ],
+      "winrate": 0.4646,
+      "se": 0.0228,
+      "pred": 0.4408,
+      "resid": 0.0238
+    },
+    {
+      "name": "马超+徐晃",
+      "pair": [
+        "machao",
+        "xuhuang"
+      ],
+      "winrate": 0.4646,
+      "se": 0.0228,
+      "pred": 0.4775,
+      "resid": -0.0129
+    },
+    {
+      "name": "界张辽+吕蒙",
+      "pair": [
+        "zhangliao",
+        "lvmeng"
+      ],
+      "winrate": 0.4646,
+      "se": 0.0228,
+      "pred": 0.4953,
+      "resid": -0.0307
+    },
+    {
+      "name": "界关羽+貂蝉",
+      "pair": [
+        "guanyu",
+        "diaochan"
+      ],
+      "winrate": 0.4625,
+      "se": 0.0228,
+      "pred": 0.4808,
+      "resid": -0.0183
+    },
+    {
+      "name": "马超+甘宁",
+      "pair": [
+        "machao",
+        "ganning"
+      ],
+      "winrate": 0.4625,
+      "se": 0.0228,
+      "pred": 0.4783,
+      "resid": -0.0158
+    },
+    {
+      "name": "魏延+曹仁",
+      "pair": [
+        "weiyan",
+        "caoren"
+      ],
+      "winrate": 0.4625,
+      "se": 0.0228,
+      "pred": 0.473,
+      "resid": -0.0105
+    },
+    {
+      "name": "曹仁+陈到",
+      "pair": [
+        "caoren",
+        "chendao"
+      ],
+      "winrate": 0.4604,
+      "se": 0.0228,
+      "pred": 0.4608,
+      "resid": -0.0004
+    },
+    {
+      "name": "甘宁+黄盖",
+      "pair": [
+        "ganning",
+        "huanggai"
+      ],
+      "winrate": 0.4604,
+      "se": 0.0228,
+      "pred": 0.4806,
+      "resid": -0.0202
+    },
+    {
+      "name": "刘备+界张辽",
+      "pair": [
+        "liubei",
+        "zhangliao"
+      ],
+      "winrate": 0.4583,
+      "se": 0.0227,
+      "pred": 0.4916,
+      "resid": -0.0333
+    },
+    {
+      "name": "吕布+华佗",
+      "pair": [
+        "lvbu",
+        "huatuo"
+      ],
+      "winrate": 0.4583,
+      "se": 0.0227,
+      "pred": 0.446,
+      "resid": 0.0123
+    },
+    {
+      "name": "夏侯惇+徐晃",
+      "pair": [
+        "xiahoudun",
+        "xuhuang"
+      ],
+      "winrate": 0.4583,
+      "se": 0.0227,
+      "pred": 0.4761,
+      "resid": -0.0178
+    },
+    {
+      "name": "界关羽+华佗",
+      "pair": [
+        "guanyu",
+        "huatuo"
+      ],
+      "winrate": 0.4562,
+      "se": 0.0227,
+      "pred": 0.464,
+      "resid": -0.0078
+    },
+    {
+      "name": "吕布+徐庶",
+      "pair": [
+        "lvbu",
+        "xushu"
+      ],
+      "winrate": 0.4562,
+      "se": 0.0227,
+      "pred": 0.4486,
+      "resid": 0.0076
+    },
+    {
+      "name": "马超+曹仁",
+      "pair": [
+        "machao",
+        "caoren"
+      ],
+      "winrate": 0.4562,
+      "se": 0.0227,
+      "pred": 0.4757,
+      "resid": -0.0195
+    },
+    {
+      "name": "夏侯惇+魏延",
+      "pair": [
+        "xiahoudun",
+        "weiyan"
+      ],
+      "winrate": 0.4562,
+      "se": 0.0227,
+      "pred": 0.4735,
+      "resid": -0.0173
+    },
+    {
+      "name": "夏侯惇+陈到",
+      "pair": [
+        "xiahoudun",
+        "chendao"
+      ],
+      "winrate": 0.4562,
+      "se": 0.0227,
+      "pred": 0.4614,
+      "resid": -0.0052
+    },
+    {
+      "name": "马超+黄忠",
+      "pair": [
+        "machao",
+        "huangzhong"
+      ],
+      "winrate": 0.4542,
+      "se": 0.0227,
+      "pred": 0.4776,
+      "resid": -0.0234
+    },
+    {
+      "name": "夏侯惇+吕蒙",
+      "pair": [
+        "xiahoudun",
+        "lvmeng"
+      ],
+      "winrate": 0.4542,
+      "se": 0.0227,
+      "pred": 0.4791,
+      "resid": -0.0249
+    },
+    {
+      "name": "诸葛亮+吕布",
+      "pair": [
+        "zhugeliang",
+        "lvbu"
+      ],
+      "winrate": 0.4521,
+      "se": 0.0227,
+      "pred": 0.473,
+      "resid": -0.0209
+    },
+    {
+      "name": "界关羽+黄月英",
+      "pair": [
+        "guanyu",
+        "huangyueying"
+      ],
+      "winrate": 0.45,
+      "se": 0.0227,
+      "pred": 0.4782,
+      "resid": -0.0282
+    },
+    {
+      "name": "界赵云+貂蝉",
+      "pair": [
+        "zhaoyun",
+        "diaochan"
+      ],
+      "winrate": 0.4479,
+      "se": 0.0227,
+      "pred": 0.4434,
+      "resid": 0.0045
+    },
+    {
+      "name": "黄忠+陈到",
+      "pair": [
+        "huangzhong",
+        "chendao"
+      ],
+      "winrate": 0.4458,
+      "se": 0.0227,
+      "pred": 0.4628,
+      "resid": -0.017
+    },
+    {
+      "name": "魏延+夏侯渊",
+      "pair": [
+        "weiyan",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4458,
+      "se": 0.0227,
+      "pred": 0.4706,
+      "resid": -0.0248
+    },
+    {
+      "name": "吕布+大乔",
+      "pair": [
+        "lvbu",
+        "daqiao"
+      ],
+      "winrate": 0.4437,
+      "se": 0.0227,
+      "pred": 0.4542,
+      "resid": -0.0105
+    },
+    {
+      "name": "界赵云+孙尚香",
+      "pair": [
+        "zhaoyun",
+        "sunshangxiang"
+      ],
+      "winrate": 0.4417,
+      "se": 0.0227,
+      "pred": 0.4409,
+      "resid": 0.0008
+    },
+    {
+      "name": "马超+陈到",
+      "pair": [
+        "machao",
+        "chendao"
+      ],
+      "winrate": 0.4417,
+      "se": 0.0227,
+      "pred": 0.4627,
+      "resid": -0.021
+    },
+    {
+      "name": "吕布+司马懿",
+      "pair": [
+        "lvbu",
+        "simayi"
+      ],
+      "winrate": 0.4396,
+      "se": 0.0227,
+      "pred": 0.4514,
+      "resid": -0.0118
+    },
+    {
+      "name": "界张辽+大乔",
+      "pair": [
+        "zhangliao",
+        "daqiao"
+      ],
+      "winrate": 0.4396,
+      "se": 0.0227,
+      "pred": 0.393,
+      "resid": 0.0466
+    },
+    {
+      "name": "魏延+黄盖",
+      "pair": [
+        "weiyan",
+        "huanggai"
+      ],
+      "winrate": 0.4396,
+      "se": 0.0227,
+      "pred": 0.4772,
+      "resid": -0.0376
+    },
+    {
+      "name": "刘备+魏延",
+      "pair": [
+        "liubei",
+        "weiyan"
+      ],
+      "winrate": 0.4375,
+      "se": 0.0226,
+      "pred": 0.474,
+      "resid": -0.0365
+    },
+    {
+      "name": "周瑜+黄月英",
+      "pair": [
+        "zhouyu",
+        "huangyueying"
+      ],
+      "winrate": 0.4375,
+      "se": 0.0226,
+      "pred": 0.4209,
+      "resid": 0.0166
+    },
+    {
+      "name": "界张辽+徐庶",
+      "pair": [
+        "zhangliao",
+        "xushu"
+      ],
+      "winrate": 0.4354,
+      "se": 0.0226,
+      "pred": 0.3873,
+      "resid": 0.0481
+    },
+    {
+      "name": "徐晃+夏侯渊",
+      "pair": [
+        "xuhuang",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4333,
+      "se": 0.0226,
+      "pred": 0.4732,
+      "resid": -0.0399
+    },
+    {
+      "name": "魏延+陈到",
+      "pair": [
+        "weiyan",
+        "chendao"
+      ],
+      "winrate": 0.4313,
+      "se": 0.0226,
+      "pred": 0.4601,
+      "resid": -0.0288
+    },
+    {
+      "name": "诸葛亮+周瑜",
+      "pair": [
+        "zhugeliang",
+        "zhouyu"
+      ],
+      "winrate": 0.4292,
+      "se": 0.0226,
+      "pred": 0.4337,
+      "resid": -0.0045
+    },
+    {
+      "name": "界赵云+华佗",
+      "pair": [
+        "zhaoyun",
+        "huatuo"
+      ],
+      "winrate": 0.4292,
+      "se": 0.0226,
+      "pred": 0.4265,
+      "resid": 0.0027
+    },
+    {
+      "name": "诸葛亮+界赵云",
+      "pair": [
+        "zhugeliang",
+        "zhaoyun"
+      ],
+      "winrate": 0.4271,
+      "se": 0.0226,
+      "pred": 0.4536,
+      "resid": -0.0265
+    },
+    {
+      "name": "周瑜+司马懿",
+      "pair": [
+        "zhouyu",
+        "simayi"
+      ],
+      "winrate": 0.4271,
+      "se": 0.0226,
+      "pred": 0.4121,
+      "resid": 0.015
+    },
+    {
+      "name": "黄月英+界张辽",
+      "pair": [
+        "huangyueying",
+        "zhangliao"
+      ],
+      "winrate": 0.4271,
+      "se": 0.0226,
+      "pred": 0.3989,
+      "resid": 0.0282
+    },
+    {
+      "name": "界赵云+徐庶",
+      "pair": [
+        "zhaoyun",
+        "xushu"
+      ],
+      "winrate": 0.425,
+      "se": 0.0226,
+      "pred": 0.4292,
+      "resid": -0.0042
+    },
+    {
+      "name": "大乔+魏延",
+      "pair": [
+        "daqiao",
+        "weiyan"
+      ],
+      "winrate": 0.4229,
+      "se": 0.0225,
+      "pred": 0.3754,
+      "resid": 0.0475
+    },
+    {
+      "name": "司马懿+界张辽",
+      "pair": [
+        "simayi",
+        "zhangliao"
+      ],
+      "winrate": 0.4208,
+      "se": 0.0225,
+      "pred": 0.3902,
+      "resid": 0.0306
+    },
+    {
+      "name": "马超+貂蝉",
+      "pair": [
+        "machao",
+        "diaochan"
+      ],
+      "winrate": 0.4188,
+      "se": 0.0225,
+      "pred": 0.3867,
+      "resid": 0.0321
+    },
+    {
+      "name": "夏侯渊+陈到",
+      "pair": [
+        "xiahouyuan",
+        "chendao"
+      ],
+      "winrate": 0.4188,
+      "se": 0.0225,
+      "pred": 0.4584,
+      "resid": -0.0396
+    },
+    {
+      "name": "周瑜+徐庶",
+      "pair": [
+        "zhouyu",
+        "xushu"
+      ],
+      "winrate": 0.4167,
+      "se": 0.0225,
+      "pred": 0.4093,
+      "resid": 0.0074
+    },
+    {
+      "name": "诸葛亮+魏延",
+      "pair": [
+        "zhugeliang",
+        "weiyan"
+      ],
+      "winrate": 0.4146,
+      "se": 0.0225,
+      "pred": 0.3942,
+      "resid": 0.0204
+    },
+    {
+      "name": "界张辽+貂蝉",
+      "pair": [
+        "zhangliao",
+        "diaochan"
+      ],
+      "winrate": 0.4146,
+      "se": 0.0225,
+      "pred": 0.4015,
+      "resid": 0.0131
+    },
+    {
+      "name": "貂蝉+黄忠",
+      "pair": [
+        "diaochan",
+        "huangzhong"
+      ],
+      "winrate": 0.4146,
+      "se": 0.0225,
+      "pred": 0.3867,
+      "resid": 0.0279
+    },
+    {
+      "name": "黄月英+魏延",
+      "pair": [
+        "huangyueying",
+        "weiyan"
+      ],
+      "winrate": 0.4125,
+      "se": 0.0225,
+      "pred": 0.3814,
+      "resid": 0.0311
+    },
+    {
+      "name": "黄月英+黄盖",
+      "pair": [
+        "huangyueying",
+        "huanggai"
+      ],
+      "winrate": 0.4125,
+      "se": 0.0225,
+      "pred": 0.3864,
+      "resid": 0.0261
+    },
+    {
+      "name": "诸葛亮+马超",
+      "pair": [
+        "zhugeliang",
+        "machao"
+      ],
+      "winrate": 0.4104,
+      "se": 0.0225,
+      "pred": 0.3969,
+      "resid": 0.0135
+    },
+    {
+      "name": "诸葛亮+徐晃",
+      "pair": [
+        "zhugeliang",
+        "xuhuang"
+      ],
+      "winrate": 0.4083,
+      "se": 0.0224,
+      "pred": 0.3968,
+      "resid": 0.0115
+    },
+    {
+      "name": "甘宁+孙尚香",
+      "pair": [
+        "ganning",
+        "sunshangxiang"
+      ],
+      "winrate": 0.4083,
+      "se": 0.0224,
+      "pred": 0.3849,
+      "resid": 0.0234
+    },
+    {
+      "name": "刘备+诸葛亮",
+      "pair": [
+        "liubei",
+        "zhugeliang"
+      ],
+      "winrate": 0.4062,
+      "se": 0.0224,
+      "pred": 0.396,
+      "resid": 0.0102
+    },
+    {
+      "name": "周瑜+大乔",
+      "pair": [
+        "zhouyu",
+        "daqiao"
+      ],
+      "winrate": 0.4062,
+      "se": 0.0224,
+      "pred": 0.4149,
+      "resid": -0.0087
+    },
+    {
+      "name": "黄月英+夏侯惇",
+      "pair": [
+        "huangyueying",
+        "xiahoudun"
+      ],
+      "winrate": 0.4062,
+      "se": 0.0224,
+      "pred": 0.3827,
+      "resid": 0.0235
+    },
+    {
+      "name": "诸葛亮+夏侯渊",
+      "pair": [
+        "zhugeliang",
+        "xiahouyuan"
+      ],
+      "winrate": 0.4042,
+      "se": 0.0224,
+      "pred": 0.3925,
+      "resid": 0.0117
+    },
+    {
+      "name": "大乔+甘宁",
+      "pair": [
+        "daqiao",
+        "ganning"
+      ],
+      "winrate": 0.4042,
+      "se": 0.0224,
+      "pred": 0.3788,
+      "resid": 0.0254
+    },
+    {
+      "name": "大乔+曹仁",
+      "pair": [
+        "daqiao",
+        "caoren"
+      ],
+      "winrate": 0.4021,
+      "se": 0.0224,
+      "pred": 0.3762,
+      "resid": 0.0259
+    },
+    {
+      "name": "黄盖+徐庶",
+      "pair": [
+        "huanggai",
+        "xushu"
+      ],
+      "winrate": 0.4021,
+      "se": 0.0224,
+      "pred": 0.3748,
+      "resid": 0.0273
+    },
+    {
+      "name": "周瑜+孙尚香",
+      "pair": [
+        "zhouyu",
+        "sunshangxiang"
+      ],
+      "winrate": 0.4,
+      "se": 0.0224,
+      "pred": 0.421,
+      "resid": -0.021
+    },
+    {
+      "name": "黄忠+孙尚香",
+      "pair": [
+        "huangzhong",
+        "sunshangxiang"
+      ],
+      "winrate": 0.4,
+      "se": 0.0224,
+      "pred": 0.3842,
+      "resid": 0.0158
+    },
+    {
+      "name": "诸葛亮+曹仁",
+      "pair": [
+        "zhugeliang",
+        "caoren"
+      ],
+      "winrate": 0.3979,
+      "se": 0.0223,
+      "pred": 0.395,
+      "resid": 0.0029
+    },
+    {
+      "name": "诸葛亮+吕蒙",
+      "pair": [
+        "zhugeliang",
+        "lvmeng"
+      ],
+      "winrate": 0.3979,
+      "se": 0.0223,
+      "pred": 0.3997,
+      "resid": -0.0018
+    },
+    {
+      "name": "周瑜+华佗",
+      "pair": [
+        "zhouyu",
+        "huatuo"
+      ],
+      "winrate": 0.3979,
+      "se": 0.0223,
+      "pred": 0.4067,
+      "resid": -0.0088
+    },
+    {
+      "name": "夏侯惇+大乔",
+      "pair": [
+        "xiahoudun",
+        "daqiao"
+      ],
+      "winrate": 0.3979,
+      "se": 0.0223,
+      "pred": 0.3767,
+      "resid": 0.0212
+    },
+    {
+      "name": "黄月英+曹仁",
+      "pair": [
+        "huangyueying",
+        "caoren"
+      ],
+      "winrate": 0.3958,
+      "se": 0.0223,
+      "pred": 0.3822,
+      "resid": 0.0136
+    },
+    {
+      "name": "大乔+徐晃",
+      "pair": [
+        "daqiao",
+        "xuhuang"
+      ],
+      "winrate": 0.3958,
+      "se": 0.0223,
+      "pred": 0.378,
+      "resid": 0.0178
+    },
+    {
+      "name": "吕蒙+徐庶",
+      "pair": [
+        "lvmeng",
+        "xushu"
+      ],
+      "winrate": 0.3958,
+      "se": 0.0223,
+      "pred": 0.3753,
+      "resid": 0.0205
+    },
+    {
+      "name": "马超+徐庶",
+      "pair": [
+        "machao",
+        "xushu"
+      ],
+      "winrate": 0.3937,
+      "se": 0.0223,
+      "pred": 0.3725,
+      "resid": 0.0212
+    },
+    {
+      "name": "司马懿+黄忠",
+      "pair": [
+        "simayi",
+        "huangzhong"
+      ],
+      "winrate": 0.3937,
+      "se": 0.0223,
+      "pred": 0.3753,
+      "resid": 0.0184
+    },
+    {
+      "name": "貂蝉+魏延",
+      "pair": [
+        "diaochan",
+        "weiyan"
+      ],
+      "winrate": 0.3937,
+      "se": 0.0223,
+      "pred": 0.384,
+      "resid": 0.0097
+    },
+    {
+      "name": "黄月英+徐晃",
+      "pair": [
+        "huangyueying",
+        "xuhuang"
+      ],
+      "winrate": 0.3917,
+      "se": 0.0223,
+      "pred": 0.384,
+      "resid": 0.0077
+    },
+    {
+      "name": "司马懿+曹仁",
+      "pair": [
+        "simayi",
+        "caoren"
+      ],
+      "winrate": 0.3917,
+      "se": 0.0223,
+      "pred": 0.3734,
+      "resid": 0.0183
+    },
+    {
+      "name": "夏侯惇+华佗",
+      "pair": [
+        "xiahoudun",
+        "huatuo"
+      ],
+      "winrate": 0.3917,
+      "se": 0.0223,
+      "pred": 0.3685,
+      "resid": 0.0232
+    },
+    {
+      "name": "徐晃+徐庶",
+      "pair": [
+        "xuhuang",
+        "xushu"
+      ],
+      "winrate": 0.3917,
+      "se": 0.0223,
+      "pred": 0.3724,
+      "resid": 0.0193
+    },
+    {
+      "name": "徐晃+孙尚香",
+      "pair": [
+        "xuhuang",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3917,
+      "se": 0.0223,
+      "pred": 0.3841,
+      "resid": 0.0076
+    },
+    {
+      "name": "刘备+黄月英",
+      "pair": [
+        "liubei",
+        "huangyueying"
+      ],
+      "winrate": 0.3896,
+      "se": 0.0223,
+      "pred": 0.3832,
+      "resid": 0.0064
+    },
+    {
+      "name": "曹操+貂蝉",
+      "pair": [
+        "caocao",
+        "diaochan"
+      ],
+      "winrate": 0.3896,
+      "se": 0.0223,
+      "pred": 0.3888,
+      "resid": 0.0008
+    },
+    {
+      "name": "诸葛亮+甘宁",
+      "pair": [
+        "zhugeliang",
+        "ganning"
+      ],
+      "winrate": 0.3896,
+      "se": 0.0223,
+      "pred": 0.3976,
+      "resid": -0.008
+    },
+    {
+      "name": "司马懿+徐晃",
+      "pair": [
+        "simayi",
+        "xuhuang"
+      ],
+      "winrate": 0.3896,
+      "se": 0.0223,
+      "pred": 0.3752,
+      "resid": 0.0144
+    },
+    {
+      "name": "界张辽+华佗",
+      "pair": [
+        "zhangliao",
+        "huatuo"
+      ],
+      "winrate": 0.3896,
+      "se": 0.0223,
+      "pred": 0.3847,
+      "resid": 0.0049
+    },
+    {
+      "name": "华佗+黄盖",
+      "pair": [
+        "huatuo",
+        "huanggai"
+      ],
+      "winrate": 0.3896,
+      "se": 0.0223,
+      "pred": 0.3722,
+      "resid": 0.0174
+    },
+    {
+      "name": "貂蝉+曹仁",
+      "pair": [
+        "diaochan",
+        "caoren"
+      ],
+      "winrate": 0.3875,
+      "se": 0.0222,
+      "pred": 0.3848,
+      "resid": 0.0027
+    },
+    {
+      "name": "魏延+孙尚香",
+      "pair": [
+        "weiyan",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3875,
+      "se": 0.0222,
+      "pred": 0.3815,
+      "resid": 0.006
+    },
+    {
+      "name": "徐庶+陈到",
+      "pair": [
+        "xushu",
+        "chendao"
+      ],
+      "winrate": 0.3875,
+      "se": 0.0222,
+      "pred": 0.3576,
+      "resid": 0.0299
+    },
+    {
+      "name": "诸葛亮+陈到",
+      "pair": [
+        "zhugeliang",
+        "chendao"
+      ],
+      "winrate": 0.3854,
+      "se": 0.0222,
+      "pred": 0.382,
+      "resid": 0.0034
+    },
+    {
+      "name": "夏侯惇+孙尚香",
+      "pair": [
+        "xiahoudun",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3854,
+      "se": 0.0222,
+      "pred": 0.3828,
+      "resid": 0.0026
+    },
+    {
+      "name": "大乔+夏侯渊",
+      "pair": [
+        "daqiao",
+        "xiahouyuan"
+      ],
+      "winrate": 0.3854,
+      "se": 0.0222,
+      "pred": 0.3738,
+      "resid": 0.0116
+    },
+    {
+      "name": "华佗+黄忠",
+      "pair": [
+        "huatuo",
+        "huangzhong"
+      ],
+      "winrate": 0.3854,
+      "se": 0.0222,
+      "pred": 0.3699,
+      "resid": 0.0155
+    },
+    {
+      "name": "华佗+曹仁",
+      "pair": [
+        "huatuo",
+        "caoren"
+      ],
+      "winrate": 0.3854,
+      "se": 0.0222,
+      "pred": 0.3679,
+      "resid": 0.0175
+    },
+    {
+      "name": "吕蒙+孙尚香",
+      "pair": [
+        "lvmeng",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3854,
+      "se": 0.0222,
+      "pred": 0.3871,
+      "resid": -0.0017
+    },
+    {
+      "name": "刘备+大乔",
+      "pair": [
+        "liubei",
+        "daqiao"
+      ],
+      "winrate": 0.3833,
+      "se": 0.0222,
+      "pred": 0.3772,
+      "resid": 0.0061
+    },
+    {
+      "name": "司马懿+魏延",
+      "pair": [
+        "simayi",
+        "weiyan"
+      ],
+      "winrate": 0.3833,
+      "se": 0.0222,
+      "pred": 0.3726,
+      "resid": 0.0107
+    },
+    {
+      "name": "界张辽+孙尚香",
+      "pair": [
+        "zhangliao",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3833,
+      "se": 0.0222,
+      "pred": 0.399,
+      "resid": -0.0157
+    },
+    {
+      "name": "刘备+貂蝉",
+      "pair": [
+        "liubei",
+        "diaochan"
+      ],
+      "winrate": 0.3812,
+      "se": 0.0222,
+      "pred": 0.3858,
+      "resid": -0.0046
+    },
+    {
+      "name": "曹操+司马懿",
+      "pair": [
+        "caocao",
+        "simayi"
+      ],
+      "winrate": 0.3812,
+      "se": 0.0222,
+      "pred": 0.3774,
+      "resid": 0.0038
+    },
+    {
+      "name": "黄月英+甘宁",
+      "pair": [
+        "huangyueying",
+        "ganning"
+      ],
+      "winrate": 0.3812,
+      "se": 0.0222,
+      "pred": 0.3848,
+      "resid": -0.0036
+    },
+    {
+      "name": "黄月英+吕蒙",
+      "pair": [
+        "huangyueying",
+        "lvmeng"
+      ],
+      "winrate": 0.3812,
+      "se": 0.0222,
+      "pred": 0.387,
+      "resid": -0.0058
+    },
+    {
+      "name": "曹操+诸葛亮",
+      "pair": [
+        "caocao",
+        "zhugeliang"
+      ],
+      "winrate": 0.3792,
+      "se": 0.0221,
+      "pred": 0.399,
+      "resid": -0.0198
+    },
+    {
+      "name": "曹操+孙尚香",
+      "pair": [
+        "caocao",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3792,
+      "se": 0.0221,
+      "pred": 0.3863,
+      "resid": -0.0071
+    },
+    {
+      "name": "诸葛亮+黄忠",
+      "pair": [
+        "zhugeliang",
+        "huangzhong"
+      ],
+      "winrate": 0.3792,
+      "se": 0.0221,
+      "pred": 0.3969,
+      "resid": -0.0177
+    },
+    {
+      "name": "貂蝉+吕蒙",
+      "pair": [
+        "diaochan",
+        "lvmeng"
+      ],
+      "winrate": 0.3771,
+      "se": 0.0221,
+      "pred": 0.3896,
+      "resid": -0.0125
+    },
+    {
+      "name": "诸葛亮+夏侯惇",
+      "pair": [
+        "zhugeliang",
+        "xiahoudun"
+      ],
+      "winrate": 0.375,
+      "se": 0.0221,
+      "pred": 0.3955,
+      "resid": -0.0205
+    },
+    {
+      "name": "诸葛亮+黄盖",
+      "pair": [
+        "zhugeliang",
+        "huanggai"
+      ],
+      "winrate": 0.375,
+      "se": 0.0221,
+      "pred": 0.3992,
+      "resid": -0.0242
+    },
+    {
+      "name": "司马懿+甘宁",
+      "pair": [
+        "simayi",
+        "ganning"
+      ],
+      "winrate": 0.375,
+      "se": 0.0221,
+      "pred": 0.376,
+      "resid": -0.001
+    },
+    {
+      "name": "大乔+黄忠",
+      "pair": [
+        "daqiao",
+        "huangzhong"
+      ],
+      "winrate": 0.375,
+      "se": 0.0221,
+      "pred": 0.3781,
+      "resid": -0.0031
+    },
+    {
+      "name": "貂蝉+夏侯渊",
+      "pair": [
+        "diaochan",
+        "xiahouyuan"
+      ],
+      "winrate": 0.375,
+      "se": 0.0221,
+      "pred": 0.3824,
+      "resid": -0.0074
+    },
+    {
+      "name": "夏侯渊+孙尚香",
+      "pair": [
+        "xiahouyuan",
+        "sunshangxiang"
+      ],
+      "winrate": 0.375,
+      "se": 0.0221,
+      "pred": 0.3798,
+      "resid": -0.0048
+    },
+    {
+      "name": "马超+华佗",
+      "pair": [
+        "machao",
+        "huatuo"
+      ],
+      "winrate": 0.3729,
+      "se": 0.0221,
+      "pred": 0.3699,
+      "resid": 0.003
+    },
+    {
+      "name": "马超+孙尚香",
+      "pair": [
+        "machao",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3729,
+      "se": 0.0221,
+      "pred": 0.3842,
+      "resid": -0.0113
+    },
+    {
+      "name": "貂蝉+黄盖",
+      "pair": [
+        "diaochan",
+        "huanggai"
+      ],
+      "winrate": 0.3729,
+      "se": 0.0221,
+      "pred": 0.389,
+      "resid": -0.0161
+    },
+    {
+      "name": "曹操+华佗",
+      "pair": [
+        "caocao",
+        "huatuo"
+      ],
+      "winrate": 0.3708,
+      "se": 0.022,
+      "pred": 0.3719,
+      "resid": -0.0011
+    },
+    {
+      "name": "黄月英+夏侯渊",
+      "pair": [
+        "huangyueying",
+        "xiahouyuan"
+      ],
+      "winrate": 0.3708,
+      "se": 0.022,
+      "pred": 0.3797,
+      "resid": -0.0089
+    },
+    {
+      "name": "司马懿+黄盖",
+      "pair": [
+        "simayi",
+        "huanggai"
+      ],
+      "winrate": 0.3708,
+      "se": 0.022,
+      "pred": 0.3777,
+      "resid": -0.0069
+    },
+    {
+      "name": "貂蝉+甘宁",
+      "pair": [
+        "diaochan",
+        "ganning"
+      ],
+      "winrate": 0.3708,
+      "se": 0.022,
+      "pred": 0.3874,
+      "resid": -0.0166
+    },
+    {
+      "name": "华佗+甘宁",
+      "pair": [
+        "huatuo",
+        "ganning"
+      ],
+      "winrate": 0.3688,
+      "se": 0.022,
+      "pred": 0.3706,
+      "resid": -0.0018
+    },
+    {
+      "name": "刘备+孙尚香",
+      "pair": [
+        "liubei",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3667,
+      "se": 0.022,
+      "pred": 0.3833,
+      "resid": -0.0166
+    },
+    {
+      "name": "曹操+黄月英",
+      "pair": [
+        "caocao",
+        "huangyueying"
+      ],
+      "winrate": 0.3667,
+      "se": 0.022,
+      "pred": 0.3862,
+      "resid": -0.0195
+    },
+    {
+      "name": "司马懿+夏侯惇",
+      "pair": [
+        "simayi",
+        "xiahoudun"
+      ],
+      "winrate": 0.3667,
+      "se": 0.022,
+      "pred": 0.3739,
+      "resid": -0.0072
+    },
+    {
+      "name": "大乔+吕蒙",
+      "pair": [
+        "daqiao",
+        "lvmeng"
+      ],
+      "winrate": 0.3667,
+      "se": 0.022,
+      "pred": 0.381,
+      "resid": -0.0143
+    },
+    {
+      "name": "华佗+吕蒙",
+      "pair": [
+        "huatuo",
+        "lvmeng"
+      ],
+      "winrate": 0.3667,
+      "se": 0.022,
+      "pred": 0.3727,
+      "resid": -0.006
+    },
+    {
+      "name": "黄忠+徐庶",
+      "pair": [
+        "huangzhong",
+        "xushu"
+      ],
+      "winrate": 0.3667,
+      "se": 0.022,
+      "pred": 0.3725,
+      "resid": -0.0058
+    },
+    {
+      "name": "魏延+徐庶",
+      "pair": [
+        "weiyan",
+        "xushu"
+      ],
+      "winrate": 0.3667,
+      "se": 0.022,
+      "pred": 0.3698,
+      "resid": -0.0031
+    },
+    {
+      "name": "司马懿+夏侯渊",
+      "pair": [
+        "simayi",
+        "xiahouyuan"
+      ],
+      "winrate": 0.3625,
+      "se": 0.0219,
+      "pred": 0.371,
+      "resid": -0.0085
+    },
+    {
+      "name": "司马懿+陈到",
+      "pair": [
+        "simayi",
+        "chendao"
+      ],
+      "winrate": 0.3625,
+      "se": 0.0219,
+      "pred": 0.3605,
+      "resid": 0.002
+    },
+    {
+      "name": "孙尚香+陈到",
+      "pair": [
+        "sunshangxiang",
+        "chendao"
+      ],
+      "winrate": 0.3625,
+      "se": 0.0219,
+      "pred": 0.3693,
+      "resid": -0.0068
+    },
+    {
+      "name": "曹操+徐庶",
+      "pair": [
+        "caocao",
+        "xushu"
+      ],
+      "winrate": 0.3604,
+      "se": 0.0219,
+      "pred": 0.3746,
+      "resid": -0.0142
+    },
+    {
+      "name": "大乔+黄盖",
+      "pair": [
+        "daqiao",
+        "huanggai"
+      ],
+      "winrate": 0.3604,
+      "se": 0.0219,
+      "pred": 0.3805,
+      "resid": -0.0201
+    },
+    {
+      "name": "华佗+徐晃",
+      "pair": [
+        "huatuo",
+        "xuhuang"
+      ],
+      "winrate": 0.3604,
+      "se": 0.0219,
+      "pred": 0.3698,
+      "resid": -0.0094
+    },
+    {
+      "name": "黄盖+孙尚香",
+      "pair": [
+        "huanggai",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3604,
+      "se": 0.0219,
+      "pred": 0.3865,
+      "resid": -0.0261
+    },
+    {
+      "name": "马超+黄月英",
+      "pair": [
+        "machao",
+        "huangyueying"
+      ],
+      "winrate": 0.3583,
+      "se": 0.0219,
+      "pred": 0.3841,
+      "resid": -0.0258
+    },
+    {
+      "name": "马超+司马懿",
+      "pair": [
+        "machao",
+        "simayi"
+      ],
+      "winrate": 0.3583,
+      "se": 0.0219,
+      "pred": 0.3753,
+      "resid": -0.017
+    },
+    {
+      "name": "黄月英+黄忠",
+      "pair": [
+        "huangyueying",
+        "huangzhong"
+      ],
+      "winrate": 0.3583,
+      "se": 0.0219,
+      "pred": 0.3841,
+      "resid": -0.0258
+    },
+    {
+      "name": "夏侯惇+貂蝉",
+      "pair": [
+        "xiahoudun",
+        "diaochan"
+      ],
+      "winrate": 0.3583,
+      "se": 0.0219,
+      "pred": 0.3853,
+      "resid": -0.027
+    },
+    {
+      "name": "华佗+陈到",
+      "pair": [
+        "huatuo",
+        "chendao"
+      ],
+      "winrate": 0.3583,
+      "se": 0.0219,
+      "pred": 0.355,
+      "resid": 0.0033
+    },
+    {
+      "name": "貂蝉+陈到",
+      "pair": [
+        "diaochan",
+        "chendao"
+      ],
+      "winrate": 0.3583,
+      "se": 0.0219,
+      "pred": 0.3719,
+      "resid": -0.0136
+    },
+    {
+      "name": "刘备+华佗",
+      "pair": [
+        "liubei",
+        "huatuo"
+      ],
+      "winrate": 0.3563,
+      "se": 0.0219,
+      "pred": 0.369,
+      "resid": -0.0127
+    },
+    {
+      "name": "马超+大乔",
+      "pair": [
+        "machao",
+        "daqiao"
+      ],
+      "winrate": 0.3542,
+      "se": 0.0218,
+      "pred": 0.3781,
+      "resid": -0.0239
+    },
+    {
+      "name": "曹仁+孙尚香",
+      "pair": [
+        "caoren",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3542,
+      "se": 0.0218,
+      "pred": 0.3823,
+      "resid": -0.0281
+    },
+    {
+      "name": "司马懿+吕蒙",
+      "pair": [
+        "simayi",
+        "lvmeng"
+      ],
+      "winrate": 0.3521,
+      "se": 0.0218,
+      "pred": 0.3782,
+      "resid": -0.0261
+    },
+    {
+      "name": "黄月英+陈到",
+      "pair": [
+        "huangyueying",
+        "chendao"
+      ],
+      "winrate": 0.35,
+      "se": 0.0218,
+      "pred": 0.3692,
+      "resid": -0.0192
+    },
+    {
+      "name": "华佗+魏延",
+      "pair": [
+        "huatuo",
+        "weiyan"
+      ],
+      "winrate": 0.35,
+      "se": 0.0218,
+      "pred": 0.3672,
+      "resid": -0.0172
+    },
+    {
+      "name": "刘备+徐庶",
+      "pair": [
+        "liubei",
+        "xushu"
+      ],
+      "winrate": 0.3479,
+      "se": 0.0217,
+      "pred": 0.3716,
+      "resid": -0.0237
+    },
+    {
+      "name": "刘备+司马懿",
+      "pair": [
+        "liubei",
+        "simayi"
+      ],
+      "winrate": 0.3458,
+      "se": 0.0217,
+      "pred": 0.3745,
+      "resid": -0.0287
+    },
+    {
+      "name": "华佗+夏侯渊",
+      "pair": [
+        "huatuo",
+        "xiahouyuan"
+      ],
+      "winrate": 0.3458,
+      "se": 0.0217,
+      "pred": 0.3655,
+      "resid": -0.0197
+    },
+    {
+      "name": "夏侯惇+徐庶",
+      "pair": [
+        "xiahoudun",
+        "xushu"
+      ],
+      "winrate": 0.3438,
+      "se": 0.0217,
+      "pred": 0.3711,
+      "resid": -0.0273
+    },
+    {
+      "name": "夏侯渊+徐庶",
+      "pair": [
+        "xiahouyuan",
+        "xushu"
+      ],
+      "winrate": 0.3438,
+      "se": 0.0217,
+      "pred": 0.3681,
+      "resid": -0.0243
+    },
+    {
+      "name": "貂蝉+徐晃",
+      "pair": [
+        "diaochan",
+        "xuhuang"
+      ],
+      "winrate": 0.3417,
+      "se": 0.0216,
+      "pred": 0.3866,
+      "resid": -0.0449
+    },
+    {
+      "name": "貂蝉+孙尚香",
+      "pair": [
+        "diaochan",
+        "sunshangxiang"
+      ],
+      "winrate": 0.3375,
+      "se": 0.0216,
+      "pred": 0.2933,
+      "resid": 0.0442
+    },
+    {
+      "name": "甘宁+徐庶",
+      "pair": [
+        "ganning",
+        "xushu"
+      ],
+      "winrate": 0.3354,
+      "se": 0.0215,
+      "pred": 0.3732,
+      "resid": -0.0378
+    },
+    {
+      "name": "曹操+大乔",
+      "pair": [
+        "caocao",
+        "daqiao"
+      ],
+      "winrate": 0.3292,
+      "se": 0.0214,
+      "pred": 0.3802,
+      "resid": -0.051
+    },
+    {
+      "name": "曹仁+徐庶",
+      "pair": [
+        "caoren",
+        "xushu"
+      ],
+      "winrate": 0.3208,
+      "se": 0.0213,
+      "pred": 0.3706,
+      "resid": -0.0498
+    },
+    {
+      "name": "大乔+陈到",
+      "pair": [
+        "daqiao",
+        "chendao"
+      ],
+      "winrate": 0.3125,
+      "se": 0.0212,
+      "pred": 0.3633,
+      "resid": -0.0508
+    },
+    {
+      "name": "诸葛亮+貂蝉",
+      "pair": [
+        "zhugeliang",
+        "diaochan"
+      ],
+      "winrate": 0.3083,
+      "se": 0.0211,
+      "pred": 0.306,
+      "resid": 0.0023
+    },
+    {
+      "name": "诸葛亮+黄月英",
+      "pair": [
+        "zhugeliang",
+        "huangyueying"
+      ],
+      "winrate": 0.3042,
+      "se": 0.021,
+      "pred": 0.3034,
+      "resid": 0.0008
+    },
+    {
+      "name": "诸葛亮+孙尚香",
+      "pair": [
+        "zhugeliang",
+        "sunshangxiang"
+      ],
+      "winrate": 0.2938,
+      "se": 0.0208,
+      "pred": 0.3035,
+      "resid": -0.0097
+    },
+    {
+      "name": "大乔+徐庶",
+      "pair": [
+        "daqiao",
+        "xushu"
+      ],
+      "winrate": 0.2938,
+      "se": 0.0208,
+      "pred": 0.273,
+      "resid": 0.0208
+    },
+    {
+      "name": "黄月英+徐庶",
+      "pair": [
+        "huangyueying",
+        "xushu"
+      ],
+      "winrate": 0.2896,
+      "se": 0.0207,
+      "pred": 0.279,
+      "resid": 0.0106
+    },
+    {
+      "name": "诸葛亮+大乔",
+      "pair": [
+        "zhugeliang",
+        "daqiao"
+      ],
+      "winrate": 0.2875,
+      "se": 0.0207,
+      "pred": 0.2974,
+      "resid": -0.0099
+    },
+    {
+      "name": "大乔+貂蝉",
+      "pair": [
+        "daqiao",
+        "diaochan"
+      ],
+      "winrate": 0.2875,
+      "se": 0.0207,
+      "pred": 0.2872,
+      "resid": 0.0003
+    },
+    {
+      "name": "诸葛亮+徐庶",
+      "pair": [
+        "zhugeliang",
+        "xushu"
+      ],
+      "winrate": 0.2854,
+      "se": 0.0206,
+      "pred": 0.2917,
+      "resid": -0.0063
+    },
+    {
+      "name": "黄月英+大乔",
+      "pair": [
+        "huangyueying",
+        "daqiao"
+      ],
+      "winrate": 0.2833,
+      "se": 0.0206,
+      "pred": 0.2846,
+      "resid": -0.0013
+    },
+    {
+      "name": "华佗+孙尚香",
+      "pair": [
+        "huatuo",
+        "sunshangxiang"
+      ],
+      "winrate": 0.2833,
+      "se": 0.0206,
+      "pred": 0.2764,
+      "resid": 0.0069
+    },
+    {
+      "name": "诸葛亮+华佗",
+      "pair": [
+        "zhugeliang",
+        "huatuo"
+      ],
+      "winrate": 0.2812,
+      "se": 0.0205,
+      "pred": 0.2891,
+      "resid": -0.0079
+    },
+    {
+      "name": "司马懿+华佗",
+      "pair": [
+        "simayi",
+        "huatuo"
+      ],
+      "winrate": 0.2812,
+      "se": 0.0205,
+      "pred": 0.2676,
+      "resid": 0.0136
+    },
+    {
+      "name": "华佗+貂蝉",
+      "pair": [
+        "huatuo",
+        "diaochan"
+      ],
+      "winrate": 0.2792,
+      "se": 0.0205,
+      "pred": 0.279,
+      "resid": 0.0002
+    },
+    {
+      "name": "黄月英+司马懿",
+      "pair": [
+        "huangyueying",
+        "simayi"
+      ],
+      "winrate": 0.2771,
+      "se": 0.0204,
+      "pred": 0.2818,
+      "resid": -0.0047
+    },
+    {
+      "name": "司马懿+徐庶",
+      "pair": [
+        "simayi",
+        "xushu"
+      ],
+      "winrate": 0.275,
+      "se": 0.0204,
+      "pred": 0.2702,
+      "resid": 0.0048
+    },
+    {
+      "name": "孙尚香+徐庶",
+      "pair": [
+        "sunshangxiang",
+        "xushu"
+      ],
+      "winrate": 0.275,
+      "se": 0.0204,
+      "pred": 0.2791,
+      "resid": -0.0041
+    },
+    {
+      "name": "黄月英+孙尚香",
+      "pair": [
+        "huangyueying",
+        "sunshangxiang"
+      ],
+      "winrate": 0.2729,
+      "se": 0.0203,
+      "pred": 0.2907,
+      "resid": -0.0178
+    },
+    {
+      "name": "司马懿+孙尚香",
+      "pair": [
+        "simayi",
+        "sunshangxiang"
+      ],
+      "winrate": 0.2708,
+      "se": 0.0203,
+      "pred": 0.2819,
+      "resid": -0.0111
+    },
+    {
+      "name": "黄月英+华佗",
+      "pair": [
+        "huangyueying",
+        "huatuo"
+      ],
+      "winrate": 0.2687,
+      "se": 0.0202,
+      "pred": 0.2764,
+      "resid": -0.0077
+    },
+    {
+      "name": "司马懿+貂蝉",
+      "pair": [
+        "simayi",
+        "diaochan"
+      ],
+      "winrate": 0.2687,
+      "se": 0.0202,
+      "pred": 0.2844,
+      "resid": -0.0157
+    },
+    {
+      "name": "黄月英+貂蝉",
+      "pair": [
+        "huangyueying",
+        "diaochan"
+      ],
+      "winrate": 0.2625,
+      "se": 0.0201,
+      "pred": 0.2932,
+      "resid": -0.0307
+    },
+    {
+      "name": "大乔+孙尚香",
+      "pair": [
+        "daqiao",
+        "sunshangxiang"
+      ],
+      "winrate": 0.2604,
+      "se": 0.02,
+      "pred": 0.2847,
+      "resid": -0.0243
+    },
+    {
+      "name": "貂蝉+徐庶",
+      "pair": [
+        "diaochan",
+        "xushu"
+      ],
+      "winrate": 0.2604,
+      "se": 0.02,
+      "pred": 0.2816,
+      "resid": -0.0212
+    },
+    {
+      "name": "华佗+徐庶",
+      "pair": [
+        "huatuo",
+        "xushu"
+      ],
+      "winrate": 0.2583,
+      "se": 0.02,
+      "pred": 0.2647,
+      "resid": -0.0064
+    },
+    {
+      "name": "大乔+华佗",
+      "pair": [
+        "daqiao",
+        "huatuo"
+      ],
+      "winrate": 0.2562,
+      "se": 0.0199,
+      "pred": 0.2704,
+      "resid": -0.0142
+    },
+    {
+      "name": "诸葛亮+司马懿",
+      "pair": [
+        "zhugeliang",
+        "simayi"
+      ],
+      "winrate": 0.2521,
+      "se": 0.0198,
+      "pred": 0.2946,
+      "resid": -0.0425
+    },
+    {
+      "name": "司马懿+大乔",
+      "pair": [
+        "simayi",
+        "daqiao"
+      ],
+      "winrate": 0.25,
+      "se": 0.0198,
+      "pred": 0.2758,
+      "resid": -0.0258
+    }
+  ]
+}
