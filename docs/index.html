@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三国杀 1v1 数值实验室 · 本地单机 Demo 演示页</title>
+  <meta name="description" content="三国杀 1v1 数值实验室：本地单机 Demo 的操作录屏与数值面板静态演示（非官方客户端，非真人胜率）。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">杀</span>
+      <div class="brand-text">
+        <h1>三国杀 1v1 数值实验室</h1>
+        <p>本地单机 Demo · 数值面板静态演示页</p>
+      </div>
+    </div>
+    <a class="repo-link" href="https://github.com/ChengFoon0602/sgs_demo" target="_blank" rel="noopener">源码仓库 ↗</a>
+  </header>
+
+  <main>
+    <div class="notice" role="note">
+      <strong>边界声明：</strong>本页是本地单机 Demo 的离线演示页，只做只读展示。Demo 本身不联网、不收费，
+      <strong>非官方客户端、非官方 1v1 赛制、非真人胜率</strong>；下方数字全部来自已有离线统计 JSON，不重算、不编造。
+    </div>
+
+    <section class="card video-card">
+      <div class="card-head">
+        <h2>操作录屏</h2>
+        <span class="sub">选将 → 出牌 → 响应窗（闪 / 桃 / 无懈）→ 数值面板</span>
+      </div>
+      <video controls muted loop playsinline preload="metadata" poster="assets/poster.jpg" width="1440" height="900">
+        <source src="assets/demo.mp4" type="video/mp4">
+        你的浏览器不支持 HTML5 视频，请直接下载 <a href="assets/demo.mp4">demo.mp4</a> 观看。
+      </video>
+      <p class="caption">录自本地运行的 Demo（浏览器 + 本地后端），展示一局内的选将、出牌、响应窗口与数值面板切换。</p>
+    </section>
+
+    <section class="stats-grid">
+      <article class="card" id="card-1v1">
+        <div class="card-head">
+          <h2>① 1v1 胜率排名 <span class="sub">27 将</span></h2>
+          <span class="src">sgs_matrix_normal200.json</span>
+        </div>
+        <div class="kpis">
+          <div class="kpi-main">
+            <div class="kpi-big"><span class="c-green" id="hp4v3">—</span><span class="vs">vs</span><span class="c-red" id="hp3v4">—</span></div>
+            <div class="kpi-label"><span class="dot dot-4">4 血</span><span class="dot dot-3">3 血</span></div>
+          </div>
+          <div class="kpi-side">
+            <div class="kpi-side-label">先手胜率</div>
+            <div class="kpi-side-val" id="firstWr">—</div>
+          </div>
+        </div>
+        <div class="legend"><span class="dot dot-4">4 血</span><span class="dot dot-3">3 血</span></div>
+        <div class="rank-bars" id="rank1v1" data-stats></div>
+        <p class="note">来源：sgs_1v1_matrix/sgs_matrix_normal200.json · 4 血/3 血汇总来自 sgs_2v2/sgs_2v2_stats.json</p>
+      </article>
+
+      <article class="card" id="card-compare">
+        <div class="card-head">
+          <h2>② 1v1 vs 2v2 对比 <span class="sub">28 将</span></h2>
+          <span class="src">sgs_2v2_random.json · sgs_2v2_stats.json</span>
+        </div>
+        <div class="cmp-selects">
+          <label>武将 A <select id="cmpA"></select></label>
+          <label>武将 B <select id="cmpB"></select></label>
+        </div>
+        <div class="cmp-result" id="cmpResult" data-stats></div>
+        <div class="stat-line">
+          <span>1v1 / 2v2 排名相关性</span>
+          <b>Spearman ρ = <span id="spearmanVal">—</span></b>
+        </div>
+        <p class="note">新将陈到 1v1 胜率 <b id="chendaoWr">—</b>（sgs_analysis_stats.json newhero_overall）· 单挑强 ≠ 双排强</p>
+      </article>
+
+      <article class="card" id="card-guanyu">
+        <div class="card-head">
+          <h2>③ 界关羽技能消融 <span class="sub">5 变体</span></h2>
+          <span class="src">guanyu_1v1.json · deck_stats.json</span>
+        </div>
+        <div class="guanyu-wrap">
+          <div class="variant-bars" id="variantBars" data-stats></div>
+          <div class="guanyu-side">
+            <div class="side-block">
+              <div class="side-title">牌堆构成 <span id="deckTotal">—</span></div>
+              <div class="deck-bar" id="deckBar"></div>
+              <div class="deck-legend" id="deckLegend"></div>
+            </div>
+            <div class="side-block hand4">
+              <div class="side-title">起手 4 张有【杀】</div>
+              <div class="hand4-line"><span id="handSha">—</span><span class="arrow">→</span><span class="c-green" id="handWu">—</span></div>
+              <div class="side-hint">武圣可将红牌当杀（可当杀牌数 34 → 81 张）</div>
+            </div>
+          </div>
+        </div>
+        <div class="decomp-line" id="decompLine"></div>
+        <div class="skill-freq" id="skillFreq"></div>
+        <p class="note">注：此处界关羽为本地技能组（武圣 + 整军），非官方义绝。消融数字为各变体相对白板的胜率差（百分点）。</p>
+      </article>
+
+      <article class="card" id="card-2v2">
+        <div class="card-head">
+          <h2>④ 2v2 排名与体力边际</h2>
+          <span class="src">sgs_2v2_random.json · sgs_2v2_stats.json</span>
+        </div>
+        <div class="sub-title">胜率前 8</div>
+        <div class="rank-list-2v2" id="rank2v2" data-stats></div>
+        <div class="sub-title">体力边际（相对 4+4 vs 4+4）</div>
+        <div class="margin-bars" id="marginBars" data-stats></div>
+        <div class="synergy-box">
+          <div class="synergy-name" id="synergyName">—</div>
+          <div class="synergy-numbers">
+            <b class="c-gold" id="synergyDelta">—</b>
+            <span id="synergyZ">—</span>
+          </div>
+          <div class="synergy-hint">协同效应：胜率增量与预测 z 值（sgs_2v2_validation.json）</div>
+        </div>
+        <p class="note">来源：sgs_2v2/sgs_2v2_random.json · sgs_2v2/sgs_2v2_stats.json · sgs_2v2/sgs_2v2_validation.json</p>
+      </article>
+    </section>
+
+    <section class="card workflow-card" id="workflow">
+      <div class="card-head">
+        <h2>如何用此数值面板辅助数值改版</h2>
+      </div>
+      <p class="workflow-text">
+        数值面板服务于策划改版流程，而不是只读报表：先在本地 Demo 的参数里改一个武将的体力或技能（例如 3 血改 4 血、调整武圣 / 整军的触发条件），用同一套蒙特卡洛模拟重跑统计，再回到面板看胜率条与技能发动频次的变化——1v1 排名与 4 血 / 3 血断层告诉你体力改动的强度代价，界关羽五变体消融把技能增量拆成 +15.5 / +10.3 / +25.9 pp，2v2 体力边际与协同 z 值则检查改动是否只在特定组合下失衡。反复「改参数 → 重跑 → 看面板」，定位是哪一项改动把强度推离目标区间，再决定保留、回退或继续微调，这是数值策划日常的版本验证与平衡定位工作流。
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>边界声明：</strong>Demo 为本地单机运行，不联网、不收费；非官方客户端、非官方 1v1 赛制、非真人胜率。
+      数值为历史模拟统计（对称自定规则 + normal AI），不代表官方胜率或真人胜率。</p>
+    <p>规则引擎：<a href="https://github.com/Nevergoodstudy/sanguosha-zhongduanban" target="_blank" rel="noopener">Nevergoodstudy/sanguosha-zhongduanban</a>，个人研究学习用途、非盈利。来源与授权说明见
+      <a href="https://github.com/ChengFoon0602/sgs_demo/blob/main/ATTRIBUTION.md" target="_blank" rel="noopener">ATTRIBUTION.md</a>。</p>
+    <p class="footer-links">
+      <a href="https://github.com/ChengFoon0602/sgs_demo" target="_blank" rel="noopener">GitHub 仓库</a>
+      <span>·</span>
+      <a href="https://chengfoon0602.github.io/sgs_demo/">本演示页</a>
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

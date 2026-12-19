@@ -1,0 +1,622 @@
+{
+ "hp": {
+  "4v3": 67.7,
+  "first": 57.5
+ },
+ "ranking_1v1": [
+  {
+   "id": "zhangliao",
+   "name": "界张辽",
+   "winrate": 72.8,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "lvbu",
+   "name": "吕布",
+   "winrate": 68.1,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "guanyu",
+   "name": "界关羽",
+   "winrate": 65.8,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "zhaoyun",
+   "name": "界赵云",
+   "winrate": 60.5,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "zhouyu",
+   "name": "周瑜",
+   "winrate": 59.4,
+   "hp": 3,
+   "is_3hp": true
+  },
+  {
+   "id": "zhangfei",
+   "name": "张飞",
+   "winrate": 55.2,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "sunquan",
+   "name": "孙权",
+   "winrate": 54.9,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "machao",
+   "name": "马超",
+   "winrate": 53.7,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "huanggai",
+   "name": "黄盖",
+   "winrate": 53.3,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "ganning",
+   "name": "甘宁",
+   "winrate": 53.3,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "xiahouyuan",
+   "name": "夏侯渊",
+   "winrate": 53.1,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "weiyan",
+   "name": "魏延",
+   "winrate": 53.0,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "caoren",
+   "name": "曹仁",
+   "winrate": 53.0,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "lvmeng",
+   "name": "吕蒙",
+   "winrate": 52.9,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "huangzhong",
+   "name": "黄忠",
+   "winrate": 52.9,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "xiahoudun",
+   "name": "夏侯惇",
+   "winrate": 52.3,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "liubei",
+   "name": "刘备",
+   "winrate": 51.8,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "xuhuang",
+   "name": "徐晃",
+   "winrate": 51.7,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "caocao",
+   "name": "曹操",
+   "winrate": 51.4,
+   "hp": 4,
+   "is_3hp": false
+  },
+  {
+   "id": "zhugeliang",
+   "name": "诸葛亮",
+   "winrate": 36.3,
+   "hp": 3,
+   "is_3hp": true
+  },
+  {
+   "id": "diaochan",
+   "name": "貂蝉",
+   "winrate": 35.4,
+   "hp": 3,
+   "is_3hp": true
+  },
+  {
+   "id": "huangyueying",
+   "name": "黄月英",
+   "winrate": 35.3,
+   "hp": 3,
+   "is_3hp": true
+  },
+  {
+   "id": "xushu",
+   "name": "徐庶",
+   "winrate": 35.2,
+   "hp": 3,
+   "is_3hp": true
+  },
+  {
+   "id": "huatuo",
+   "name": "华佗",
+   "winrate": 34.8,
+   "hp": 3,
+   "is_3hp": true
+  },
+  {
+   "id": "daqiao",
+   "name": "大乔",
+   "winrate": 34.5,
+   "hp": 3,
+   "is_3hp": true
+  },
+  {
+   "id": "simayi",
+   "name": "司马懿",
+   "winrate": 34.2,
+   "hp": 3,
+   "is_3hp": true
+  },
+  {
+   "id": "sunshangxiang",
+   "name": "孙尚香",
+   "winrate": 34.2,
+   "hp": 3,
+   "is_3hp": true
+  }
+ ],
+ "ranking_2v2": [
+  {
+   "id": "guanyu",
+   "name": "界关羽",
+   "winrate": 60.0,
+   "hp": 4
+  },
+  {
+   "id": "lvbu",
+   "name": "吕布",
+   "winrate": 59.7,
+   "hp": 4
+  },
+  {
+   "id": "zhaoyun",
+   "name": "界赵云",
+   "winrate": 56.8,
+   "hp": 4
+  },
+  {
+   "id": "zhangliao",
+   "name": "界张辽",
+   "winrate": 56.1,
+   "hp": 4
+  },
+  {
+   "id": "zhouyu",
+   "name": "周瑜",
+   "winrate": 55.4,
+   "hp": 3
+  },
+  {
+   "id": "zhangfei",
+   "name": "张飞",
+   "winrate": 53.8,
+   "hp": 4
+  },
+  {
+   "id": "lvmeng",
+   "name": "吕蒙",
+   "winrate": 52.0,
+   "hp": 4
+  },
+  {
+   "id": "huanggai",
+   "name": "黄盖",
+   "winrate": 52.0,
+   "hp": 4
+  },
+  {
+   "id": "weiyan",
+   "name": "魏延",
+   "winrate": 51.9,
+   "hp": 4
+  },
+  {
+   "id": "ganning",
+   "name": "甘宁",
+   "winrate": 51.9,
+   "hp": 4
+  },
+  {
+   "id": "xuhuang",
+   "name": "徐晃",
+   "winrate": 51.9,
+   "hp": 4
+  },
+  {
+   "id": "sunquan",
+   "name": "孙权",
+   "winrate": 51.7,
+   "hp": 4
+  },
+  {
+   "id": "xiahouyuan",
+   "name": "夏侯渊",
+   "winrate": 51.7,
+   "hp": 4
+  },
+  {
+   "id": "huangzhong",
+   "name": "黄忠",
+   "winrate": 51.7,
+   "hp": 4
+  },
+  {
+   "id": "caocao",
+   "name": "曹操",
+   "winrate": 51.7,
+   "hp": 4
+  },
+  {
+   "id": "liubei",
+   "name": "刘备",
+   "winrate": 51.6,
+   "hp": 4
+  },
+  {
+   "id": "xiahoudun",
+   "name": "夏侯惇",
+   "winrate": 51.6,
+   "hp": 4
+  },
+  {
+   "id": "machao",
+   "name": "马超",
+   "winrate": 51.5,
+   "hp": 4
+  },
+  {
+   "id": "caoren",
+   "name": "曹仁",
+   "winrate": 51.5,
+   "hp": 4
+  },
+  {
+   "id": "chendao",
+   "name": "陈到",
+   "winrate": 50.8,
+   "hp": 3
+  },
+  {
+   "id": "zhugeliang",
+   "name": "诸葛亮",
+   "winrate": 44.1,
+   "hp": 3
+  },
+  {
+   "id": "huangyueying",
+   "name": "黄月英",
+   "winrate": 41.7,
+   "hp": 3
+  },
+  {
+   "id": "simayi",
+   "name": "司马懿",
+   "winrate": 41.7,
+   "hp": 3
+  },
+  {
+   "id": "sunshangxiang",
+   "name": "孙尚香",
+   "winrate": 41.6,
+   "hp": 3
+  },
+  {
+   "id": "diaochan",
+   "name": "貂蝉",
+   "winrate": 41.6,
+   "hp": 3
+  },
+  {
+   "id": "xushu",
+   "name": "徐庶",
+   "winrate": 41.5,
+   "hp": 3
+  },
+  {
+   "id": "huatuo",
+   "name": "华佗",
+   "winrate": 41.3,
+   "hp": 3
+  },
+  {
+   "id": "daqiao",
+   "name": "大乔",
+   "winrate": 41.3,
+   "hp": 3
+  }
+ ],
+ "compare_1v1_2v2": [
+  {
+   "id": "zhangliao",
+   "name": "界张辽",
+   "wr_1v1": 72.8,
+   "wr_2v2": 56.1
+  },
+  {
+   "id": "lvbu",
+   "name": "吕布",
+   "wr_1v1": 68.1,
+   "wr_2v2": 59.7
+  },
+  {
+   "id": "guanyu",
+   "name": "界关羽",
+   "wr_1v1": 65.8,
+   "wr_2v2": 60.0
+  },
+  {
+   "id": "zhaoyun",
+   "name": "界赵云",
+   "wr_1v1": 60.5,
+   "wr_2v2": 56.8
+  },
+  {
+   "id": "zhouyu",
+   "name": "周瑜",
+   "wr_1v1": 59.4,
+   "wr_2v2": 55.4
+  },
+  {
+   "id": "zhangfei",
+   "name": "张飞",
+   "wr_1v1": 55.2,
+   "wr_2v2": 53.8
+  },
+  {
+   "id": "sunquan",
+   "name": "孙权",
+   "wr_1v1": 54.9,
+   "wr_2v2": 51.7
+  },
+  {
+   "id": "machao",
+   "name": "马超",
+   "wr_1v1": 53.7,
+   "wr_2v2": 51.5
+  },
+  {
+   "id": "huanggai",
+   "name": "黄盖",
+   "wr_1v1": 53.3,
+   "wr_2v2": 52.0
+  },
+  {
+   "id": "ganning",
+   "name": "甘宁",
+   "wr_1v1": 53.3,
+   "wr_2v2": 51.9
+  },
+  {
+   "id": "xiahouyuan",
+   "name": "夏侯渊",
+   "wr_1v1": 53.1,
+   "wr_2v2": 51.7
+  },
+  {
+   "id": "weiyan",
+   "name": "魏延",
+   "wr_1v1": 53.0,
+   "wr_2v2": 51.9
+  },
+  {
+   "id": "caoren",
+   "name": "曹仁",
+   "wr_1v1": 53.0,
+   "wr_2v2": 51.5
+  },
+  {
+   "id": "lvmeng",
+   "name": "吕蒙",
+   "wr_1v1": 52.9,
+   "wr_2v2": 52.0
+  },
+  {
+   "id": "huangzhong",
+   "name": "黄忠",
+   "wr_1v1": 52.9,
+   "wr_2v2": 51.7
+  },
+  {
+   "id": "xiahoudun",
+   "name": "夏侯惇",
+   "wr_1v1": 52.3,
+   "wr_2v2": 51.6
+  },
+  {
+   "id": "liubei",
+   "name": "刘备",
+   "wr_1v1": 51.8,
+   "wr_2v2": 51.6
+  },
+  {
+   "id": "xuhuang",
+   "name": "徐晃",
+   "wr_1v1": 51.7,
+   "wr_2v2": 51.9
+  },
+  {
+   "id": "caocao",
+   "name": "曹操",
+   "wr_1v1": 51.4,
+   "wr_2v2": 51.7
+  },
+  {
+   "id": "zhugeliang",
+   "name": "诸葛亮",
+   "wr_1v1": 36.3,
+   "wr_2v2": 44.1
+  },
+  {
+   "id": "diaochan",
+   "name": "貂蝉",
+   "wr_1v1": 35.4,
+   "wr_2v2": 41.6
+  },
+  {
+   "id": "huangyueying",
+   "name": "黄月英",
+   "wr_1v1": 35.3,
+   "wr_2v2": 41.7
+  },
+  {
+   "id": "xushu",
+   "name": "徐庶",
+   "wr_1v1": 35.2,
+   "wr_2v2": 41.5
+  },
+  {
+   "id": "huatuo",
+   "name": "华佗",
+   "wr_1v1": 34.8,
+   "wr_2v2": 41.3
+  },
+  {
+   "id": "daqiao",
+   "name": "大乔",
+   "wr_1v1": 34.5,
+   "wr_2v2": 41.3
+  },
+  {
+   "id": "simayi",
+   "name": "司马懿",
+   "wr_1v1": 34.2,
+   "wr_2v2": 41.7
+  },
+  {
+   "id": "sunshangxiang",
+   "name": "孙尚香",
+   "wr_1v1": 34.2,
+   "wr_2v2": 41.6
+  },
+  {
+   "id": "chendao",
+   "name": "陈到",
+   "wr_1v1": 54.9,
+   "wr_2v2": 50.8
+  }
+ ],
+ "spearman": 0.853,
+ "guanyu": {
+  "variants": [
+   {
+    "key": "blank",
+    "label": "白板",
+    "winrate": 53.0
+   },
+   {
+    "key": "biaoguan",
+    "label": "仅武圣",
+    "winrate": 68.6
+   },
+   {
+    "key": "zhengjun",
+    "label": "仅整军",
+    "winrate": 63.3
+   },
+   {
+    "key": "jieguanyu",
+    "label": "武圣+整军",
+    "winrate": 79.0
+   },
+   {
+    "key": "jieguanyu_plus",
+    "label": "武圣+整军+方块距离",
+    "winrate": 78.4
+   }
+  ],
+  "decomp": {
+   "wusheng": 15.5,
+   "zhengjun": 10.3,
+   "both": 25.9
+  },
+  "deck": {
+   "total": 126,
+   "red": 59,
+   "black": 67,
+   "red_pct": 46.8,
+   "black_pct": 53.2,
+   "sha": 34,
+   "sha_wusheng": 81
+  },
+  "hand4": {
+   "sha": 72.1,
+   "wusheng": 98.5
+  },
+  "skill_freq": {
+   "blank": {},
+   "biaoguan": {
+    "wusheng_active_converts": 2.161
+   },
+   "zhengjun": {
+    "zhengjun_uses": 3.066
+   },
+   "jieguanyu": {
+    "wusheng_active_converts": 2.193,
+    "zhengjun_uses": 2.52
+   },
+   "jieguanyu_plus": {
+    "wusheng_active_converts": 2.238,
+    "zhengjun_uses": 2.448,
+    "diamond_range_bypass": 0.227
+   }
+  }
+ },
+ "hp_marginal": [
+  {
+   "label": "4+4 vs 4+4",
+   "winrate": 49.0
+  },
+  {
+   "label": "4+3 vs 4+4",
+   "winrate": 39.6
+  },
+  {
+   "label": "3+3 vs 4+4",
+   "winrate": 31.2
+  }
+ ],
+ "synergy": {
+  "name": "诸葛亮+界张辽",
+  "delta_pp": 9.3,
+  "z": 5.8
+ }
+}
